@@ -1,0 +1,2064 @@
+[
+  {
+    "id": "PO-70001",
+    "vendor": "Harbor Packaging",
+    "department": "Operations",
+    "requestedBy": "daphne.hartmann@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 20,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-07-02T10:03:07.676Z",
+    "neededBy": "2026-08-23"
+  },
+  {
+    "id": "PO-70002",
+    "vendor": "Atlas Robotics",
+    "department": "HR",
+    "requestedBy": "greg.lebsack@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 1,
+        "unitPrice": 612.75
+      }
+    ],
+    "createdAt": "2026-07-03T15:00:37.039Z",
+    "neededBy": "2026-08-14"
+  },
+  {
+    "id": "PO-70003",
+    "vendor": "Redwood Imports",
+    "department": "Finance",
+    "requestedBy": "roosevelt.hudson@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 8,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 16,
+        "unitPrice": 649
+      },
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 8,
+        "unitPrice": 429
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 10,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-07-04T00:05:23.216Z",
+    "neededBy": "2026-07-17"
+  },
+  {
+    "id": "PO-70004",
+    "vendor": "Atlas Robotics",
+    "department": "Operations",
+    "requestedBy": "kristin.streich@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 13,
+        "unitPrice": 219
+      }
+    ],
+    "createdAt": "2026-07-05T04:45:44.742Z",
+    "neededBy": "2026-07-25"
+  },
+  {
+    "id": "PO-70005",
+    "vendor": "Redwood Imports",
+    "department": "Facilities",
+    "requestedBy": "lola.rempel@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 18,
+        "unitPrice": 429
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 19,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 18,
+        "unitPrice": 219
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 1,
+        "unitPrice": 612.75
+      }
+    ],
+    "createdAt": "2026-07-05T14:01:26.600Z",
+    "neededBy": "2026-08-05"
+  },
+  {
+    "id": "PO-70006",
+    "vendor": "Ironbridge Industrial",
+    "department": "Finance",
+    "requestedBy": "wesley.hayes@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 1,
+        "unitPrice": 429
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 19,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-07-07T18:13:37.956Z",
+    "neededBy": "2026-08-02"
+  },
+  {
+    "id": "PO-70007",
+    "vendor": "Ironbridge Industrial",
+    "department": "HR",
+    "requestedBy": "marcel.lebsack@corp.example",
+    "status": "draft",
+    "currency": "usd",
+    "lineItems": [
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 22,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 14,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 20,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 4,
+        "unitPrice": 88
+      }
+    ],
+    "createdAt": "2026-07-07T19:59:56.109Z",
+    "neededBy": "2026-08-10"
+  },
+  {
+    "id": "PO-70008",
+    "vendor": "Keystone Hardware",
+    "department": "IT",
+    "requestedBy": "leroy.king@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 5,
+        "unitPrice": 789
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 1,
+        "unitPrice": 649
+      },
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 16,
+        "unitPrice": 429
+      }
+    ],
+    "createdAt": "2026-07-11T20:00:27.662Z",
+    "neededBy": "2026-08-31"
+  },
+  {
+    "id": "PO-70009",
+    "vendor": "Clearwater Facilities",
+    "department": "Facilities",
+    "requestedBy": "mable.bruen@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 17,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 21,
+        "unitPrice": 88
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 12,
+        "unitPrice": 649
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 11,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-07-13T21:05:15.216Z",
+    "neededBy": "2026-08-27"
+  },
+  {
+    "id": "PO-70010",
+    "vendor": "Brightline Lab Equipment",
+    "department": "HR",
+    "requestedBy": "guiseppe.fisher@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 16,
+        "unitPrice": 88
+      }
+    ],
+    "createdAt": "2026-07-15T15:07:17.627Z",
+    "neededBy": "2026-07-31"
+  },
+  {
+    "id": "PO-70011",
+    "vendor": "Keystone Hardware",
+    "department": "IT",
+    "requestedBy": "leonor.douglas@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 16,
+        "unitPrice": 429
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 8,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-07-16T05:52:41.275Z",
+    "neededBy": "2026-08-09"
+  },
+  {
+    "id": "PO-70012",
+    "vendor": "Ironbridge Industrial",
+    "department": "Marketing",
+    "requestedBy": "wesley.barrows@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": "5",
+        "unitPrice": 139
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 7,
+        "unitPrice": 789
+      },
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 14,
+        "unitPrice": 429
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 14,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-07-19T00:47:53.416Z",
+    "neededBy": "2026-07-30"
+  },
+  {
+    "id": "PO-70013",
+    "vendor": "Redwood Imports",
+    "department": "Marketing",
+    "requestedBy": "afton.ohara@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 14,
+        "unitPrice": 429
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 20,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-07-19T06:53:25.414Z",
+    "neededBy": "2026-08-21"
+  },
+  {
+    "id": "PO-70014",
+    "vendor": "Atlas Robotics",
+    "department": "IT",
+    "requestedBy": "lorraine.dooley@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 18,
+        "unitPrice": 139
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 7,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-07-19T10:23:37.874Z",
+    "neededBy": "2026-08-15"
+  },
+  {
+    "id": "PO-70015",
+    "vendor": "Greenfield Catering",
+    "department": "Operations",
+    "requestedBy": "aisha.klocko@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 24,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 14,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 11,
+        "unitPrice": 189
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 22,
+        "unitPrice": 789
+      }
+    ],
+    "createdAt": "2026-07-20T18:28:07.299Z",
+    "neededBy": "2026-08-09"
+  },
+  {
+    "id": "PO-70016",
+    "vendor": "Harbor Packaging",
+    "department": "Facilities",
+    "requestedBy": "rickey.dietrich@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 16,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 22,
+        "unitPrice": 88
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 14,
+        "unitPrice": 1899
+      }
+    ],
+    "createdAt": "2026-07-22T06:52:07.147Z",
+    "neededBy": "2026-08-02"
+  },
+  {
+    "id": "PO-70017",
+    "vendor": "Keystone Hardware",
+    "department": "Finance",
+    "requestedBy": "bernie.torphy@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 16,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 2,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-07-23T14:48:36.695Z",
+    "neededBy": "2026-08-16"
+  },
+  {
+    "id": "PO-70018",
+    "vendor": "Harbor Packaging",
+    "department": "Finance",
+    "requestedBy": "irwin.gottlieb@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 22,
+        "unitPrice": 789
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 25,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 4,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-07-24T10:50:41.680Z",
+    "neededBy": "2026-08-29"
+  },
+  {
+    "id": "PO-70019",
+    "vendor": "Redwood Imports",
+    "department": "IT",
+    "requestedBy": "jodie.kovacek@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 14,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 10,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 24,
+        "unitPrice": 54.5
+      }
+    ],
+    "createdAt": "2026-07-25T14:50:48.992Z",
+    "neededBy": "2026-09-06"
+  },
+  {
+    "id": "PO-70020",
+    "vendor": "Brightline Lab Equipment",
+    "department": "IT",
+    "requestedBy": "daphnee.herman@corp.example",
+    "status": "Approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 21,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 14,
+        "unitPrice": 219
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 7,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 21,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-07-26T22:10:02.473Z",
+    "neededBy": "2026-08-16"
+  },
+  {
+    "id": "PO-70021",
+    "vendor": "Summit Office Supply",
+    "department": "Marketing",
+    "requestedBy": "evelyn.mills@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 9,
+        "unitPrice": 429
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 6,
+        "unitPrice": 789
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 14,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-07-27T09:58:00.540Z",
+    "neededBy": "2026-08-07"
+  },
+  {
+    "id": "PO-70022",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Marketing",
+    "requestedBy": "guadalupe.skiles@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 14,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-07-29T01:54:41.806Z",
+    "neededBy": "2026-09-08"
+  },
+  {
+    "id": "PO-70023",
+    "vendor": "Atlas Robotics",
+    "department": "Facilities",
+    "requestedBy": "alonzo.satterfield@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 1,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-07-29T12:05:28.915Z",
+    "neededBy": "2026-09-26"
+  },
+  {
+    "id": "PO-70024",
+    "vendor": "Atlas Robotics",
+    "department": "Finance",
+    "requestedBy": "jarret.harvey-upton@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 2,
+        "unitPrice": 88
+      }
+    ],
+    "createdAt": "2026-08-01T18:10:27.515Z",
+    "neededBy": "2026-09-26"
+  },
+  {
+    "id": "PO-70025",
+    "vendor": "Summit Office Supply",
+    "department": "Facilities",
+    "requestedBy": "ines.hauck@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 24,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 3,
+        "unitPrice": 219
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 20,
+        "unitPrice": 649
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 5,
+        "unitPrice": 54.5
+      }
+    ],
+    "createdAt": "2026-08-03T21:36:36.357Z",
+    "neededBy": "2026-09-10"
+  },
+  {
+    "id": "PO-70026",
+    "vendor": "Keystone Hardware",
+    "department": "IT",
+    "requestedBy": "otho.koss@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 12,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-08-04T19:00:15.999Z",
+    "neededBy": "2026-09-04"
+  },
+  {
+    "id": "PO-70027",
+    "vendor": "Ironbridge Industrial",
+    "department": "HR",
+    "requestedBy": "niko.lynch@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 17,
+        "unitPrice": 649
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 16,
+        "unitPrice": 360
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 18,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 4,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-08-10T11:52:21.994Z",
+    "neededBy": "2026-09-21"
+  },
+  {
+    "id": "PO-70028",
+    "vendor": "Summit Office Supply",
+    "department": "HR",
+    "requestedBy": "ignatius.greenholt@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 24,
+        "unitPrice": 219
+      }
+    ],
+    "createdAt": "2026-08-12T03:36:50.552Z",
+    "neededBy": "2026-08-24"
+  },
+  {
+    "id": "PO-70029",
+    "vendor": "Harbor Packaging",
+    "department": "IT",
+    "requestedBy": "wellington.becker@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 4,
+        "unitPrice": 219
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 16,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 8,
+        "unitPrice": 54.5
+      }
+    ],
+    "createdAt": "2026-08-12T20:39:27.653Z",
+    "neededBy": "2026-09-14"
+  },
+  {
+    "id": "PO-70030",
+    "vendor": "Ironbridge Industrial",
+    "department": "Finance",
+    "requestedBy": "kailey.wunsch@corp.example",
+    "status": "submitted",
+    "currency": "EUR",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 4,
+        "unitPrice": 88
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 14,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 19,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-08-16T10:29:10.720Z",
+    "neededBy": "2026-09-29"
+  },
+  {
+    "id": "PO-70031",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Marketing",
+    "requestedBy": "ivory.witting@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 21,
+        "unitPrice": 1899
+      }
+    ],
+    "createdAt": "2026-08-19T06:07:28.833Z",
+    "neededBy": "2026-09-18"
+  },
+  {
+    "id": "PO-70032",
+    "vendor": "Brightline Lab Equipment",
+    "department": "IT",
+    "requestedBy": "nia.rempel@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 13,
+        "unitPrice": 88
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 5,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 21,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 23,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-08-23T06:23:46.097Z",
+    "neededBy": "2026-10-09"
+  },
+  {
+    "id": "PO-70033",
+    "vendor": "Keystone Hardware",
+    "department": "Marketing",
+    "requestedBy": "robb.jakubowski@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 9,
+        "unitPrice": 429
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 10,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 24,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-08-24T13:12:00.849Z",
+    "neededBy": "2026-09-01"
+  },
+  {
+    "id": "PO-70034",
+    "vendor": "Clearwater Facilities",
+    "department": "Finance",
+    "requestedBy": "coleman.sporer-harber@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 14,
+        "unitPrice": 139
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 14,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-08-24T15:34:06.061Z",
+    "neededBy": "2026-09-11"
+  },
+  {
+    "id": "PO-70035",
+    "vendor": "Redwood Imports",
+    "department": "IT",
+    "requestedBy": "hilario.dietrich@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 25,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 15,
+        "unitPrice": 88
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 18,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-08-24T21:39:55.871Z",
+    "neededBy": "2026-10-02"
+  },
+  {
+    "id": "PO-70036",
+    "vendor": "Harbor Packaging",
+    "department": "Operations",
+    "requestedBy": "drake.klocko@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 15,
+        "unitPrice": 429
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 16,
+        "unitPrice": 189
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 18,
+        "unitPrice": 360
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 17,
+        "unitPrice": 1899
+      }
+    ],
+    "createdAt": "2026-08-31T06:35:49.813Z",
+    "neededBy": "2026-09-22"
+  },
+  {
+    "id": "PO-70037",
+    "vendor": "Greenfield Catering",
+    "department": "Facilities",
+    "requestedBy": "michaela.bechtelar@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 2,
+        "unitPrice": 189
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 20,
+        "unitPrice": 789
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 19,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-09-01T14:28:18.564Z",
+    "neededBy": "2026-10-05"
+  },
+  {
+    "id": "PO-70038",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Facilities",
+    "requestedBy": "manley.durgan-cruickshank@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 10
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 20,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 1,
+        "unitPrice": 360
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 12,
+        "unitPrice": 612.75
+      }
+    ],
+    "createdAt": "2026-09-07T18:17:05.786Z",
+    "neededBy": "2026-10-23"
+  },
+  {
+    "id": "PO-70039",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Marketing",
+    "requestedBy": "olen.rippin@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 20,
+        "unitPrice": 429
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 12,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 6,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-09-07T22:33:18.336Z",
+    "neededBy": "2026-10-27"
+  },
+  {
+    "id": "PO-70040",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Finance",
+    "requestedBy": "dolly.west@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 24,
+        "unitPrice": 429
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 21,
+        "unitPrice": 189
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 22,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-09-09T20:20:48.321Z",
+    "neededBy": "2026-10-06"
+  },
+  {
+    "id": "PO-70041",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Finance",
+    "requestedBy": "wilma.hermann@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 18,
+        "unitPrice": 139
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 5,
+        "unitPrice": 360
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 9,
+        "unitPrice": 649
+      },
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 21,
+        "unitPrice": 429
+      }
+    ],
+    "createdAt": "2026-09-10T09:00:32.262Z",
+    "neededBy": "2026-10-18"
+  },
+  {
+    "id": "PO-70042",
+    "vendor": "Clearwater Facilities",
+    "department": "HR",
+    "requestedBy": "prince.smitham@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 8,
+        "unitPrice": 360
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 2,
+        "unitPrice": 789
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 3,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 24,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-09-11T06:16:53.019Z",
+    "neededBy": "2026-09-23"
+  },
+  {
+    "id": "PO-70043",
+    "vendor": "Harbor Packaging",
+    "department": "Finance",
+    "requestedBy": "kiana.abshire-hintz@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 11,
+        "unitPrice": 649
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 19,
+        "unitPrice": 789
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 16,
+        "unitPrice": 54.5
+      }
+    ],
+    "createdAt": "2026-09-12T12:37:50.062Z",
+    "neededBy": "2026-09-19"
+  },
+  {
+    "id": "PO-70044",
+    "vendor": "Redwood Imports",
+    "department": "HR",
+    "requestedBy": "april.kunze@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 11,
+        "unitPrice": 139
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 2,
+        "unitPrice": 189
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 20,
+        "unitPrice": 54.5
+      }
+    ],
+    "createdAt": "2026-09-12T23:47:29.217Z",
+    "neededBy": "2026-10-27"
+  },
+  {
+    "id": "PO-70045",
+    "vendor": "Clearwater Facilities",
+    "department": "HR",
+    "requestedBy": "kailyn.lesch@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 18,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 8,
+        "unitPrice": 139
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 4,
+        "unitPrice": 789
+      }
+    ],
+    "createdAt": "2026-09-14T08:24:05.399Z",
+    "neededBy": "2026-10-22"
+  },
+  {
+    "id": "PO-70046",
+    "vendor": "Greenfield Catering",
+    "department": "HR",
+    "requestedBy": "trace.towne@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 6,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-09-14T16:11:01.600Z",
+    "neededBy": "2026-11-02"
+  },
+  {
+    "id": "PO-70047",
+    "vendor": "Ironbridge Industrial",
+    "department": "Operations",
+    "requestedBy": "viola.fay@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 24,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 9,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-09-17T02:08:51.611Z",
+    "neededBy": "2026-10-10"
+  },
+  {
+    "id": "PO-70048",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Operations",
+    "requestedBy": "esta.bashirian@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 13,
+        "unitPrice": 649
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 13,
+        "unitPrice": 1899
+      }
+    ],
+    "createdAt": "2026-09-17T13:34:05.177Z",
+    "neededBy": "2026-11-10"
+  },
+  {
+    "id": "PO-70049",
+    "vendor": "Greenfield Catering",
+    "department": "Finance",
+    "requestedBy": "michelle.mayert-toy@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [],
+    "createdAt": "2026-09-24T02:39:12.894Z",
+    "neededBy": "2026-10-23"
+  },
+  {
+    "id": "PO-70050",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Operations",
+    "requestedBy": "evans.hammes@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 3,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 16,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-09-25T00:23:43.872Z",
+    "neededBy": "2026-11-08"
+  },
+  {
+    "id": "PO-70051",
+    "vendor": "Ironbridge Industrial",
+    "department": "IT",
+    "requestedBy": "marlin.adams@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 23,
+        "unitPrice": 189
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 21,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-09-26T19:18:57.115Z",
+    "neededBy": "2026-11-14"
+  },
+  {
+    "id": "PO-70052",
+    "vendor": "Nimbus Cloud Services",
+    "department": "IT",
+    "requestedBy": "sofia.mohr@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 15,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-09-28T00:27:10.534Z",
+    "neededBy": "2026-10-15"
+  },
+  {
+    "id": "PO-70053",
+    "vendor": "Keystone Hardware",
+    "department": "Finance",
+    "requestedBy": "lazaro.mertz@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 13,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-09-28T04:36:22.683Z",
+    "neededBy": "2026-11-19"
+  },
+  {
+    "id": "PO-70054",
+    "vendor": "Greenfield Catering",
+    "department": "Operations",
+    "requestedBy": "harriet.botsford-skiles@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 6,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 10,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 1,
+        "unitPrice": 789
+      }
+    ],
+    "createdAt": "2026-09-29T14:22:52.479Z",
+    "neededBy": "2026-11-07"
+  },
+  {
+    "id": "PO-70055",
+    "vendor": "Harbor Packaging",
+    "department": "IT",
+    "requestedBy": "moses.bode-jacobson@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 3,
+        "unitPrice": 789
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 3,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-09-30T04:22:20.206Z",
+    "neededBy": "2026-10-21"
+  },
+  {
+    "id": "PO-70056",
+    "vendor": "NIMBUS CLOUD SERVICES",
+    "department": "Marketing",
+    "requestedBy": "susie.mueller@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 6,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-10-01T09:58:15.873Z",
+    "neededBy": "2026-10-20"
+  },
+  {
+    "id": "PO-70057",
+    "vendor": "Harbor Packaging",
+    "department": "Facilities",
+    "requestedBy": "heloise.ziemann@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 19,
+        "unitPrice": 789
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 3,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-10-04T10:04:34.567Z",
+    "neededBy": "2026-10-15"
+  },
+  {
+    "id": "PO-70058",
+    "vendor": "Atlas Robotics",
+    "department": "HR",
+    "requestedBy": "hal.wiza@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 3,
+        "unitPrice": 88
+      }
+    ],
+    "createdAt": "2026-10-05T01:35:20.334Z",
+    "neededBy": "2026-10-17"
+  },
+  {
+    "id": "PO-70059",
+    "vendor": "Clearwater Facilities",
+    "department": "Facilities",
+    "requestedBy": "deion.cremin@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 4,
+        "unitPrice": 429
+      }
+    ],
+    "createdAt": "2026-10-05T19:52:43.018Z",
+    "neededBy": "2026-10-19"
+  },
+  {
+    "id": "PO-70060",
+    "vendor": "Atlas Robotics",
+    "department": "IT",
+    "requestedBy": "lester.jacobson@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 6,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-10-12T03:07:08.124Z",
+    "neededBy": "2026-10-21"
+  },
+  {
+    "id": "PO-70061",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Finance",
+    "requestedBy": "emmanuelle.kub@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 22,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 8,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-10-13T11:59:02.287Z",
+    "neededBy": "2026-10-30"
+  },
+  {
+    "id": "PO-70062",
+    "vendor": "Keystone Hardware",
+    "department": "Finance",
+    "requestedBy": "vicky.rosenbaum@corp.example",
+    "status": "submitted",
+    "currency": " USD",
+    "lineItems": [
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 10,
+        "unitPrice": 612.75
+      }
+    ],
+    "createdAt": "2026-10-13T23:10:16.819Z",
+    "neededBy": "2026-11-25"
+  },
+  {
+    "id": "PO-70063",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Operations",
+    "requestedBy": "angeline.king@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 16,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 6,
+        "unitPrice": 789
+      },
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 3,
+        "unitPrice": 139
+      }
+    ],
+    "createdAt": "2026-10-16T02:09:35.451Z",
+    "neededBy": "2026-12-09"
+  },
+  {
+    "id": "PO-70064",
+    "vendor": "Brightline Lab Equipment",
+    "department": "Operations",
+    "requestedBy": "camille.okeefe@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 15,
+        "unitPrice": 139
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 9,
+        "unitPrice": 360
+      },
+      {
+        "sku": "HDST-NC",
+        "description": "Noise-cancelling headset",
+        "quantity": 21,
+        "unitPrice": 189
+      }
+    ],
+    "createdAt": "2026-10-17T21:00:31.222Z",
+    "neededBy": "2026-11-20"
+  },
+  {
+    "id": "PO-70065",
+    "vendor": "Greenfield Catering",
+    "department": "Operations",
+    "requestedBy": "arch.swift@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 8,
+        "unitPrice": 789
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 4,
+        "unitPrice": 1899
+      }
+    ],
+    "createdAt": "2026-10-19T03:21:29.908Z",
+    "neededBy": "2026-11-18"
+  },
+  {
+    "id": "PO-70066",
+    "vendor": "Brightline Lab Equipment",
+    "department": "IT",
+    "requestedBy": "jordane.von@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 21,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-10-21T19:43:03.264Z",
+    "neededBy": "2026-12-15"
+  },
+  {
+    "id": "PO-70067",
+    "vendor": "Clearwater Facilities",
+    "department": "Marketing",
+    "requestedBy": "alek.bruen@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 9,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-10-22T08:05:26.499Z",
+    "neededBy": "10/30/2026"
+  },
+  {
+    "id": "PO-70068",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Marketing",
+    "requestedBy": "buck.jaskolski@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 18,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-10-22T11:00:31.641Z",
+    "neededBy": "2026-11-13"
+  },
+  {
+    "id": "PO-70069",
+    "vendor": "Ironbridge Industrial",
+    "department": "Marketing",
+    "requestedBy": "bryon.connelly@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 14,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 23,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 12,
+        "unitPrice": 649
+      },
+      {
+        "sku": "SW-LIC-ANN",
+        "description": "Annual software license seat",
+        "quantity": 7,
+        "unitPrice": 360
+      }
+    ],
+    "createdAt": "2026-10-25T09:45:38.561Z",
+    "neededBy": "2026-12-16"
+  },
+  {
+    "id": "PO-70070",
+    "vendor": "Atlas Robotics",
+    "department": "Marketing",
+    "requestedBy": "jacqueline.labadie@corp.example",
+    "status": "submitted",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 9,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-10-26T17:08:19.716Z",
+    "neededBy": "2026-12-25"
+  },
+  {
+    "id": "PO-70071",
+    "vendor": "Ironbridge Industrial",
+    "department": "Finance",
+    "requestedBy": "stanton.sanford@corp.example",
+    "status": "SUBMITTED",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 13,
+        "unitPrice": 139
+      },
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 12,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "LAP-14-PRO",
+        "description": "14in laptop, 32GB RAM",
+        "quantity": 16,
+        "unitPrice": 1899
+      },
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 16,
+        "unitPrice": 612.75
+      }
+    ],
+    "createdAt": "2026-10-31T18:49:08.309Z",
+    "neededBy": "2026-12-10"
+  },
+  {
+    "id": "PO-70072",
+    "vendor": "Harbor Packaging",
+    "department": "Operations",
+    "requestedBy": "justen.kuhn@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CAT-LUNCH-25",
+        "description": "Catered lunch, 25 people",
+        "quantity": 24,
+        "unitPrice": 612.75
+      },
+      {
+        "sku": "DOCK-USB-C",
+        "description": "USB-C docking station",
+        "quantity": 1,
+        "unitPrice": 219
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 21,
+        "unitPrice": 649
+      },
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 8,
+        "unitPrice": 429
+      }
+    ],
+    "createdAt": "2026-10-31T20:34:40.762Z",
+    "neededBy": "2026-11-11"
+  },
+  {
+    "id": "PO-70073",
+    "vendor": "Nimbus Cloud Services",
+    "department": "HR",
+    "requestedBy": "donna.hauck-pfeffer@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 4,
+        "unitPrice": 7450
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 5,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-11-03T03:09:03.220Z",
+    "neededBy": "2026-11-28"
+  },
+  {
+    "id": "PO-70074",
+    "vendor": "Brightline Lab Equipment",
+    "department": "HR",
+    "requestedBy": "yasmeen.bartell@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": -3,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-11-06T10:20:59.780Z",
+    "neededBy": "2026-12-22"
+  },
+  {
+    "id": "PO-70075",
+    "vendor": "Summit Office Supply",
+    "department": "Operations",
+    "requestedBy": "gretchen.lang@corp.example",
+    "status": "draft",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "MON-27-4K",
+        "description": "27in 4K monitor",
+        "quantity": 22,
+        "unitPrice": 429
+      }
+    ],
+    "createdAt": "2026-11-07T16:24:44.348Z",
+    "neededBy": "2026-11-25"
+  },
+  {
+    "id": "PO-70076",
+    "vendor": "Harbor Packaging",
+    "department": "Finance",
+    "requestedBy": "rashad.mertz@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "PPR-A4-CASE",
+        "description": "Copy paper, case of 10 reams",
+        "quantity": 15,
+        "unitPrice": 54.5
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 10,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-11-07T17:33:53.957Z",
+    "neededBy": "2026-11-18"
+  },
+  {
+    "id": "PO-70077",
+    "vendor": "Atlas Robotics",
+    "department": "Facilities",
+    "requestedBy": "rashawn.howe@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 17,
+        "unitPrice": 88
+      }
+    ],
+    "createdAt": "2026-11-08T03:25:21.249Z",
+    "neededBy": "2026-12-04"
+  },
+  {
+    "id": "PO-70078",
+    "vendor": "Nimbus Cloud Services",
+    "department": "Facilities",
+    "requestedBy": "allison.jerde@corp.example",
+    "status": "approved",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "DSK-STAND",
+        "description": "Sit-stand desk frame",
+        "quantity": 19,
+        "unitPrice": 789
+      }
+    ],
+    "createdAt": "2026-11-08T22:00:51.807Z",
+    "neededBy": "2026-11-30"
+  },
+  {
+    "id": "PO-70079",
+    "vendor": "Harbor Packaging",
+    "department": "Facilities",
+    "requestedBy": "adelia.witting@corp.example",
+    "status": "received",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "TNR-BLK-HY",
+        "description": "High-yield black toner",
+        "quantity": 24,
+        "unitPrice": 139
+      },
+      {
+        "sku": "CHR-ERGO",
+        "description": "Ergonomic office chair",
+        "quantity": 2,
+        "unitPrice": 649
+      }
+    ],
+    "createdAt": "2026-11-09T01:36:26.114Z",
+    "neededBy": "2026-11-26"
+  },
+  {
+    "id": "PO-70080",
+    "vendor": "Harbor Packaging",
+    "department": "Facilities",
+    "requestedBy": "monserrate.ledner@corp.example",
+    "status": "rejected",
+    "currency": "USD",
+    "lineItems": [
+      {
+        "sku": "CBL-CAT6-50",
+        "description": "Cat6 cable 50ft, 10-pack",
+        "quantity": 14,
+        "unitPrice": 88
+      },
+      {
+        "sku": "SRV-RACK-2U",
+        "description": "2U rack server",
+        "quantity": 18,
+        "unitPrice": 7450
+      }
+    ],
+    "createdAt": "2026-11-09T01:59:03.216Z",
+    "neededBy": "2026-12-10"
+  }
+]

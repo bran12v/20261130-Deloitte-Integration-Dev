@@ -169,3 +169,13 @@ const { sku, employeeName, title, manager, address, skills: [a, b, ...restSkills
 console.log("Destructured employee:", sku, employeeName, title, manager, address, a);
 
 console.log(additionalProps, restSkills); 
+
+const newEmploee = { ...employee, status: "active", email:"bvanek@skillstorm.com" }; // spread operator to create a new object with additional properties
+
+// rest operator to collect the remaining properties of an object into a new object
+function addMany(a, ...numbers) {
+    return numbers.reduce((sum, number) => sum + number, 0);
+}
+let arr = [1,2,3,4,5]
+console.log("addMany:", addMany(...arr)); // 15
+
