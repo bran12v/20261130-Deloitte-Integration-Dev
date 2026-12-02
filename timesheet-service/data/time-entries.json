@@ -1,0 +1,2880 @@
+[
+  {
+    "id": "TE-50001",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-01",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50002",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-01",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50003",
+    "consultantId": "C-1019",
+    "engagementId": "ENG-2214",
+    "date": "2026-09-01",
+    "hours": 6,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50004",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-01",
+    "hours": "7",
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50005",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2238",
+    "date": "2026-09-01",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50006",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-02",
+    "hours": 8,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50007",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-02",
+    "hours": 2.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50008",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-09-02",
+    "hours": 8,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50009",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-09-02",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50010",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-02",
+    "hours": 7,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50011",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-02",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50012",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-09-02",
+    "hours": 2,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50013",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-02",
+    "hours": 5,
+    "billable": "yes",
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50014",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-03",
+    "hours": 5,
+    "billable": false,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50015",
+    "consultantId": "C-1029",
+    "engagementId": "ENG-2259",
+    "date": "2026-09-03",
+    "hours": 4,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50016",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-03",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50017",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-03",
+    "hours": 8,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50018",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-09-04",
+    "hours": 7,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50019",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-04",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50020",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-04",
+    "hours": 6,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50021",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-04",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50021",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-04",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50022",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-04",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50023",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-04",
+    "hours": 7,
+    "billable": false,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50024",
+    "consultantId": "C-1037",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-04",
+    "hours": 8,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50025",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-04",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50026",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-07",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50027",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2233",
+    "date": "2026-09-07",
+    "hours": 6,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50028",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2203",
+    "date": "2026-09-07",
+    "hours": "2",
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50029",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2234",
+    "date": "2026-09-07",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50030",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-07",
+    "hours": 5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50031",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2216",
+    "date": "2026-09-07",
+    "hours": 8,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50032",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-08",
+    "hours": 7,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50033",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2238",
+    "date": "2026-09-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50034",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-9999",
+    "date": "2026-09-08",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50035",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-08",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50036",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-09-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50037",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50038",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-08",
+    "hours": 6.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50039",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-09-08",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50040",
+    "consultantId": "C-1039",
+    "engagementId": "ENG-2204",
+    "date": "2026-09-09",
+    "hours": 2,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50041",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-09",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50042",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-09",
+    "hours": 2,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50043",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-09-09",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50044",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-09-09",
+    "hours": 4,
+    "billable": false,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50045",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-09",
+    "hours": 4,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50046",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-09",
+    "hours": -4,
+    "billable": false,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50047",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-09",
+    "hours": 2,
+    "billable": false,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50048",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2263",
+    "date": "2026-09-10",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50049",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-10",
+    "hours": 4,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50050",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-09-10",
+    "hours": 2,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50051",
+    "consultantId": "C-1037",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-10",
+    "hours": 4,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50052",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-09-10",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50053",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-09-10",
+    "hours": 5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50054",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-11",
+    "hours": 8,
+    "billable": false,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50055",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2234",
+    "date": "2026-09-11",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50056",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-14",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50057",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-09-14",
+    "hours": 6,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50058",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-15",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50059",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2238",
+    "date": "2026-09-15",
+    "hours": "2",
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50060",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-15",
+    "hours": 5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50061",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-16",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50062",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-16",
+    "hours": 8,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50063",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-09-16",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50064",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-16",
+    "hours": 4,
+    "billable": false,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50065",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "09/16/2026",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50066",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2238",
+    "date": "2026-09-16",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50067",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2216",
+    "date": "2026-09-16",
+    "hours": 3,
+    "billable": false,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50068",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-16",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50069",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-16",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50070",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-17",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50071",
+    "consultantId": "c-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-17",
+    "hours": 1.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50072",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-17",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50073",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-17",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50074",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-17",
+    "hours": 8,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50075",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-17",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50076",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-09-17",
+    "hours": 5,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50077",
+    "consultantId": "C-1014",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-18",
+    "hours": 5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50078",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-18",
+    "hours": 26,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50079",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-09-18",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50080",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2233",
+    "date": "2026-09-18",
+    "hours": 7,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50081",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-18",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50082",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-21",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50083",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-21",
+    "hours": 4,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50084",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-22",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50085",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-22",
+    "hours": 8,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50086",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-22",
+    "hours": 8,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50087",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2203",
+    "date": "2026-09-22",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50088",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2242",
+    "date": "2026-09-23",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50089",
+    "consultantId": null,
+    "engagementId": "ENG-2223",
+    "date": "2026-09-23",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50090",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-23",
+    "hours": 2,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50091",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-23",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50092",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-23",
+    "hours": "2",
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50093",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-24",
+    "hours": 2,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50094",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-09-24",
+    "hours": 3,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50095",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-09-24",
+    "hours": 5,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50096",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-24",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50097",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-09-25",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50098",
+    "consultantId": "C-1014",
+    "engagementId": "ENG-2234",
+    "date": "2026-09-25",
+    "hours": 6,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50099",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-09-25",
+    "hours": 4,
+    "billable": false,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50100",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-09-25",
+    "hours": 8,
+    "billable": "true",
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50101",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-25",
+    "hours": 8,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50102",
+    "consultantId": "C-1019",
+    "engagementId": "ENG-2214",
+    "date": "2026-09-25",
+    "hours": 8,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50103",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-09-25",
+    "hours": 8,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50104",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-09-25",
+    "hours": 4,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50105",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-28",
+    "hours": "2",
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50106",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-09-28",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50107",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-28",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50108",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-28",
+    "hours": 2,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50109",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-09-28",
+    "hours": 3,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50110",
+    "consultantId": "C-1029",
+    "engagementId": "ENG-2259",
+    "date": "2026-09-28",
+    "hours": 2.5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50111",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2216",
+    "date": "2026-09-29",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50112",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-09-29",
+    "hours": 3,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50113",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-09-29",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50114",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-09-29",
+    "hours": 4.5,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50115",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-09-29",
+    "hours": 8,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50116",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-09-29",
+    "hours": 6,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50116",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-09-29",
+    "hours": 6,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50117",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-09-29",
+    "hours": 4,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50118",
+    "consultantId": "C-1014",
+    "engagementId": "ENG-2244",
+    "date": "2026-09-30",
+    "hours": 3,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50119",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-30",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50120",
+    "consultantId": "C-1019",
+    "engagementId": "ENG-2214",
+    "date": "2026-09-30",
+    "hours": null,
+    "billable": false,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50121",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2220",
+    "date": "2026-09-30",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50122",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2203",
+    "date": "2026-09-30",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50123",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2216",
+    "date": "2026-09-30",
+    "hours": 8,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50124",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2221",
+    "date": "2026-09-30",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50125",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-01",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50126",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-01",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50127",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-10-01",
+    "hours": 6,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50128",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-01",
+    "hours": 4,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50129",
+    "consultantId": "C-1029",
+    "engagementId": "ENG-2259",
+    "date": "2026-10-01",
+    "hours": 2,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50130",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-01",
+    "hours": 7.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50131",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-01T09:00:00Z",
+    "hours": 4,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50132",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-02",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50133",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-02",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50134",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2216",
+    "date": "2026-10-02",
+    "hours": 2.5,
+    "billable": false,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50135",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-02",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50136",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-02",
+    "hours": 6,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50137",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-02",
+    "hours": 4.5,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50138",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-05",
+    "hours": 2,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50139",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-05",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50140",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-05",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50141",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-05",
+    "hours": "7",
+    "billable": false,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50142",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-05",
+    "hours": 6.5,
+    "billable": false,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50143",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-06",
+    "hours": 8,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50144",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-06",
+    "hours": 6,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50145",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2216",
+    "date": "2026-10-06",
+    "hours": 5,
+    "billable": false,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50146",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-06",
+    "hours": 2,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50147",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-10-06",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50148",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-06",
+    "hours": 3,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50149",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-06",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50150",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-07",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50151",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-07",
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50152",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-07",
+    "hours": 2,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50153",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2242",
+    "date": "2026-10-07",
+    "hours": 4,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50154",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-07",
+    "hours": 7,
+    "billable": false,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50155",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-10-07",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50156",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2238",
+    "date": "2026-10-07",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50157",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-07",
+    "hours": 3,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50158",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-07",
+    "hours": 7,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50159",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50160",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50161",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-08",
+    "hours": 2,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50162",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-0000",
+    "date": "2026-10-08",
+    "hours": 6,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50163",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2203",
+    "date": "2026-10-08",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50164",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-08",
+    "hours": 5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50165",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-08",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50166",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-08",
+    "hours": 6.5,
+    "billable": false,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50167",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-09",
+    "hours": "2.5",
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50168",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-09",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50169",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-09",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50170",
+    "consultantId": "C-1037",
+    "engagementId": "ENG-2242",
+    "date": "2026-10-09",
+    "hours": 6,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50171",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-09",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50172",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-09",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50173",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-12",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50174",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-12",
+    "hours": 3,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50175",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-12",
+    "hours": 6,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50176",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-12",
+    "hours": 8,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50177",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2238",
+    "date": "2026-10-12",
+    "hours": 1.5,
+    "billable": false,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50178",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-12",
+    "hours": 2,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50179",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-10-13",
+    "hours": -8,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50180",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-13",
+    "hours": 6,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50181",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-13",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50182",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-13",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50183",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2242",
+    "date": "2026-10-13",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50184",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-13",
+    "hours": 6,
+    "billable": "no",
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50185",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-14",
+    "hours": 2,
+    "billable": false,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50186",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-10-14",
+    "hours": 3,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50187",
+    "consultantId": "C-1019",
+    "engagementId": "ENG-2214",
+    "date": "2026-10-14",
+    "hours": 5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50188",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-14",
+    "hours": 8,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50189",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-10-14",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50190",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-14",
+    "hours": 4,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50191",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-14",
+    "hours": "4.5",
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50192",
+    "consultantId": "C-1039",
+    "engagementId": "ENG-2244",
+    "date": "2026-10-14",
+    "hours": 3,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50193",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-15",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50194",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-15",
+    "hours": 6.5,
+    "billable": false,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50195",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-15",
+    "hours": 4.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50196",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-15",
+    "hours": 8,
+    "billable": false,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50197",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-15",
+    "hours": 6.5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50198",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-15",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50199",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-15",
+    "hours": 3,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50200",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2263",
+    "date": "2026-10-15",
+    "hours": 6,
+    "billable": false,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50201",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-16",
+    "hours": 8,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50202",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "10/16/2026",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50203",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-16",
+    "hours": 8,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50204",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-16",
+    "hours": 1.5,
+    "billable": false,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50205",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-19",
+    "hours": 2,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50206",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-19",
+    "hours": 30,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50207",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-19",
+    "hours": 8,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50208",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-19",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50209",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-20",
+    "hours": 8,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50210",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2234",
+    "date": "2026-10-20",
+    "hours": 2.5,
+    "billable": false,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50211",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-20",
+    "hours": 5,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50212",
+    "consultantId": "C-1019",
+    "engagementId": "ENG-2214",
+    "date": "2026-10-20",
+    "hours": 8,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50213",
+    "consultantId": "C-1010",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-20",
+    "hours": "7.5",
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50214",
+    "consultantId": "C-1012",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-20",
+    "hours": 8,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50215",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-10-20",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50216",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-20",
+    "hours": 6,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50217",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-20",
+    "hours": 8,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50218",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-10-20",
+    "hours": 1.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50219",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-20",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50220",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-21",
+    "hours": 8,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50221",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-10-21",
+    "hours": 3,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50222",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-21",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50223",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-10-21",
+    "hours": 6,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50223",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-10-21",
+    "hours": 6,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50224",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-22",
+    "hours": 6,
+    "billable": false,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50225",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2233",
+    "date": "2026-10-22",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50226",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-22",
+    "hours": 8,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50227",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-10-22",
+    "hours": 3,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50228",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-22",
+    "hours": 8,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50229",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2221",
+    "date": "2026-10-22",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50230",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2244",
+    "date": "2026-10-23",
+    "hours": 2,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50231",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-10-23",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50232",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-23",
+    "hours": 7,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50233",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-23",
+    "hours": 7,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50234",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-23",
+    "hours": "5",
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50235",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2203",
+    "date": "2026-10-23",
+    "hours": 4.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50236",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-23",
+    "hours": 8,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50237",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2242",
+    "date": "2026-10-23",
+    "hours": 2,
+    "billable": false,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50238",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2238",
+    "date": "2026-10-26",
+    "hours": 2,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50239",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-26",
+    "hours": 8,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50240",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-26",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50241",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-26",
+    "hours": -2,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50242",
+    "consultantId": "C-1024",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-26",
+    "hours": 8,
+    "billable": false,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50243",
+    "consultantId": "C-1037",
+    "engagementId": "ENG-2207",
+    "date": "2026-10-26",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50244",
+    "consultantId": "C-1013",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-27",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50245",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2263",
+    "date": "2026-10-27",
+    "hours": 8,
+    "billable": false,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50246",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2238",
+    "date": "2026-10-27",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50247",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-27",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50248",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-27",
+    "hours": 4,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50249",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-10-27",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50250",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-27",
+    "hours": 2.5,
+    "billable": false,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50251",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-27",
+    "hours": 6,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50252",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-10-27",
+    "hours": 2,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50253",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2216",
+    "date": "2026-10-27",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50254",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-28",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50255",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-10-28",
+    "hours": 8,
+    "billable": false,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50256",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-29",
+    "hours": 7,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50257",
+    "consultantId": "C-1029",
+    "engagementId": "ENG-2259",
+    "date": "2026-10-29",
+    "hours": 4.5,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50258",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-10-29",
+    "hours": "3",
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50259",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-10-29",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50260",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-10-30",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Documentation updates"
+  },
+  {
+    "id": "TE-50261",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-10-30",
+    "hours": 5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50262",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-10-30",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50263",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2233",
+    "date": "2026-11-02",
+    "hours": "",
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50264",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2223",
+    "date": "2026-11-02",
+    "hours": 2,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50265",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-11-02",
+    "hours": 5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50266",
+    "consultantId": "C-1003",
+    "engagementId": "ENG-2263",
+    "date": "2026-11-02",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50267",
+    "consultantId": "C-1023",
+    "engagementId": "ENG-2213",
+    "date": "2026-11-03",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50268",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-03",
+    "hours": 6,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50269",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-11-03",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50270",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2242",
+    "date": "2026-11-03",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50271",
+    "consultantId": "C-1022",
+    "engagementId": "ENG-2262",
+    "date": "2026-11-03",
+    "hours": "3",
+    "billable": true,
+    "description": "Data mapping and profiling"
+  },
+  {
+    "id": "TE-50272",
+    "consultantId": "C-1039",
+    "engagementId": "ENG-2204",
+    "date": "2026-11-03",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50273",
+    "consultantId": "C-1028",
+    "engagementId": "ENG-2238",
+    "date": "2026-11-03",
+    "hours": 2,
+    "billable": true,
+    "description": "Performance tuning"
+  },
+  {
+    "id": "TE-50274",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-11-04",
+    "hours": 6,
+    "billable": false,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50275",
+    "consultantId": "C-1027",
+    "engagementId": "ENG-2257",
+    "date": "2026-11-04",
+    "hours": 4,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50276",
+    "consultantId": "C-1026",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-05",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50277",
+    "consultantId": "C-1039",
+    "engagementId": "ENG-2204",
+    "date": "2026-11-05",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50278",
+    "consultantId": "C-1036",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-05",
+    "hours": 4.5,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50279",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2257",
+    "date": "2026-11-05",
+    "hours": 3,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50280",
+    "consultantId": "C-1009",
+    "engagementId": "ENG-2209",
+    "date": "2026-11-05",
+    "hours": 3,
+    "billable": 1,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50281",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-11-05",
+    "hours": 7,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50282",
+    "consultantId": "C-1037",
+    "engagementId": "ENG-2242",
+    "date": "2026-11-06",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50283",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-11-06",
+    "hours": 2.5,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50284",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-11-06",
+    "hours": 8,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50285",
+    "consultantId": "C-1006",
+    "engagementId": "ENG-2236",
+    "date": "2026-11-06",
+    "hours": 8,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50286",
+    "consultantId": "C-1020",
+    "engagementId": "ENG-2210",
+    "date": "2026-11-09",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50287",
+    "consultantId": "C-1017",
+    "engagementId": "ENG-2257",
+    "date": "2026-11-09",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50288",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-11-09",
+    "hours": 5,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50289",
+    "consultantId": "C-1031",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-09",
+    "hours": "2",
+    "billable": true,
+    "description": "Client demo preparation"
+  },
+  {
+    "id": "TE-50290",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2242",
+    "date": "2026-11-09",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50291",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-09",
+    "hours": 5,
+    "billable": false,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50292",
+    "consultantId": "C-1015",
+    "engagementId": "ENG-2255",
+    "date": "2026-11-09",
+    "hours": 8,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50293",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-11-09",
+    "hours": 4,
+    "billable": true,
+    "description": "Requirements workshop with client stakeholders"
+  },
+  {
+    "id": "TE-50294",
+    "consultantId": "C-1040",
+    "engagementId": "ENG-2240",
+    "date": "2026-11-09",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50295",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-11-09",
+    "hours": 4,
+    "billable": false,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50296",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-9999",
+    "date": "2026-11-09",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50297",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2238",
+    "date": "2026-11-10",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50298",
+    "consultantId": "C-1026",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-10",
+    "hours": 7,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50299",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-11-10",
+    "hours": 2,
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50300",
+    "consultantId": "C-1026",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-10",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Defect triage"
+  },
+  {
+    "id": "TE-50301",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-11-10",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50301",
+    "consultantId": "C-1032",
+    "engagementId": "ENG-2207",
+    "date": "2026-11-10",
+    "hours": 8,
+    "billable": true,
+    "description": "Security controls review"
+  },
+  {
+    "id": "TE-50302",
+    "consultantId": "C-1016",
+    "engagementId": "ENG-2221",
+    "date": "2026-11-11",
+    "hours": "7",
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50303",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-11-11",
+    "hours": 3,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50304",
+    "consultantId": "C-1029",
+    "engagementId": "ENG-2259",
+    "date": "2026-11-11",
+    "hours": 3,
+    "billable": true,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50305",
+    "consultantId": "C-1038",
+    "engagementId": "ENG-2213",
+    "date": "2026-11-11",
+    "hours": 6,
+    "billable": true,
+    "description": "Integration testing"
+  },
+  {
+    "id": "TE-50306",
+    "consultantId": "C-1030",
+    "engagementId": "ENG-2225",
+    "date": "2026-11-12",
+    "hours": 7.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50307",
+    "consultantId": "C-1004",
+    "engagementId": "ENG-2234",
+    "date": "2026-11-12",
+    "hours": 1.5,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50308",
+    "consultantId": "C-1018",
+    "engagementId": "ENG-2223",
+    "date": "2026-11-12",
+    "hours": 3,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50309",
+    "consultantId": "C-1033",
+    "engagementId": "ENG-2233",
+    "date": "2026-11-12",
+    "hours": 7.5,
+    "billable": false,
+    "description": "Knowledge transfer session"
+  },
+  {
+    "id": "TE-50310",
+    "consultantId": "C-1007",
+    "engagementId": "ENG-2257",
+    "date": "2026-11-12",
+    "hours": 4.5,
+    "billable": true,
+    "description": "UAT support"
+  },
+  {
+    "id": "TE-50311",
+    "consultantId": "C-1011",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-13",
+    "hours": "eight",
+    "billable": true,
+    "description": "Status report preparation"
+  },
+  {
+    "id": "TE-50312",
+    "consultantId": "C-1001",
+    "engagementId": "ENG-2226",
+    "date": "2026-11-13",
+    "hours": 6.5,
+    "billable": true,
+    "description": "Architecture design session"
+  },
+  {
+    "id": "TE-50313",
+    "consultantId": "C-1005",
+    "engagementId": "ENG-2220",
+    "date": "2026-11-13",
+    "hours": 8,
+    "billable": true,
+    "description": "Sprint planning and backlog refinement"
+  },
+  {
+    "id": "TE-50314",
+    "consultantId": "C-1035",
+    "engagementId": "ENG-2210",
+    "date": "2026-11-13",
+    "hours": 8,
+    "billable": true,
+    "description": "Code review and pairing"
+  },
+  {
+    "id": "TE-50315",
+    "consultantId": "C-1025",
+    "engagementId": "ENG-2225",
+    "date": "2026-11-13",
+    "hours": 1.5,
+    "billable": true,
+    "description": "Deployment pipeline troubleshooting"
+  },
+  {
+    "id": "TE-50316",
+    "consultantId": "C-1002",
+    "engagementId": "ENG-2257",
+    "date": "2026-11-13",
+    "hours": 7.5,
+    "billable": true,
+    "description": "Client demo preparation"
+  }
+]

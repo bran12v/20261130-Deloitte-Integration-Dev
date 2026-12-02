@@ -1,0 +1,7 @@
+{
+  "name": "timesheet-service",
+  "version": "1.0.0",
+  "description": "Timesheet and billing service for Meridian Consulting.",
+  "private": true,
+  "type": "module"
+}

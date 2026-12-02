@@ -81,3 +81,37 @@ const fromExport = Shipment.fromRecord({
     weightKg: "25.0"
 })
 console.log(fromExport.describe());
+
+
+/**
+ * Inheritance - a class can extend another class, inheriting its properties and methods, and adding new ones or overriding existing ones.
+ */
+class InternationalShipment extends Shipment {
+
+    constructor(trackingId, origin, destination, weightKg, customsCode) {
+        super(trackingId, origin, destination, weightKg);
+        this.customsCode = customsCode;
+    }
+
+    // override methods by redeclaring them in the subclass
+    describe() {
+        return `${super.describe()}, customs: ${this.customsCode}`;
+    }
+
+    toJSON() {
+        return { ...super.toJSON(), customsCode: this.customsCode };
+    }
+}
+
+const toToronto = new InternationalShipment("SHP-67890", "New York", "Toronto", 12.0, "C123");
+toToronto.recordScan("New York Hub");
+console.log(toToronto.describe());
+console.log(JSON.stringify(toToronto));
+// instanceof checks
+console.log(toToronto instanceof InternationalShipment); // true
+console.log(toToronto instanceof Shipment); // true
+console.log(toToronto instanceof Object); // true
+
+// polymorphism - the ability of different classes to be treated as instances of the same class through a common interface, allowing for code that can work with objects of different types in a uniform way.
+const manifest = [toDenver, fromExport, toToronto];
+for (const shipment of manifest) console.log(shipment.describe()); // calls the appropriate describe() method for each shipment, demonstrating polymorphism
