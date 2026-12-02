@@ -40,6 +40,8 @@ import { readFile } from 'node:fs/promises'
 
 import { loadAll } from './lib/data-store.js'
 import { normalizeId, normalizeStatus } from './lib/normalize.js';
+import { TimeEntry } from './lib/time-entry.js';
+import { validateEntries } from './lib/report.js';
 
 const data = await loadAll();
 // console.log('consultants: ', data.consultants.length);
@@ -49,9 +51,16 @@ const data = await loadAll();
 // const ids = data.timeEntries.map((entry) => entry.consultantId.trim().toUpperCase());
 // console.log('ids:', ids.length);
 
-console.log("ids: ", normalizeId(' c-1245 '), normalizeId(' '), normalizeId(null))
+// console.log("ids: ", normalizeId(' c-1245 '), normalizeId(' '), normalizeId(null))
 
-const rawActive = data.engagements.filter(e => e.status === 'active')
-console.log('active, raw: ', rawActive.length)
-const cleanActive = data.engagements.filter(e => normalizeStatus(e.status) === 'active')
-console.log('active, clearn: ', cleanActive.length)
+// const rawActive = data.engagements.filter(e => e.status === 'active')
+// console.log('active, raw: ', rawActive.length)
+// const cleanActive = data.engagements.filter(e => normalizeStatus(e.status) === 'active')
+// console.log('active, clearn: ', cleanActive.length)
+
+// console.log(TimeEntry.fromRaw(data.timeEntries[89]))
+
+const { accepted, rejected } = validateEntries(data)
+
+console.log('accepted:', accepted.length, 'rejected:', rejected.length)
+for (const r of rejected) console.log(`     ${r.id}: ${r.reason}`)
