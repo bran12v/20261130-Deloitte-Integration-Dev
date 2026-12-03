@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "report": "node report.js",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
     "express": "5.3.0"
