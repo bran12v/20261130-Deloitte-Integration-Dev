@@ -1,16 +1,16 @@
 // IDs arrive with stray whitespace and lowercase letters. No usable id = null
 export function normalizeId(raw) {
-    if (typeof raw !== 'string') return null
-    if (raw.trim() === '') return null
-    return raw.trim().toUpperCase()
+  if (typeof raw !== 'string') return null;
+  if (raw.trim() === '') return null;
+  return raw.trim().toUpperCase();
 }
 
 // Statuses arrive as 'Active', ' active', 'On Hold'. We want to return one uniform lowercase spelling
 export function normalizeStatus(raw) {
-    if (typeof raw !== 'string') return 'unknown'
-    const status = raw.trim().toLowerCase()
-    if (status === 'on hold') return 'on-hold'
-    return status
+  if (typeof raw !== 'string') return 'unknown';
+  const status = raw.trim().toLowerCase();
+  if (status === 'on hold') return 'on-hold';
+  return status;
 }
 
 // Number('') is 0 and Number(null) is 0, so guard before converting.

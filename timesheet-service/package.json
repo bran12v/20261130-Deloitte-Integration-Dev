@@ -3,5 +3,15 @@
   "version": "1.0.0",
   "description": "Timesheet and billing service for Meridian Consulting.",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "scripts": {
+    "report": "node report.js",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "express": "5.3.0"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
 }

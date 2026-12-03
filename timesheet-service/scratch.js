@@ -1,5 +1,5 @@
 import { time } from 'node:console';
-import { readFile } from 'node:fs/promises'
+import { readFile } from 'node:fs/promises';
 
 // relative path is the path from the current location you are in
 // absolute path which is the EXACT path to the file
@@ -38,10 +38,10 @@ import { readFile } from 'node:fs/promises'
 // console.log('entries: ', timeEntries.length)
 // console.log('last line of scratch.js')
 
-import { loadAll } from './lib/data-store.js'
+import { loadAll } from './lib/data-store.js';
 import { normalizeId, normalizeStatus } from './lib/normalize.js';
 import { TimeEntry } from './lib/time-entry.js';
-import { validateEntries } from './lib/report.js';
+import { buildEngagementReport, validateEntries } from './lib/report.js';
 
 const data = await loadAll();
 // console.log('consultants: ', data.consultants.length);
@@ -60,7 +60,12 @@ const data = await loadAll();
 
 // console.log(TimeEntry.fromRaw(data.timeEntries[89]))
 
-const { accepted, rejected } = validateEntries(data)
+// const { accepted, rejected } = validateEntries(data)
 
-console.log('accepted:', accepted.length, 'rejected:', rejected.length)
-for (const r of rejected) console.log(`     ${r.id}: ${r.reason}`)
+// console.log('accepted:', accepted.length, 'rejected:', rejected.length)
+// for (const r of rejected) console.log(`     ${r.id}: ${r.reason}`)
+
+const { rows } = buildEngagementReport(data);
+
+console.log('rows:', rows.length);
+console.log(rows[0]);
