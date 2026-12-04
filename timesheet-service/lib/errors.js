@@ -14,3 +14,10 @@ export class NotFoundError extends Error {
     this.id = id;
   }
 }
+
+export class ConflictError extends Error {
+  constructor(message) {
+    super(message);
+    this.name = 'ConflictError';
+  }
+}

@@ -2,7 +2,7 @@ import { Router } from 'express'
 import { normalizeId, normalizeStatus } from '../lib/normalize.js';
 
 // assuming /engagements as the start of the routes for this router
-export function engagementsRouter ({engagements, timeEntries}) {
+export function engagementsRouter ({ engagements, store }) {
     const router = Router();
 
     // return engagements to the client. Filterable by status
@@ -34,14 +34,14 @@ export function engagementsRouter ({engagements, timeEntries}) {
     /**
      * To get an individual engagement's time entires
      */
-    router.get('/:id/time-entries', (req, res) => {
+    router.get('/:id/time-entries', async (req, res) => {
         const id = normalizeId(req.params.id)
 
         if (!engagements.some((e) => e.id === id)) { // If I cant find any engagement with the provided ID
             res.status(404).json({ error: "not_found", message: `Engagement ${id} not found` })
         }
 
-        const items = timeEntries.filter((entry) => entry.engagementId === id)
+        const { items } = await store.list({ engagementId: id })
         res.json({ count: items.length, items }) // return all validated time entries for the engagement
     });
 

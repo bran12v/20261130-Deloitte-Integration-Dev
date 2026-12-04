@@ -53,7 +53,7 @@ export class TimeEntryStore {
     }
 
     // delete
-    async remote(id) {
+    async remove(id) {
         await this.get(id)
         this.#entries.delete(id);
     }

@@ -2,9 +2,10 @@ import express from 'express'
 import { requestLogger } from './middleware/request-logger.js';
 import { notFound } from './middleware/not-found.js';
 import { engagementsRouter } from './routes/engagements.js';
+import { timeEntriesRouter } from './routes/time-entries.js';
 
 // app creation factory function
-export function createApp({ engagements, timeEntries, billingReport }) {
+export function createApp({ store, engagements, billingReport }) {
     // express() build the application object. Routes and middleware are attached to it.
     const app = express();
     
@@ -27,7 +28,8 @@ export function createApp({ engagements, timeEntries, billingReport }) {
     });
 
     // every route in engagementsRouter starts with /engagements
-    app.use('/engagements', engagementsRouter({ engagements, timeEntries }));
+    app.use('/engagements', engagementsRouter({ engagements, store }));
+    app.use('/time-entries', timeEntriesRouter({ store, engagements }));
 
 
     app.get('/reports/billing', (req, res) => {
