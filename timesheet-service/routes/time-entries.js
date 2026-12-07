@@ -16,6 +16,7 @@ function parsePaging(query) {
     return { limit, offset };
 }
 
+
 // parseFilters
 function parseFilters(query) {
     const filters = {};
@@ -94,7 +95,6 @@ export function timeEntriesRouter({ store, engagements }) {
             throw err;
         }
     });
-
 
     // PUT replaces the whole entry: same schema as POST, id comes from the URL.
     router.put('/:id', async (req, res) => {

@@ -309,7 +309,7 @@ An Angular 22 standalone application, built the Week 03 way: signals for compone
 
 ## Stretch Goals
 
-None of these is required to pass. Each is genuinely hard and can lift a rubric band to Exceeds.
+None of these is required to pass. Each is genuinely hard, and a finished one counts in your favor at grading.
 
 1. **Interactions.** Import `interactions.json`. Reject an interaction whose program officer was not kept (`unknown_program_officer`), clear an `applicationId` that was not kept, match `type` (`Call`, `Email`, `Meeting`) ignoring case, and accept `occurredAt` as an ISO timestamp or as `YYYY-MM-DD HH:mm` in UTC. Expect 420 read, 398 loaded, 22 rejected, 4 application links cleared. Then add `/program-officers/:id/interactions` and `POST /interactions`, and build a program officer detail page with a timeline.
 2. **Kanban grant board.** Applications as cards in status columns, moved with buttons or drag-and-drop, with an optimistic update that rolls back when the API refuses (an `Awarded` application with requested amount 0).
@@ -324,7 +324,7 @@ None of these is required to pass. Each is genuinely hard and can lift a rubric 
 
 - **Deliverables:**
   1. The `grants-project` GitHub repository, with `api/`, `web/`, `README.md`, and `DESIGN.md`.
-  2. A 10-minute live demo on Week 04 Friday afternoon (see [rubric.md](../rubric.md) for the demo script).
+  2. A 3–5 minute live demo on Week 04 Friday afternoon, from a freshly seeded database: run the seed and show its summary, walk the UI from the status dashboard to a record and its parent, create a record with the dependent person dropdown, and show `ng test` passing. Expect one question about your `DESIGN.md`.
 - **Submission:** add your instructor as a collaborator on the private repository and submit its URL. The commit at the code-freeze time your instructor announces is the one graded.
 - **Done when:**
   - [ ] Following `README.md` from a clean clone produces a running API and web app.
