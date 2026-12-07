@@ -1,0 +1,1863 @@
+[
+  {
+    "id": "BKG-3001",
+    "clientId": "CLT-1019",
+    "plannerId": "PLN-2273",
+    "name": "Yondra Board Retreat (Breakout Suite)",
+    "status": "Inquiry",
+    "contractValue": 20500,
+    "eventDate": "2027-02-19"
+  },
+  {
+    "id": "BKG-3002",
+    "clientId": "CLT-1019",
+    "plannerId": "PLN-2026",
+    "name": "Yondra Customer Conference (Ballroom)",
+    "status": "Completed",
+    "contractValue": 117000,
+    "eventDate": "2026-03-03"
+  },
+  {
+    "id": "BKG-3003",
+    "clientId": "CLT-1050",
+    "plannerId": "PLN-2038",
+    "name": "Ultrex Training Summit (Breakout Suite)",
+    "status": "Deposit Received",
+    "contractValue": 36000,
+    "eventDate": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": "BKG-3004",
+    "clientId": "CLT-1014",
+    "plannerId": "PLN-2090",
+    "name": "Helion Holiday Gala (Full Buyout)",
+    "status": "Deposit Received",
+    "contractValue": 73000,
+    "eventDate": "2027-03-05"
+  },
+  {
+    "id": "BKG-3005",
+    "clientId": "CLT-1021",
+    "plannerId": "PLN-2084",
+    "name": "Genvera Annual Sales Kickoff (Ballroom)",
+    "status": "Completed",
+    "contractValue": 83500,
+    "eventDate": "2026-09-22"
+  },
+  {
+    "id": "BKG-3006",
+    "clientId": "CLT-1036",
+    "plannerId": "PLN-2083",
+    "name": "Arcadio Product Launch (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 59500,
+    "eventDate": "2027-01-09"
+  },
+  {
+    "id": "BKG-3007",
+    "clientId": "CLT-1036",
+    "plannerId": "PLN-2083",
+    "name": "Arcadio Holiday Gala (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 57500,
+    "eventDate": "2026-04-12"
+  },
+  {
+    "id": "BKG-3008",
+    "clientId": "CLT-1007",
+    "plannerId": "PLN-2115",
+    "name": "Univa Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 145500,
+    "eventDate": "2026-09-09"
+  },
+  {
+    "id": "BKG-3009",
+    "clientId": "CLT-1023",
+    "plannerId": "PLN-2059",
+    "name": "Xylo Holiday Gala (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 20000,
+    "eventDate": "2025-11-04"
+  },
+  {
+    "id": "BKG-3010",
+    "clientId": "CLT-1044",
+    "plannerId": "PLN-2208",
+    "name": "  ",
+    "status": "Inquiry",
+    "contractValue": 30500,
+    "eventDate": "2027-03-04"
+  },
+  {
+    "id": "BKG-3011",
+    "clientId": "CLT-1035",
+    "plannerId": "PLN-2023",
+    "name": "Pivora Customer Conference (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 159000,
+    "eventDate": "2025-08-12"
+  },
+  {
+    "id": "BKG-3012",
+    "clientId": "CLT-1014",
+    "plannerId": "PLN-2276",
+    "name": "Helion Product Launch (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 54000,
+    "eventDate": "2027-03-03"
+  },
+  {
+    "id": "BKG-3013",
+    "clientId": "CLT-1099",
+    "plannerId": "PLN-2037",
+    "name": "Arcadio Board Retreat (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 9000,
+    "eventDate": "2027-04-26"
+  },
+  {
+    "id": "BKG-3014",
+    "clientId": "CLT-1001",
+    "plannerId": "PLN-2244",
+    "name": "Veridian Product Launch (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 51500,
+    "eventDate": "2026-12-10"
+  },
+  {
+    "id": "BKG-3015",
+    "clientId": "CLT-1047",
+    "plannerId": "PLN-2085",
+    "name": "Vantara Customer Conference (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 182500,
+    "eventDate": "2027-01-08"
+  },
+  {
+    "id": "BKG-3016",
+    "clientId": "CLT-1008",
+    "plannerId": null,
+    "name": "Zephra Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 64500,
+    "eventDate": "2027-01-20"
+  },
+  {
+    "id": "BKG-3017",
+    "clientId": "CLT-1001",
+    "plannerId": null,
+    "name": "Veridian Product Launch (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 74500,
+    "eventDate": "2026-05-25"
+  },
+  {
+    "id": "BKG-3018",
+    "clientId": "CLT-1004",
+    "plannerId": null,
+    "name": "Omnira Holiday Gala (Full Buyout)",
+    "status": "Deposit Received",
+    "contractValue": 76500,
+    "eventDate": "2026-12-17"
+  },
+  {
+    "id": "BKG-3019",
+    "clientId": "CLT-1054",
+    "plannerId": "PLN-2109",
+    "name": "Galvani Holiday Gala (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 65500,
+    "eventDate": "2025-08-17"
+  },
+  {
+    "id": "BKG-3020",
+    "clientId": "CLT-1002",
+    "plannerId": null,
+    "name": "Tavira Board Retreat (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": "17500",
+    "eventDate": "2025-11-02"
+  },
+  {
+    "id": "BKG-3021",
+    "clientId": "CLT-1057",
+    "plannerId": "PLN-2221",
+    "name": "Riventa Holiday Gala (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 17500,
+    "eventDate": "2027-05-19"
+  },
+  {
+    "id": "BKG-3022",
+    "clientId": "CLT-1017",
+    "plannerId": "PLN-2175",
+    "name": "Orbita Annual Sales Kickoff (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 180500,
+    "eventDate": "2025-12-25"
+  },
+  {
+    "id": "BKG-3023",
+    "clientId": "CLT-1050",
+    "plannerId": null,
+    "name": "Ultrex Board Retreat (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 34000,
+    "eventDate": "2026-03-13"
+  },
+  {
+    "id": "BKG-3024",
+    "clientId": "CLT-1013",
+    "plannerId": "PLN-2257",
+    "name": "Radiana Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 79500,
+    "eventDate": "2026-10-31"
+  },
+  {
+    "id": "BKG-3025",
+    "clientId": "CLT-1001",
+    "plannerId": "PLN-2185",
+    "name": "Veridian Customer Conference (Full Buyout)",
+    "status": "tentative hold",
+    "contractValue": 127500,
+    "eventDate": "2026-12-08"
+  },
+  {
+    "id": "BKG-3026",
+    "clientId": "CLT-1039",
+    "plannerId": "PLN-2110",
+    "name": "Novalis Annual Sales Kickoff (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 220000,
+    "eventDate": "2027-04-13"
+  },
+  {
+    "id": "BKG-3027",
+    "clientId": "CLT-1042",
+    "plannerId": "PLN-2041",
+    "name": "Cobaltia Training Summit (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": "$28,500.00",
+    "eventDate": "2026-04-18"
+  },
+  {
+    "id": "BKG-3028",
+    "clientId": "CLT-1031",
+    "plannerId": "PLN-2057",
+    "name": "Yarvis Product Launch (Full Buyout) ",
+    "status": "Inquiry",
+    "contractValue": 159500,
+    "eventDate": "2026-12-19"
+  },
+  {
+    "id": "BKG-3029",
+    "clientId": "CLT-1052",
+    "plannerId": "PLN-2011",
+    "name": "Horizonte Board Retreat (Breakout Suite)",
+    "status": "Inquiry",
+    "contractValue": 17000,
+    "eventDate": "2027-01-27"
+  },
+  {
+    "id": "BKG-3030",
+    "clientId": "CLT-1052",
+    "plannerId": null,
+    "name": "Horizonte Annual Sales Kickoff (Breakout Suite)",
+    "status": "Tentative Hold",
+    "contractValue": "$161,500.00",
+    "eventDate": "2026-12-07"
+  },
+  {
+    "id": "BKG-3031",
+    "clientId": "CLT-1016",
+    "plannerId": null,
+    "name": "Jovian Board Retreat (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 30500,
+    "eventDate": "2026-11-14"
+  },
+  {
+    "id": "BKG-3032",
+    "clientId": "CLT-1026",
+    "plannerId": "PLN-2137",
+    "name": "Jubila Training Summit (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": -51500,
+    "eventDate": "2026-01-28"
+  },
+  {
+    "id": "BKG-3033",
+    "clientId": "CLT-1054",
+    "plannerId": "PLN-2109",
+    "name": "Galvani Annual Sales Kickoff (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 118000,
+    "eventDate": "2026-06-30"
+  },
+  {
+    "id": "BKG-3034",
+    "clientId": "CLT-1055",
+    "plannerId": "PLN-2232",
+    "name": "Sentira Holiday Gala (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 61500,
+    "eventDate": "2026-12-31"
+  },
+  {
+    "id": "BKG-3035",
+    "clientId": "CLT-1002",
+    "plannerId": null,
+    "name": "Tavira Customer Conference (Ballroom)",
+    "status": "Completed",
+    "contractValue": 86000,
+    "eventDate": "2026-01-20"
+  },
+  {
+    "id": "BKG-3036",
+    "clientId": "CLT-1051",
+    "plannerId": "PLN-2219",
+    "name": "Delvo Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 98500,
+    "eventDate": "2026-04-29"
+  },
+  {
+    "id": "BKG-3037",
+    "clientId": "CLT-1020",
+    "plannerId": null,
+    "name": "Quantara Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": -114500,
+    "eventDate": "2027-02-17"
+  },
+  {
+    "id": "BKG-3038",
+    "clientId": "CLT-1019",
+    "plannerId": "PLN-2273",
+    "name": "Yondra Board Retreat (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 14000,
+    "eventDate": "2027-04-23"
+  },
+  {
+    "id": "BKG-3039",
+    "clientId": "CLT-1027",
+    "plannerId": "PLN-2120",
+    "name": "Wavecrest Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 43000,
+    "eventDate": "2026-10-04"
+  },
+  {
+    "id": "BKG-3040",
+    "clientId": "CLT-1018",
+    "plannerId": "PLN-2155",
+    "name": "Corvana Annual Sales Kickoff (Full Buyout)",
+    "status": "inquiry ",
+    "contractValue": 215000,
+    "eventDate": "2027-02-28"
+  },
+  {
+    "id": "BKG-3041",
+    "clientId": "CLT-1033",
+    "plannerId": "PLN-2072",
+    "name": "Praxion Holiday Gala (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 39000,
+    "eventDate": "2025-11-11"
+  },
+  {
+    "id": "BKG-3042",
+    "clientId": "CLT-1042",
+    "plannerId": null,
+    "name": "Cobaltia Holiday Gala (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 48000,
+    "eventDate": "2027-03-26"
+  },
+  {
+    "id": "BKG-3043",
+    "clientId": "CLT-1020",
+    "plannerId": null,
+    "name": "Quantara Product Launch (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 130000,
+    "eventDate": "2027-01-10"
+  },
+  {
+    "id": "BKG-3044",
+    "clientId": "CLT-1028",
+    "plannerId": "PLN-2171",
+    "name": "Quorra Customer Conference (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 136500,
+    "eventDate": "2027-06-06"
+  },
+  {
+    "id": "BKG-3045",
+    "clientId": "CLT-1057",
+    "plannerId": "PLN-2221",
+    "name": "Riventa Board Retreat (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 15000,
+    "eventDate": "2025-09-02"
+  },
+  {
+    "id": "BKG-3046",
+    "clientId": "CLT-1007",
+    "plannerId": "PLN-2115",
+    "name": "Univa Customer Conference (Ballroom)",
+    "status": "Completed",
+    "contractValue": 233000,
+    "eventDate": "2026-02-27"
+  },
+  {
+    "id": "BKG-3047",
+    "clientId": "CLT-1055",
+    "plannerId": null,
+    "name": "Sentira Training Summit (Breakout Suite)",
+    "status": "INQUIRY",
+    "contractValue": 17500,
+    "eventDate": "2027-06-14"
+  },
+  {
+    "id": "BKG-3048",
+    "clientId": "CLT-1011",
+    "plannerId": "PLN-2160",
+    "name": "Fortivo Customer Conference (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 205500,
+    "eventDate": "2027-06-01"
+  },
+  {
+    "id": "BKG-3049",
+    "clientId": "CLT-1042",
+    "plannerId": null,
+    "name": "Cobaltia Training Summit (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 46500,
+    "eventDate": "2026-06-16"
+  },
+  {
+    "id": "BKG-3050",
+    "clientId": "CLT-1036",
+    "plannerId": "PLN-2010",
+    "name": "Arcadio Annual Sales Kickoff (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 194000,
+    "eventDate": "2027-01-03"
+  },
+  {
+    "id": "BKG-3051",
+    "clientId": "CLT-1018",
+    "plannerId": null,
+    "name": "Corvana Training Summit (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 0,
+    "eventDate": "2027-04-17"
+  },
+  {
+    "id": "BKG-3052",
+    "clientId": "CLT-1001",
+    "plannerId": "PLN-2187",
+    "name": "Veridian Customer Conference (Breakout Suite)",
+    "status": "Tentative Hold",
+    "contractValue": 88500,
+    "eventDate": "2027-04-26"
+  },
+  {
+    "id": "BKG-3053",
+    "clientId": "CLT-1019",
+    "plannerId": "PLN-2063",
+    "name": "Yondra Product Launch (Full Buyout)",
+    "status": "deposit received",
+    "contractValue": 157000,
+    "eventDate": "2026-12-09"
+  },
+  {
+    "id": "BKG-3054",
+    "clientId": "CLT-1058",
+    "plannerId": "PLN-2131",
+    "name": "Xenara Training Summit (Ballroom)",
+    "status": "Completed",
+    "contractValue": 65500,
+    "eventDate": "2026-03-22"
+  },
+  {
+    "id": "BKG-3055",
+    "clientId": "CLT-1024",
+    "plannerId": "PLN-2124",
+    "name": "Fenrix Training Summit (Ballroom)",
+    "status": "deposit_received",
+    "contractValue": 61000,
+    "eventDate": "2027-02-02"
+  },
+  {
+    "id": "BKG-3056",
+    "clientId": "CLT-1042",
+    "plannerId": "PLN-2041",
+    "name": "Cobaltia Product Launch (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": -101500,
+    "eventDate": "2026-11-17"
+  },
+  {
+    "id": "BKG-3057",
+    "clientId": "CLT-1042",
+    "plannerId": "PLN-2041",
+    "name": "Cobaltia Training Summit (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 73000,
+    "eventDate": "2025-09-27"
+  },
+  {
+    "id": "BKG-3058",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2148",
+    "name": "Fluxion Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 25500,
+    "eventDate": "2026-01-17"
+  },
+  {
+    "id": "BKG-3059",
+    "clientId": "CLT-1028",
+    "plannerId": "PLN-2171",
+    "name": "Quorra Board Retreat (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 8500,
+    "eventDate": "2027-06-15"
+  },
+  {
+    "id": "BKG-3060",
+    "clientId": "CLT-1021",
+    "plannerId": "PLN-2031",
+    "name": "Genvera Annual Sales Kickoff (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 117500,
+    "eventDate": "2027-06-22"
+  },
+  {
+    "id": "BKG-3061",
+    "clientId": "CLT-1019",
+    "plannerId": null,
+    "name": "Yondra Board Retreat (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 8500,
+    "eventDate": "2025-10-06"
+  },
+  {
+    "id": "BKG-3062",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2052",
+    "name": "Fluxion Holiday Gala (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 73500,
+    "eventDate": "2026-12-18"
+  },
+  {
+    "id": "BKG-3063",
+    "clientId": "CLT-1039",
+    "plannerId": "PLN-2056",
+    "name": "Novalis Customer Conference (Ballroom)",
+    "status": "Deposit-Received",
+    "contractValue": 163000,
+    "eventDate": "2027-02-08"
+  },
+  {
+    "id": "BKG-3064",
+    "clientId": "CLT-1018",
+    "plannerId": null,
+    "name": "Corvana Training Summit (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 71000,
+    "eventDate": "2026-12-05"
+  },
+  {
+    "id": "BKG-3065",
+    "clientId": "CLT-1024",
+    "plannerId": "PLN-2124",
+    "name": "Fenrix Board Retreat (Full Buyout)",
+    "status": "Contract Sent",
+    "contractValue": 45000,
+    "eventDate": "2026-12-01"
+  },
+  {
+    "id": "BKG-3066",
+    "clientId": "CLT-1007",
+    "plannerId": "PLN-2093",
+    "name": "Univa Board Retreat (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 14500,
+    "eventDate": "2026-12-21"
+  },
+  {
+    "id": "BKG-3067",
+    "clientId": "CLT-1008",
+    "plannerId": null,
+    "name": "Zephra Product Launch (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 136000,
+    "eventDate": "2025-09-26"
+  },
+  {
+    "id": "BKG-3068",
+    "clientId": "CLT-1027",
+    "plannerId": "PLN-2120",
+    "name": "Wavecrest Training Summit (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 51500,
+    "eventDate": "2027-06-04"
+  },
+  {
+    "id": "BKG-3069",
+    "clientId": "CLT-1023",
+    "plannerId": null,
+    "name": "Xylo Customer Conference (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 167500,
+    "eventDate": "2026-04-11"
+  },
+  {
+    "id": "BKG-3070",
+    "clientId": "CLT-1002",
+    "plannerId": "PLN-2165",
+    "name": "Tavira Product Launch (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 75000,
+    "eventDate": "2027-04-25"
+  },
+  {
+    "id": "BKG-3071",
+    "clientId": "CLT-1043",
+    "plannerId": null,
+    "name": "Luxara Product Launch (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 116500,
+    "eventDate": "2027-05-21"
+  },
+  {
+    "id": "BKG-3072",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2052",
+    "name": "Fluxion Training Summit (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 64500,
+    "eventDate": "2026-01-14"
+  },
+  {
+    "id": "BKG-3073",
+    "clientId": "CLT-1060",
+    "plannerId": "PLN-2157",
+    "name": "Wyvern Annual Sales Kickoff (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 53000,
+    "eventDate": "2027-04-13"
+  },
+  {
+    "id": "BKG-3074",
+    "clientId": "CLT-1027",
+    "plannerId": null,
+    "name": "Wavecrest Holiday Gala (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 16500,
+    "eventDate": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "id": "BKG-3075",
+    "clientId": "CLT-1043",
+    "plannerId": "PLN-2255",
+    "name": "Luxara Board Retreat (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 43500,
+    "eventDate": "2027-06-10"
+  },
+  {
+    "id": "BKG-3076",
+    "clientId": "CLT-1035",
+    "plannerId": null,
+    "name": "Pivora Board Retreat (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 33000,
+    "eventDate": "2027-03-02"
+  },
+  {
+    "id": "BKG-3077",
+    "clientId": "CLT-1058",
+    "plannerId": "PLN-2138",
+    "name": "Xenara Holiday Gala (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 18000,
+    "eventDate": "2027-01-31"
+  },
+  {
+    "id": "BKG-3078",
+    "clientId": "CLT-1056",
+    "plannerId": null,
+    "name": "Lumora Customer Conference (Breakout Suite)",
+    "status": "Inquiry",
+    "contractValue": 143000,
+    "eventDate": "2027-05-04"
+  },
+  {
+    "id": "BKG-3079",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2113",
+    "name": "Fluxion Holiday Gala (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 55000,
+    "eventDate": "2026-10-30"
+  },
+  {
+    "id": "BKG-3080",
+    "clientId": "CLT-1022",
+    "plannerId": "PLN-2271",
+    "name": "Cerulea Annual Sales Kickoff (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 79000,
+    "eventDate": "2027-06-23"
+  },
+  {
+    "id": "BKG-3081",
+    "clientId": "CLT-1047",
+    "plannerId": null,
+    "name": "Vantara Training Summit (Breakout Suite)",
+    "status": "contract sent",
+    "contractValue": 45000,
+    "eventDate": "2026-12-16"
+  },
+  {
+    "id": "BKG-3082",
+    "clientId": "CLT-1058",
+    "plannerId": null,
+    "name": "Xenara Product Launch (Breakout Suite)",
+    "status": "Waitlisted",
+    "contractValue": 41000,
+    "eventDate": "2025-11-17"
+  },
+  {
+    "id": "BKG-3083",
+    "clientId": "CLT-1031",
+    "plannerId": "PLN-2193",
+    "name": "Yarvis Training Summit (Full Buyout)",
+    "status": "Contract Sent",
+    "contractValue": 67500,
+    "eventDate": "2027-06-07"
+  },
+  {
+    "id": "BKG-3084",
+    "clientId": "CLT-1022",
+    "plannerId": null,
+    "name": "Cerulea Holiday Gala (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 90000,
+    "eventDate": "2027-06-06"
+  },
+  {
+    "id": "BKG-3085",
+    "clientId": "CLT-1024",
+    "plannerId": "PLN-2262",
+    "name": "Fenrix Training Summit (Breakout Suite)",
+    "status": "completed",
+    "contractValue": 16000,
+    "eventDate": "2026-05-22"
+  },
+  {
+    "id": "BKG-3086",
+    "clientId": "CLT-1006",
+    "plannerId": "PLN-2075",
+    "name": "Trivana Training Summit (Full Buyout)",
+    "status": "Contract Sent",
+    "contractValue": 16000,
+    "eventDate": "2027-03-15"
+  },
+  {
+    "id": "BKG-3087",
+    "clientId": "CLT-1026",
+    "plannerId": null,
+    "name": "Jubila Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 72000,
+    "eventDate": "02/14/2026"
+  },
+  {
+    "id": "BKG-3088",
+    "clientId": "CLT-1033",
+    "plannerId": "PLN-2047",
+    "name": "Praxion Training Summit (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 52000,
+    "eventDate": "2027-06-29"
+  },
+  {
+    "id": "BKG-3089",
+    "clientId": "CLT-1050",
+    "plannerId": "PLN-2119",
+    "name": "Ultrex Training Summit (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 39500,
+    "eventDate": "2027-03-10"
+  },
+  {
+    "id": "BKG-3090",
+    "clientId": "CLT-1057",
+    "plannerId": "PLN-2221",
+    "name": "Riventa Holiday Gala (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 18500,
+    "eventDate": "2025-12-11"
+  },
+  {
+    "id": "BKG-3091",
+    "clientId": "CLT-1050",
+    "plannerId": "PLN-2038",
+    "name": "Ultrex Customer Conference (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 122000,
+    "eventDate": "2027-06-13"
+  },
+  {
+    "id": "BKG-3092",
+    "clientId": "CLT-1004",
+    "plannerId": "PLN-2042",
+    "name": "Omnira Customer Conference (Breakout Suite)",
+    "status": "Tentative Hold",
+    "contractValue": 247500,
+    "eventDate": "2027-05-31"
+  },
+  {
+    "id": "BKG-3093",
+    "clientId": "CLT-1054",
+    "plannerId": "PLN-2242",
+    "name": "Galvani Customer Conference (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 92500,
+    "eventDate": "2026-08-30"
+  },
+  {
+    "id": "BKG-3094",
+    "clientId": "CLT-0042",
+    "plannerId": "PLN-2253",
+    "name": "Xylo Product Launch (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 71000,
+    "eventDate": "2027-04-08"
+  },
+  {
+    "id": "BKG-3095",
+    "clientId": "CLT-1041",
+    "plannerId": "PLN-2149",
+    "name": "Innovara Board Retreat (Ballroom)",
+    "status": "Completed",
+    "contractValue": 40500,
+    "eventDate": "2025-07-05"
+  },
+  {
+    "id": "BKG-3096",
+    "clientId": "CLT-1055",
+    "plannerId": null,
+    "name": "Sentira Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 66000,
+    "eventDate": "2025-09-28"
+  },
+  {
+    "id": "BKG-3097",
+    "clientId": "CLT-1009",
+    "plannerId": "PLN-2002",
+    "name": "Meridia Board Retreat (Ballroom)",
+    "status": " Completed",
+    "contractValue": 16500,
+    "eventDate": "2026-02-16"
+  },
+  {
+    "id": "BKG-3098",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2148",
+    "name": "Fluxion Holiday Gala (Breakout Suite) ",
+    "status": "Tentative Hold",
+    "contractValue": 64000,
+    "eventDate": "2027-05-10"
+  },
+  {
+    "id": "BKG-3099",
+    "clientId": "CLT-1012",
+    "plannerId": "PLN-2076",
+    "name": "Aurelia Board Retreat (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 40500,
+    "eventDate": "2027-01-14"
+  },
+  {
+    "id": "BKG-3100",
+    "clientId": "CLT-1053",
+    "plannerId": "PLN-2202",
+    "name": "Brightforge Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 154500,
+    "eventDate": "2026-04-27"
+  },
+  {
+    "id": "BKG-3101",
+    "clientId": "CLT-1026",
+    "plannerId": "PLN-2070",
+    "name": "Jubila Holiday Gala (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 37000,
+    "eventDate": "2027-02-28"
+  },
+  {
+    "id": "BKG-3102",
+    "clientId": "CLT-1064",
+    "plannerId": "PLN-2214",
+    "name": "Bravura Holiday Gala (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 57000,
+    "eventDate": "2027-05-24"
+  },
+  {
+    "id": "BKG-3103",
+    "clientId": "CLT-1018",
+    "plannerId": null,
+    "name": "Corvana Holiday Gala (Breakout Suite)",
+    "status": "Tentative Hold",
+    "contractValue": 19500,
+    "eventDate": "2027-05-03"
+  },
+  {
+    "id": "BKG-3104",
+    "clientId": "CLT-1031",
+    "plannerId": "PLN-2212",
+    "name": "Yarvis Training Summit (Ballroom)",
+    "status": "Completed",
+    "contractValue": 49000,
+    "eventDate": "2026-03-16"
+  },
+  {
+    "id": "BKG-3105",
+    "clientId": "CLT-1025",
+    "plannerId": "PLN-2196",
+    "name": "Solvara Customer Conference (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 265000,
+    "eventDate": "2027-02-10"
+  },
+  {
+    "id": "BKG-3106",
+    "clientId": "CLT-1003",
+    "plannerId": "PLN-2178",
+    "name": "Monarq Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 27500,
+    "eventDate": "2027-04-22"
+  },
+  {
+    "id": "BKG-3107",
+    "clientId": "CLT-1010",
+    "plannerId": "PLN-2148",
+    "name": "Fluxion Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 17000,
+    "eventDate": "08/28/2026"
+  },
+  {
+    "id": "BKG-3108",
+    "clientId": "CLT-1045",
+    "plannerId": "PLN-2021",
+    "name": "Halcyra Product Launch (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 48000,
+    "eventDate": "2026-02-09"
+  },
+  {
+    "id": "BKG-3109",
+    "clientId": "CLT-1054",
+    "plannerId": "PLN-2109",
+    "name": "Galvani Annual Sales Kickoff (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 241000,
+    "eventDate": "2025-12-04"
+  },
+  {
+    "id": "BKG-3110",
+    "clientId": "CLT-1014",
+    "plannerId": "PLN-2090",
+    "name": "Helion Customer Conference (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 64000,
+    "eventDate": "2027-04-07"
+  },
+  {
+    "id": "BKG-3111",
+    "clientId": "CLT-1020",
+    "plannerId": "PLN-2022",
+    "name": "Quantara Board Retreat (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 42000,
+    "eventDate": "12/01/2026"
+  },
+  {
+    "id": "BKG-3112",
+    "clientId": "CLT-1001",
+    "plannerId": "PLN-2069",
+    "name": "Veridian Annual Sales Kickoff (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 53500,
+    "eventDate": "2026-05-28"
+  },
+  {
+    "id": "BKG-3113",
+    "clientId": "CLT-1012",
+    "plannerId": "PLN-2169",
+    "name": "Aurelia Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 150500,
+    "eventDate": "12/19/2026"
+  },
+  {
+    "id": "BKG-3114",
+    "clientId": "CLT-1015",
+    "plannerId": "PLN-2143",
+    "name": "Graviton Board Retreat (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 16000,
+    "eventDate": "2026-12-30"
+  },
+  {
+    "id": "BKG-3115",
+    "clientId": "CLT-1035",
+    "plannerId": "PLN-2256",
+    "name": "Pivora Training Summit (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 22000,
+    "eventDate": "2027-01-07"
+  },
+  {
+    "id": "BKG-3116",
+    "clientId": "CLT-1058",
+    "plannerId": "PLN-2012",
+    "name": "Xenara Training Summit (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 21000,
+    "eventDate": "2027-06-08"
+  },
+  {
+    "id": "BKG-3117",
+    "clientId": "CLT-1044",
+    "plannerId": "PLN-2233",
+    "name": "Beaconia Customer Conference (Ballroom)",
+    "status": "Cancelled",
+    "eventDate": "2026-07-30"
+  },
+  {
+    "id": "BKG-3118",
+    "clientId": "CLT-1025",
+    "plannerId": "PLN-2275",
+    "name": "Solvara Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 48500,
+    "eventDate": "2025-08-02"
+  },
+  {
+    "id": "BKG-3119",
+    "clientId": "CLT-1057",
+    "plannerId": null,
+    "name": "Riventa Board Retreat (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 16000,
+    "eventDate": "2027-05-23"
+  },
+  {
+    "id": "BKG-3120",
+    "clientId": "CLT-1008",
+    "plannerId": null,
+    "name": "Zephra Customer Conference (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 139500,
+    "eventDate": "2025-07-31"
+  },
+  {
+    "id": "BKG-3121",
+    "clientId": "CLT-1035",
+    "plannerId": "PLN-2089",
+    "name": "Pivora Product Launch (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 74000,
+    "eventDate": "2027-01-14"
+  },
+  {
+    "id": "BKG-3122",
+    "clientId": "CLT-1028",
+    "plannerId": "PLN-2132",
+    "name": "Quorra Annual Sales Kickoff (Ballroom)",
+    "status": "Completed",
+    "contractValue": 77000,
+    "eventDate": "2026-06-30"
+  },
+  {
+    "id": "BKG-3123",
+    "clientId": "CLT-1006",
+    "plannerId": "PLN-2250",
+    "name": "Trivana Annual Sales Kickoff (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 209500,
+    "eventDate": "2025-11-30"
+  },
+  {
+    "id": "BKG-3124",
+    "clientId": "CLT-1032",
+    "plannerId": null,
+    "name": "Kinetra Product Launch (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 90500,
+    "eventDate": "2027-02-12"
+  },
+  {
+    "id": "BKG-3125",
+    "clientId": "CLT-1022",
+    "plannerId": "PLN-2086",
+    "name": "Cerulea Customer Conference (Breakout Suite)",
+    "status": "Inquiry",
+    "contractValue": 245000,
+    "eventDate": "04/11/2027"
+  },
+  {
+    "id": "BKG-3126",
+    "clientId": "CLT-1024",
+    "plannerId": null,
+    "name": "Fenrix Annual Sales Kickoff (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 81000,
+    "eventDate": "08/10/2025"
+  },
+  {
+    "id": "BKG-3127",
+    "clientId": "CLT-1038",
+    "plannerId": null,
+    "name": "Nexova Customer Conference (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 127000,
+    "eventDate": "2027-02-25"
+  },
+  {
+    "id": "BKG-3128",
+    "clientId": "CLT-1035",
+    "plannerId": null,
+    "name": "Pivora Holiday Gala (Full Buyout)",
+    "status": "Deposit Received",
+    "contractValue": 20500,
+    "eventDate": "2026-12-23"
+  },
+  {
+    "id": "BKG-3129",
+    "clientId": "CLT-1033",
+    "plannerId": "PLN-2261",
+    "name": "Praxion Customer Conference (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": "203500",
+    "eventDate": "2027-06-06"
+  },
+  {
+    "id": "BKG-3130",
+    "clientId": "CLT-1021",
+    "plannerId": null,
+    "name": "Genvera Board Retreat (Ballroom)",
+    "status": "Completed",
+    "contractValue": 27500,
+    "eventDate": "2026-09-25"
+  },
+  {
+    "id": "BKG-3131",
+    "clientId": "CLT-1036",
+    "plannerId": "PLN-2079",
+    "name": "Arcadio Holiday Gala (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 33500,
+    "eventDate": "2027-03-10"
+  },
+  {
+    "id": "BKG-3132",
+    "clientId": "CLT-1057",
+    "plannerId": "PLN-2201",
+    "name": "Riventa Board Retreat (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 36000,
+    "eventDate": "2026-12-07"
+  },
+  {
+    "id": "BKG-3133",
+    "clientId": "CLT-1046",
+    "plannerId": "PLN-2005",
+    "name": "Envira Board Retreat (Full Buyout)",
+    "status": "Contract Sent",
+    "contractValue": 32500,
+    "eventDate": "2027-05-19"
+  },
+  {
+    "id": "BKG-3134",
+    "clientId": "CLT-1006",
+    "plannerId": "PLN-2161",
+    "name": "Trivana Training Summit (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 35000,
+    "eventDate": "01/05/2026"
+  },
+  {
+    "id": "BKG-3135",
+    "clientId": "CLT-1045",
+    "plannerId": "PLN-2140",
+    "name": "Halcyra Holiday Gala (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 22500,
+    "eventDate": "2026-11-10"
+  },
+  {
+    "id": "BKG-3136",
+    "clientId": "CLT-1032",
+    "plannerId": "PLN-2152",
+    "name": "Kinetra Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 134000,
+    "eventDate": "2026-02-10"
+  },
+  {
+    "id": "BKG-3137",
+    "clientId": "CLT-1038",
+    "plannerId": "PLN-2190",
+    "name": "Nexova Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 16500,
+    "eventDate": "2026-10-28"
+  },
+  {
+    "id": "BKG-3138",
+    "clientId": "CLT-1047",
+    "plannerId": "PLN-2150",
+    "name": "Vantara Board Retreat (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 25500,
+    "eventDate": "2027-03-20"
+  },
+  {
+    "id": "BKG-3139",
+    "clientId": "CLT-1050",
+    "plannerId": "PLN-2119",
+    "name": "Ultrex Annual Sales Kickoff (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 163500,
+    "eventDate": "2025-11-07"
+  },
+  {
+    "id": "BKG-3140",
+    "clientId": "CLT-1024",
+    "plannerId": "PLN-2230",
+    "name": "Fenrix Holiday Gala (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 78500,
+    "eventDate": "2026-10-01"
+  },
+  {
+    "id": "BKG-3141",
+    "clientId": "CLT-1060",
+    "plannerId": null,
+    "name": "Wyvern Product Launch (Ballroom)",
+    "status": "Completed",
+    "contractValue": 32000,
+    "eventDate": "2026-08-07"
+  },
+  {
+    "id": "BKG-3142",
+    "clientId": "CLT-1005",
+    "plannerId": null,
+    "name": "Kairo Product Launch (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 0,
+    "eventDate": "2027-05-13"
+  },
+  {
+    "id": "BKG-3143",
+    "clientId": "CLT-1021",
+    "plannerId": "PLN-2091",
+    "name": "Genvera Customer Conference (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": "$268,500.00",
+    "eventDate": "2027-01-06"
+  },
+  {
+    "id": "BKG-3144",
+    "clientId": "CLT-1009",
+    "plannerId": null,
+    "name": "Meridia Customer Conference (Ballroom)",
+    "status": "Completed",
+    "contractValue": 271000,
+    "eventDate": "2025-09-18"
+  },
+  {
+    "id": "BKG-3145",
+    "clientId": "CLT-1048",
+    "plannerId": null,
+    "name": "Ionix Customer Conference (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 214500,
+    "eventDate": "2026-11-18"
+  },
+  {
+    "id": "BKG-3146",
+    "clientId": "CLT-1016",
+    "plannerId": "PLN-2107",
+    "name": "Jovian Annual Sales Kickoff (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 119500,
+    "eventDate": "2026-07-27"
+  },
+  {
+    "id": "BKG-3147",
+    "clientId": "CLT-1058",
+    "plannerId": "PLN-2263",
+    "name": "Xenara Customer Conference (Ballroom)",
+    "status": "Completed",
+    "contractValue": 125000,
+    "eventDate": "2026-10-21"
+  },
+  {
+    "id": "BKG-3148",
+    "clientId": "CLT-1051",
+    "plannerId": "PLN-2219",
+    "name": "Delvo Holiday Gala (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 26000,
+    "eventDate": "2027-06-14"
+  },
+  {
+    "id": "BKG-3149",
+    "clientId": "CLT-1031",
+    "plannerId": "PLN-2278",
+    "name": "Yarvis Customer Conference (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 297000,
+    "eventDate": "2027-04-19"
+  },
+  {
+    "id": "BKG-3150",
+    "clientId": "CLT-1063",
+    "plannerId": null,
+    "name": "Altavance Holiday Gala (Ballroom)",
+    "status": "Completed",
+    "contractValue": 52500,
+    "eventDate": "2025-08-02"
+  },
+  {
+    "id": "BKG-3151",
+    "clientId": "CLT-1037",
+    "plannerId": "PLN-2104",
+    "name": "Zentro Product Launch (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 55500,
+    "eventDate": "2026-01-19"
+  },
+  {
+    "id": "BKG-3152",
+    "clientId": "CLT-1040",
+    "plannerId": "PLN-2251",
+    "name": "Dynara Annual Sales Kickoff (Ballroom)",
+    "status": "CANCELLED",
+    "contractValue": 184500,
+    "eventDate": "2026-04-17"
+  },
+  {
+    "id": "BKG-3153",
+    "clientId": "CLT-1017",
+    "plannerId": "PLN-2064",
+    "name": "Orbita Holiday Gala (Full Buyout)",
+    "status": "On Hold",
+    "contractValue": 40000,
+    "eventDate": "2026-08-08"
+  },
+  {
+    "id": "BKG-3154",
+    "clientId": "CLT-1040",
+    "plannerId": "PLN-2127",
+    "name": "Dynara Training Summit (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 74000,
+    "eventDate": "2027-06-29"
+  },
+  {
+    "id": "BKG-3155",
+    "clientId": "CLT-1030",
+    "plannerId": "PLN-2280",
+    "name": "Equira Annual Sales Kickoff (Breakout Suite)",
+    "status": "Contract Sent",
+    "contractValue": 48500,
+    "eventDate": "2027-02-24"
+  },
+  {
+    "id": "BKG-3156",
+    "clientId": "CLT-1012",
+    "plannerId": "PLN-2027",
+    "name": "Aurelia Product Launch (Full Buyout) ",
+    "status": "Completed",
+    "contractValue": 130000,
+    "eventDate": "2026-07-02"
+  },
+  {
+    "id": "BKG-3157",
+    "clientId": "CLT-1004",
+    "plannerId": null,
+    "name": "Omnira Training Summit (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 53000,
+    "eventDate": "2027-03-26"
+  },
+  {
+    "id": "BKG-3158",
+    "clientId": "CLT-1006",
+    "plannerId": null,
+    "name": "Trivana Training Summit (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 17000,
+    "eventDate": "2026-11-12"
+  },
+  {
+    "id": "BKG-3159",
+    "clientId": "CLT-1036",
+    "plannerId": null,
+    "name": "Arcadio Annual Sales Kickoff (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 182500,
+    "eventDate": "2027-05-21"
+  },
+  {
+    "id": "BKG-3160",
+    "clientId": "CLT-1003",
+    "plannerId": null,
+    "name": "Monarq Customer Conference (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 263000,
+    "eventDate": "2027-04-12"
+  },
+  {
+    "id": "BKG-3161",
+    "clientId": "CLT-1035",
+    "plannerId": "PLN-2999",
+    "name": "Pivora Product Launch (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 101500,
+    "eventDate": "2026-08-23"
+  },
+  {
+    "id": "BKG-3162",
+    "clientId": "CLT-1057",
+    "plannerId": "PLN-2094",
+    "name": "Riventa Annual Sales Kickoff (Ballroom)",
+    "status": "Completed",
+    "contractValue": 173500,
+    "eventDate": "2026-09-11"
+  },
+  {
+    "id": "BKG-3163",
+    "clientId": "CLT-1013",
+    "plannerId": "PLN-2247",
+    "name": "Radiana Training Summit (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 61000,
+    "eventDate": "2026-08-07T00:00:00.000Z"
+  },
+  {
+    "id": "BKG-3164",
+    "clientId": "CLT-1039",
+    "plannerId": null,
+    "name": "Novalis Board Retreat (Ballroom)",
+    "status": "Completed",
+    "contractValue": 41500,
+    "eventDate": "2026-09-11"
+  },
+  {
+    "id": "BKG-3165",
+    "clientId": "CLT-1047",
+    "plannerId": null,
+    "name": "Vantara Annual Sales Kickoff (Breakout Suite)",
+    "status": "tentative_hold",
+    "contractValue": 54500,
+    "eventDate": "2027-01-03"
+  },
+  {
+    "id": "BKG-3166",
+    "clientId": "CLT-1017",
+    "plannerId": "PLN-2175",
+    "name": "Orbita Annual Sales Kickoff (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 195000,
+    "eventDate": "2026-08-04"
+  },
+  {
+    "id": "BKG-3167",
+    "clientId": "CLT-1046",
+    "plannerId": "PLN-2005",
+    "name": "Envira Training Summit (Breakout Suite)",
+    "status": "Deposit Received",
+    "contractValue": null,
+    "eventDate": "2027-06-03"
+  },
+  {
+    "id": "BKG-3168",
+    "clientId": "CLT-1046",
+    "plannerId": "PLN-2222",
+    "name": "Envira Annual Sales Kickoff (Ballroom)",
+    "status": "Tentative-Hold",
+    "contractValue": 88000,
+    "eventDate": "2026-12-05"
+  },
+  {
+    "id": "BKG-3169",
+    "clientId": "CLT-1031",
+    "plannerId": null,
+    "name": "Yarvis Training Summit (Full Buyout)",
+    "status": "Contract Sent",
+    "contractValue": 67000,
+    "eventDate": "2027-03-19"
+  },
+  {
+    "id": "BKG-3170",
+    "clientId": "CLT-1030",
+    "plannerId": "PLN-2220",
+    "name": "Equira Customer Conference (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 259500
+  },
+  {
+    "id": "BKG-3171",
+    "clientId": "CLT-1008",
+    "plannerId": "PLN-2259",
+    "name": "Zephra Holiday Gala (Full Buyout)",
+    "status": "Completed",
+    "contractValue": 46500,
+    "eventDate": "2025-12-20"
+  },
+  {
+    "id": "BKG-3172",
+    "clientId": "CLT-1030",
+    "plannerId": "PLN-2018",
+    "name": "Equira Customer Conference (Breakout Suite)",
+    "status": "DEPOSIT RECEIVED",
+    "contractValue": 136500,
+    "eventDate": "2027-05-08"
+  },
+  {
+    "id": "BKG-3173",
+    "clientId": "CLT-1049",
+    "plannerId": "PLN-2154",
+    "name": "Elevra Board Retreat (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 41000,
+    "eventDate": "2027-02-16"
+  },
+  {
+    "id": "BKG-3174",
+    "clientId": "CLT-1022",
+    "plannerId": "PLN-2217",
+    "name": "Cerulea Holiday Gala (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 19500,
+    "eventDate": "12/03/2026"
+  },
+  {
+    "id": "BKG-3175",
+    "clientId": "CLT-1050",
+    "plannerId": "PLN-2210",
+    "name": "Ultrex Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 100000,
+    "eventDate": "2027-06-08"
+  },
+  {
+    "id": "BKG-3176",
+    "clientId": "CLT-1024",
+    "plannerId": null,
+    "name": "Fenrix Board Retreat (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 16000,
+    "eventDate": "2025-09-28"
+  },
+  {
+    "id": "BKG-3177",
+    "clientId": "CLT-1042",
+    "plannerId": "PLN-2267",
+    "name": "Cobaltia Holiday Gala (Full Buyout)",
+    "status": "Cancelled",
+    "contractValue": 68500,
+    "eventDate": "2026-06-26"
+  },
+  {
+    "id": "BKG-3178",
+    "clientId": "CLT-1062",
+    "plannerId": "PLN-2064",
+    "name": "Orbita Product Launch (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 25000,
+    "eventDate": "2026-02-02"
+  },
+  {
+    "id": "BKG-3179",
+    "clientId": "CLT-1061",
+    "plannerId": "PLN-2084",
+    "name": "Genvera Training Summit (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 31500,
+    "eventDate": "2027-03-15"
+  },
+  {
+    "id": "BKG-3180",
+    "clientId": "CLT-1027",
+    "plannerId": "PLN-2277",
+    "name": "Wavecrest Holiday Gala (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 79500,
+    "eventDate": "2025-08-20"
+  },
+  {
+    "id": "BKG-3181",
+    "clientId": "CLT-1054",
+    "plannerId": "PLN-2109",
+    "name": "Galvani Holiday Gala (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 33000,
+    "eventDate": "2027-06-11"
+  },
+  {
+    "id": "BKG-3182",
+    "clientId": "CLT-1034",
+    "plannerId": null,
+    "name": "Daltera Holiday Gala (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 46500,
+    "eventDate": "2026-01-14"
+  },
+  {
+    "id": "BKG-3183",
+    "clientId": "CLT-1045",
+    "plannerId": "PLN-2140",
+    "name": "Halcyra Product Launch (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 112500,
+    "eventDate": "2027-03-27"
+  },
+  {
+    "id": "BKG-3184",
+    "clientId": "CLT-1049",
+    "plannerId": "PLN-2170",
+    "name": "Elevra Product Launch (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 66500,
+    "eventDate": "2027-06-28"
+  },
+  {
+    "id": "BKG-3185",
+    "clientId": "CLT-1043",
+    "plannerId": null,
+    "name": "Luxara Customer Conference (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": "$96,000.00",
+    "eventDate": "2026-06-01"
+  },
+  {
+    "id": "BKG-3186",
+    "clientId": "CLT-1047",
+    "plannerId": "PLN-2248",
+    "name": "Vantara Board Retreat (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 18000,
+    "eventDate": "2026-05-12"
+  },
+  {
+    "id": "BKG-3187",
+    "clientId": "CLT-1017",
+    "plannerId": "PLN-2175",
+    "name": "Orbita Customer Conference (Ballroom)",
+    "status": "Deposit Received",
+    "contractValue": 160000,
+    "eventDate": "2027-03-18"
+  },
+  {
+    "id": "BKG-3188",
+    "clientId": "CLT-1006",
+    "plannerId": "PLN-2161",
+    "name": "Trivana Board Retreat (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": "19000",
+    "eventDate": "2027-03-09"
+  },
+  {
+    "id": "BKG-3189",
+    "clientId": "CLT-1019",
+    "plannerId": "PLN-2234",
+    "name": "Yondra Board Retreat (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 41500,
+    "eventDate": "2027-04-09"
+  },
+  {
+    "id": "BKG-3190",
+    "clientId": "CLT-1047",
+    "plannerId": "PLN-2283",
+    "name": "Vantara Board Retreat (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 29500,
+    "eventDate": "2025-10-03"
+  },
+  {
+    "id": "BKG-3191",
+    "clientId": "CLT-1052",
+    "plannerId": null,
+    "name": "Horizonte Customer Conference (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 279500,
+    "eventDate": "2025-12-08"
+  },
+  {
+    "id": "BKG-3192",
+    "clientId": "CLT-1052",
+    "plannerId": "PLN-2226",
+    "name": "Horizonte Training Summit (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 34500,
+    "eventDate": "2026-04-18"
+  },
+  {
+    "id": "BKG-3193",
+    "clientId": "CLT-1056",
+    "plannerId": null,
+    "name": "Lumora Customer Conference (Full Buyout)",
+    "status": "Deposit Received",
+    "contractValue": 129500,
+    "eventDate": "2027-06-15"
+  },
+  {
+    "id": "BKG-3194",
+    "clientId": "CLT-1034",
+    "plannerId": "PLN-2145",
+    "name": "Daltera Product Launch (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 62500,
+    "eventDate": "2027-04-19"
+  },
+  {
+    "id": "BKG-3195",
+    "clientId": "CLT-1031",
+    "plannerId": "PLN-2057",
+    "name": "Yarvis Annual Sales Kickoff (Ballroom)",
+    "status": "Cancelled",
+    "contractValue": 54500,
+    "eventDate": "2026-05-06"
+  },
+  {
+    "id": "BKG-3196",
+    "clientId": "CLT-1040",
+    "plannerId": "PLN-2251",
+    "name": "Dynara Board Retreat (Ballroom)",
+    "status": "Completed",
+    "contractValue": 24000,
+    "eventDate": "2026-11-08"
+  },
+  {
+    "id": "BKG-3197",
+    "clientId": "CLT-1016",
+    "plannerId": "PLN-2107",
+    "name": "Jovian Customer Conference (Breakout Suite)",
+    "status": "Cancelled",
+    "contractValue": 105500,
+    "eventDate": "2025-10-29"
+  },
+  {
+    "id": "BKG-3198",
+    "clientId": "CLT-1077",
+    "plannerId": "PLN-2036",
+    "name": "Zentro Holiday Gala (Ballroom)",
+    "status": "Inquiry",
+    "contractValue": 19000,
+    "eventDate": "2027-04-06"
+  },
+  {
+    "id": "BKG-3199",
+    "clientId": "CLT-1018",
+    "plannerId": "PLN-2158",
+    "name": "Corvana Holiday Gala (Ballroom)",
+    "status": "Contract Sent",
+    "contractValue": 47500,
+    "eventDate": "2027-01-05"
+  },
+  {
+    "id": "BKG-3200",
+    "clientId": "CLT-1043",
+    "plannerId": "PLN-2103",
+    "name": "Luxara Board Retreat (Breakout Suite)",
+    "status": "Completed",
+    "contractValue": 42500,
+    "eventDate": "2026-04-13"
+  },
+  {
+    "id": "BKG-3201",
+    "clientId": "CLT-1022",
+    "plannerId": "PLN-2029",
+    "name": "Cerulea Holiday Gala (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 44500,
+    "eventDate": "2027-04-06"
+  },
+  {
+    "id": "BKG-3202",
+    "clientId": "CLT-1016",
+    "plannerId": "PLN-2198",
+    "name": "Jovian Product Launch (Breakout Suite)",
+    "status": "Inquiry",
+    "contractValue": 34500,
+    "eventDate": "2027-06-28T00:00:00.000Z"
+  },
+  {
+    "id": "BKG-3203",
+    "clientId": "CLT-1008",
+    "plannerId": "PLN-2102",
+    "name": "Zephra Training Summit (Full Buyout)",
+    "status": "Tentative Hold",
+    "contractValue": 36000,
+    "eventDate": "2027-03-11"
+  },
+  {
+    "id": "BKG-3204",
+    "clientId": "CLT-1003",
+    "plannerId": "PLN-2101",
+    "name": "Monarq Training Summit (Ballroom)",
+    "status": "Completed",
+    "contractValue": 63000,
+    "eventDate": "2026-07-28"
+  },
+  {
+    "id": "BKG-3205",
+    "clientId": "CLT-1034",
+    "plannerId": "PLN-2106",
+    "name": "Daltera Holiday Gala (Full Buyout)",
+    "status": "Inquiry",
+    "contractValue": 86500,
+    "eventDate": "2027-01-27"
+  },
+  {
+    "id": "BKG-3206",
+    "clientId": "CLT-1044",
+    "plannerId": null,
+    "name": "Beaconia Product Launch (Ballroom)",
+    "status": "Tentative Hold",
+    "contractValue": 87500,
+    "eventDate": "2026-12-17"
+  },
+  {
+    "id": "BKG-3207",
+    "clientId": "CLT-1052",
+    "plannerId": null,
+    "name": "Horizonte Board Retreat (Ballroom)",
+    "status": "Completed",
+    "contractValue": 25000,
+    "eventDate": "2026-02-12"
+  }
+]

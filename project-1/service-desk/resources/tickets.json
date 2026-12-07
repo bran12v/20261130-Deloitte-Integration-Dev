@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "TKT-3001",
+    "clientId": "CLI-1031",
+    "requesterId": "REQ-2099",
+    "title": "Thorne: Backup restore (Incident)",
+    "status": "Resolved",
+    "billableAmount": 2250,
+    "dueDate": "2025-12-08"
+  },
+  {
+    "id": "TKT-3002",
+    "clientId": "CLI-1020",
+    "requesterId": "REQ-2069",
+    "title": "Calloway: VPN access request (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 475,
+    "dueDate": "2026-07-19"
+  },
+  {
+    "id": "TKT-3003",
+    "clientId": "CLI-1051",
+    "requesterId": null,
+    "title": "Langford: Backup restore (Change)",
+    "status": "In Progress",
+    "billableAmount": 650,
+    "dueDate": "2027-02-22"
+  },
+  {
+    "id": "TKT-3004",
+    "clientId": "CLI-1009",
+    "requesterId": "REQ-2178",
+    "title": "Ivers: Server patching (Incident)",
+    "status": "Resolved",
+    "billableAmount": 1175,
+    "dueDate": "2026-08-26"
+  },
+  {
+    "id": "TKT-3005",
+    "clientId": "CLI-1036",
+    "requesterId": "REQ-2105",
+    "title": "Bellamy: VPN access request (Incident)",
+    "status": "Resolved",
+    "billableAmount": 450,
+    "dueDate": "2025-12-21"
+  },
+  {
+    "id": "TKT-3006",
+    "clientId": "CLI-1025",
+    "requesterId": "REQ-2999",
+    "title": "Quinlan: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 750,
+    "dueDate": "2026-09-09"
+  },
+  {
+    "id": "TKT-3007",
+    "clientId": "CLI-1017",
+    "requesterId": null,
+    "title": "Ingersoll: Server patching (Incident)",
+    "status": "in progress",
+    "billableAmount": "1100",
+    "dueDate": "2027-06-08"
+  },
+  {
+    "id": "TKT-3008",
+    "clientId": "CLI-1009",
+    "requesterId": "REQ-2081",
+    "title": "Ivers: Email delivery issue (Service Request)",
+    "status": "Resolved",
+    "billableAmount": "925",
+    "dueDate": "2025-11-06"
+  },
+  {
+    "id": "TKT-3009",
+    "clientId": "CLI-1018",
+    "requesterId": null,
+    "title": "Kenward: Printer failure (Incident)",
+    "status": "Resolved",
+    "billableAmount": 200,
+    "dueDate": "2025-07-26"
+  },
+  {
+    "id": "TKT-3010",
+    "clientId": "CLI-1034",
+    "requesterId": null,
+    "title": "Voss: Email delivery issue (Incident)",
+    "status": "New",
+    "billableAmount": 1125,
+    "dueDate": "2027-03-08"
+  },
+  {
+    "id": "TKT-3011",
+    "clientId": "CLI-1059",
+    "requesterId": "REQ-2012",
+    "title": "Mercer: Backup restore (Incident)",
+    "status": "Resolved",
+    "billableAmount": 2875,
+    "dueDate": "2026-03-22"
+  },
+  {
+    "id": "TKT-3012",
+    "clientId": "CLI-1013",
+    "requesterId": null,
+    "title": "Delacroix: VPN access request (Incident)",
+    "status": "waiting on client",
+    "billableAmount": 500,
+    "dueDate": "2026-12-01"
+  },
+  {
+    "id": "TKT-3013",
+    "clientId": "CLI-1024",
+    "requesterId": "REQ-2267",
+    "title": "Abernathy: Email delivery issue (Change)",
+    "status": "Triaged",
+    "billableAmount": 525,
+    "dueDate": "2027-01-03T00:00:00.000Z"
+  },
+  {
+    "id": "TKT-3014",
+    "clientId": "CLI-1015",
+    "requesterId": "REQ-2108",
+    "title": "Whitaker: Workstation setup (Incident)",
+    "status": "Triaged",
+    "billableAmount": 225,
+    "dueDate": "2027-06-19"
+  },
+  {
+    "id": "TKT-3015",
+    "clientId": "CLI-1033",
+    "requesterId": null,
+    "title": "Tremont: VPN access request (Incident)",
+    "status": "Resolved",
+    "billableAmount": 100,
+    "dueDate": "2026-07-02"
+  },
+  {
+    "id": "TKT-3016",
+    "clientId": "CLI-1056",
+    "requesterId": "REQ-2155",
+    "title": "Alder: VPN access request (Incident)",
+    "status": "On Hold",
+    "billableAmount": 525,
+    "dueDate": "2026-08-07"
+  },
+  {
+    "id": "TKT-3017",
+    "clientId": "CLI-1050",
+    "requesterId": null,
+    "title": "Lindqvist: Server patching (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 1275,
+    "dueDate": "2026-10-22"
+  },
+  {
+    "id": "TKT-3018",
+    "clientId": "CLI-1048",
+    "requesterId": "REQ-2161",
+    "title": "Marchetti: Printer failure (Service Request)",
+    "status": "Cancelled",
+    "billableAmount": 275,
+    "dueDate": "2025-11-20"
+  },
+  {
+    "id": "TKT-3019",
+    "clientId": "CLI-1049",
+    "requesterId": "REQ-2047",
+    "title": "Corliss: Server patching (Incident)",
+    "status": "Triaged",
+    "billableAmount": 350,
+    "dueDate": "2027-03-31"
+  },
+  {
+    "id": "TKT-3020",
+    "clientId": "CLI-1004",
+    "requesterId": "REQ-2261",
+    "title": "Jardin: Server patching (Service Request)",
+    "status": "New",
+    "billableAmount": 500,
+    "dueDate": "2027-06-07"
+  },
+  {
+    "id": "TKT-3021",
+    "clientId": "CLI-1006",
+    "requesterId": "REQ-2222",
+    "title": "Brightwater: Printer failure (Incident)",
+    "status": "Triaged",
+    "billableAmount": 425,
+    "dueDate": "2027-04-11"
+  },
+  {
+    "id": "TKT-3022",
+    "clientId": "CLI-1028",
+    "requesterId": null,
+    "title": "Underwood: Email delivery issue (Change)",
+    "status": "Triaged",
+    "billableAmount": 625,
+    "dueDate": "2026-12-23"
+  },
+  {
+    "id": "TKT-3023",
+    "clientId": "CLI-1041",
+    "requesterId": null,
+    "title": "Rowan: Server patching (Service Request)",
+    "status": "New",
+    "billableAmount": 1275,
+    "dueDate": "2027-03-21"
+  },
+  {
+    "id": "TKT-3024",
+    "clientId": "CLI-1002",
+    "requesterId": "REQ-2078",
+    "title": "Jennings: VPN access request (Change)",
+    "status": "Triaged",
+    "billableAmount": "$575.00",
+    "dueDate": "2027-02-18"
+  },
+  {
+    "id": "TKT-3025",
+    "clientId": "CLI-1025",
+    "requesterId": null,
+    "title": "Quinlan: Email delivery issue (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 275,
+    "dueDate": "2025-07-06"
+  },
+  {
+    "id": "TKT-3026",
+    "clientId": "CLI-1021",
+    "requesterId": null,
+    "title": "Sutter: Email delivery issue (Incident)",
+    "status": "In Progress",
+    "billableAmount": 450,
+    "dueDate": "2027-05-02"
+  },
+  {
+    "id": "TKT-3027",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2259",
+    "title": "Dunbar: VPN access request (Incident)",
+    "status": "In Progress",
+    "billableAmount": 275,
+    "dueDate": "2027-05-10"
+  },
+  {
+    "id": "TKT-3028",
+    "clientId": "CLI-1039",
+    "requesterId": "REQ-2088",
+    "title": "Eastwood: Printer failure (Service Request)",
+    "status": "Cancelled",
+    "billableAmount": 275,
+    "dueDate": "2026-06-01"
+  },
+  {
+    "id": "TKT-3029",
+    "clientId": "CLI-1037",
+    "requesterId": "REQ-2084",
+    "title": "Jansen: Printer failure (Change) ",
+    "status": "Resolved",
+    "billableAmount": 200,
+    "dueDate": "01/05/2026"
+  },
+  {
+    "id": "TKT-3030",
+    "clientId": "CLI-0042",
+    "requesterId": "REQ-2028",
+    "title": "Whitaker: VPN access request (Change)",
+    "status": "Resolved",
+    "billableAmount": 150,
+    "dueDate": "2025-08-22"
+  },
+  {
+    "id": "TKT-3031",
+    "clientId": "CLI-1011",
+    "requesterId": "REQ-2208",
+    "title": "Daventry: VPN access request (Service Request)",
+    "status": "New",
+    "billableAmount": 450,
+    "dueDate": "2027-04-13"
+  },
+  {
+    "id": "TKT-3032",
+    "clientId": "CLI-1047",
+    "requesterId": "REQ-2254",
+    "title": "Sterling: VPN access request (Incident)",
+    "status": "Waiting on Client",
+    "billableAmount": 250,
+    "dueDate": "2027-04-03"
+  },
+  {
+    "id": "TKT-3033",
+    "clientId": "CLI-1004",
+    "requesterId": "REQ-2007",
+    "title": "Jardin: VPN access request (Change)",
+    "status": "Waiting on Client",
+    "billableAmount": 275,
+    "dueDate": "2027-01-07"
+  },
+  {
+    "id": "TKT-3034",
+    "clientId": "CLI-1053",
+    "requesterId": "REQ-2273",
+    "title": "Nyberg: Server patching (Incident)",
+    "status": "Resolved",
+    "billableAmount": 1350,
+    "dueDate": "2025-09-16"
+  },
+  {
+    "id": "TKT-3035",
+    "clientId": "CLI-1048",
+    "requesterId": "REQ-2113",
+    "title": "Marchetti: Backup restore (Incident)",
+    "status": "In Progress",
+    "billableAmount": 1700,
+    "dueDate": "2027-03-06"
+  },
+  {
+    "id": "TKT-3036",
+    "clientId": "CLI-1056",
+    "requesterId": null,
+    "title": "Alder: Printer failure (Change)",
+    "status": "New",
+    "billableAmount": 125,
+    "dueDate": "2027-02-06"
+  },
+  {
+    "id": "TKT-3037",
+    "clientId": "CLI-1060",
+    "requesterId": "REQ-2181",
+    "title": "Yeager: Email delivery issue (Change)",
+    "status": "In Progress",
+    "billableAmount": 375,
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "TKT-3038",
+    "clientId": "CLI-1005",
+    "requesterId": "REQ-2131",
+    "title": "Galloway: Backup restore (Incident)",
+    "status": "CANCELLED",
+    "billableAmount": 2075,
+    "dueDate": "2025-07-30"
+  },
+  {
+    "id": "TKT-3039",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2134",
+    "title": "Dunbar: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": null,
+    "dueDate": "2026-09-11"
+  },
+  {
+    "id": "TKT-3040",
+    "clientId": "CLI-1042",
+    "requesterId": "REQ-2149",
+    "title": "Oakley: Workstation setup (Incident)",
+    "status": "New",
+    "billableAmount": 475,
+    "dueDate": "2027-05-23"
+  },
+  {
+    "id": "TKT-3041",
+    "clientId": "CLI-1004",
+    "requesterId": "REQ-2007",
+    "title": "Jardin: VPN access request (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 100,
+    "dueDate": "2025-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "TKT-3042",
+    "clientId": "CLI-1040",
+    "requesterId": null,
+    "title": "Wendell: Workstation setup (Service Request)",
+    "status": "resolved",
+    "billableAmount": 600,
+    "dueDate": "2025-08-08"
+  },
+  {
+    "id": "TKT-3043",
+    "clientId": "CLI-1022",
+    "requesterId": "REQ-2257",
+    "title": "Hawthorne: Email delivery issue (Incident)",
+    "status": "triaged",
+    "billableAmount": "$825.00",
+    "dueDate": "2027-04-19"
+  },
+  {
+    "id": "TKT-3044",
+    "clientId": "CLI-1046",
+    "requesterId": "REQ-2137",
+    "title": "Fairbanks: Backup restore (Incident)",
+    "status": "In Progress",
+    "billableAmount": 400,
+    "dueDate": "2027-04-19"
+  },
+  {
+    "id": "TKT-3045",
+    "clientId": "CLI-1039",
+    "requesterId": "REQ-2163",
+    "title": "Eastwood: Server patching (Incident)",
+    "status": "Resolved",
+    "billableAmount": 1825,
+    "dueDate": "2025-11-03"
+  },
+  {
+    "id": "TKT-3046",
+    "clientId": "CLI-1046",
+    "requesterId": "REQ-2180",
+    "title": "Fairbanks: Backup restore (Incident)",
+    "status": "Cancelled",
+    "billableAmount": "2675",
+    "dueDate": "2025-10-24"
+  },
+  {
+    "id": "TKT-3047",
+    "clientId": "CLI-1048",
+    "requesterId": "REQ-2161",
+    "title": "Marchetti: Email delivery issue (Change)",
+    "status": "Resolved",
+    "billableAmount": 900,
+    "dueDate": "2026-04-30"
+  },
+  {
+    "id": "TKT-3048",
+    "clientId": "CLI-1005",
+    "requesterId": null,
+    "title": "Galloway: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 1475,
+    "dueDate": "2026-02-02"
+  },
+  {
+    "id": "TKT-3049",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2217",
+    "title": "Dunbar: Email delivery issue (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 425,
+    "dueDate": "2026-08-14"
+  },
+  {
+    "id": "TKT-3050",
+    "clientId": "CLI-1045",
+    "requesterId": "REQ-2117",
+    "title": "Greer: Server patching (Service Request)",
+    "status": "New",
+    "billableAmount": 1550,
+    "dueDate": "2027-02-05"
+  },
+  {
+    "id": "TKT-3051",
+    "clientId": "CLI-1038",
+    "requesterId": null,
+    "title": "Castellan: Backup restore (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 2750,
+    "dueDate": "2025-08-09"
+  },
+  {
+    "id": "TKT-3052",
+    "clientId": "CLI-1057",
+    "requesterId": "REQ-2175",
+    "title": "Pendleton: Email delivery issue (Change)",
+    "status": "In Progress",
+    "billableAmount": 775,
+    "dueDate": "01/24/2027"
+  },
+  {
+    "id": "TKT-3053",
+    "clientId": "CLI-1035",
+    "requesterId": "REQ-2265",
+    "title": "Ostrander: Printer failure (Incident)",
+    "status": " Resolved",
+    "billableAmount": 425,
+    "dueDate": "2026-10-24"
+  },
+  {
+    "id": "TKT-3054",
+    "clientId": "CLI-1031",
+    "requesterId": "REQ-2125",
+    "title": "Thorne: Server patching (Service Request)",
+    "status": "Escalated",
+    "billableAmount": 1875,
+    "dueDate": "2026-07-03"
+  },
+  {
+    "id": "TKT-3055",
+    "clientId": "CLI-1055",
+    "requesterId": "REQ-2219",
+    "title": "Prescott: Email delivery issue (Service Request)",
+    "status": "In Progress",
+    "billableAmount": 375,
+    "dueDate": "2027-04-10"
+  },
+  {
+    "id": "TKT-3056",
+    "clientId": "CLI-1008",
+    "requesterId": null,
+    "title": "Keller: Printer failure (Service Request)",
+    "status": "Cancelled",
+    "billableAmount": 400,
+    "dueDate": "2025-08-15"
+  },
+  {
+    "id": "TKT-3057",
+    "clientId": "CLI-1057",
+    "requesterId": "REQ-2243",
+    "title": "Pendleton: Server patching (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 325,
+    "dueDate": "2026-03-23"
+  },
+  {
+    "id": "TKT-3058",
+    "clientId": "CLI-1035",
+    "requesterId": "REQ-2266",
+    "title": "Ostrander: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 2225,
+    "dueDate": "2026-06-24"
+  },
+  {
+    "id": "TKT-3059",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2187",
+    "title": "Dunbar: Backup restore (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 3000,
+    "dueDate": "2026-12-30"
+  },
+  {
+    "id": "TKT-3060",
+    "clientId": "CLI-1034",
+    "requesterId": "REQ-2171",
+    "title": "Voss: Server patching (Incident)",
+    "status": "New",
+    "billableAmount": 1250,
+    "dueDate": "2027-03-26"
+  },
+  {
+    "id": "TKT-3061",
+    "clientId": "CLI-1019",
+    "requesterId": "REQ-2037",
+    "title": "Ulrich: Email delivery issue (Incident)",
+    "status": "Triaged",
+    "billableAmount": 125,
+    "dueDate": "2027-06-12"
+  },
+  {
+    "id": "TKT-3062",
+    "clientId": "CLI-1006",
+    "requesterId": null,
+    "title": "Brightwater: Printer failure (Incident)",
+    "status": "NEW",
+    "billableAmount": 250,
+    "dueDate": "2027-01-06"
+  },
+  {
+    "id": "TKT-3063",
+    "clientId": "CLI-1004",
+    "requesterId": "REQ-2159",
+    "title": "Jardin: Email delivery issue (Service Request)",
+    "status": "New",
+    "billableAmount": 350,
+    "dueDate": "2027-02-03"
+  },
+  {
+    "id": "TKT-3064",
+    "clientId": "CLI-1008",
+    "requesterId": "REQ-2251",
+    "title": "Keller: VPN access request (Incident)",
+    "status": "Resolved",
+    "billableAmount": 400,
+    "dueDate": "2026-03-15"
+  },
+  {
+    "id": "TKT-3065",
+    "clientId": "CLI-1020",
+    "requesterId": null,
+    "title": "Calloway: Email delivery issue (Service Request)",
+    "status": "Resolved",
+    "billableAmount": -375,
+    "dueDate": "2026-08-21"
+  },
+  {
+    "id": "TKT-3066",
+    "clientId": "CLI-1047",
+    "requesterId": null,
+    "title": "Sterling: VPN access request (Change)",
+    "status": "New",
+    "billableAmount": 0,
+    "dueDate": "2027-03-01"
+  },
+  {
+    "id": "TKT-3067",
+    "clientId": "CLI-1037",
+    "requesterId": "REQ-2206",
+    "title": "Jansen: Email delivery issue (Service Request)",
+    "status": "Waiting on Client",
+    "billableAmount": -1175,
+    "dueDate": "2027-05-08"
+  },
+  {
+    "id": "TKT-3068",
+    "clientId": "CLI-1026",
+    "requesterId": "REQ-2162",
+    "title": "Northcott: Workstation setup (Change)",
+    "status": "In Progress",
+    "billableAmount": 425,
+    "dueDate": "2027-05-13"
+  },
+  {
+    "id": "TKT-3069",
+    "clientId": "CLI-1035",
+    "requesterId": "REQ-2123",
+    "title": "Ostrander: Backup restore (Change)",
+    "status": "In Progress",
+    "billableAmount": 1550,
+    "dueDate": "2027-03-05T00:00:00.000Z"
+  },
+  {
+    "id": "TKT-3070",
+    "clientId": "CLI-1039",
+    "requesterId": null,
+    "title": "Eastwood: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 300,
+    "dueDate": "2026-02-07"
+  },
+  {
+    "id": "TKT-3071",
+    "clientId": "CLI-1014",
+    "requesterId": null,
+    "title": "  ",
+    "status": "Cancelled",
+    "billableAmount": 650,
+    "dueDate": "2026-08-03"
+  },
+  {
+    "id": "TKT-3072",
+    "clientId": "CLI-1020",
+    "requesterId": "REQ-2069",
+    "title": "Calloway: Server patching (Incident)",
+    "status": "Waiting on Client",
+    "billableAmount": 525,
+    "dueDate": "2027-06-02"
+  },
+  {
+    "id": "TKT-3073",
+    "clientId": "CLI-1023",
+    "requesterId": "REQ-2057",
+    "title": "Ellison: Workstation setup (Change)",
+    "status": "In Progress",
+    "billableAmount": 600,
+    "dueDate": "2027-04-05"
+  },
+  {
+    "id": "TKT-3074",
+    "clientId": "CLI-1061",
+    "requesterId": "REQ-2191",
+    "title": "Hargrove: VPN access request (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 475,
+    "dueDate": "2026-07-12"
+  },
+  {
+    "id": "TKT-3075",
+    "clientId": "CLI-1009",
+    "requesterId": "REQ-2263",
+    "title": "Ivers: Email delivery issue (Incident)",
+    "status": "Resolved",
+    "billableAmount": 600,
+    "dueDate": "2025-09-23"
+  },
+  {
+    "id": "TKT-3076",
+    "clientId": "CLI-1022",
+    "requesterId": "REQ-2257",
+    "title": "Hawthorne: Printer failure (Incident)",
+    "status": "In Progress",
+    "billableAmount": 75,
+    "dueDate": "2027-03-10"
+  },
+  {
+    "id": "TKT-3077",
+    "clientId": "CLI-1038",
+    "requesterId": "REQ-2013",
+    "title": "Castellan: Printer failure (Incident)",
+    "status": "Resolved",
+    "billableAmount": 150,
+    "dueDate": "2026-05-02"
+  },
+  {
+    "id": "TKT-3078",
+    "clientId": "CLI-1042",
+    "requesterId": null,
+    "title": "Oakley: Printer failure (Incident)",
+    "status": "Resolved",
+    "billableAmount": 125,
+    "dueDate": "2025-07-13"
+  },
+  {
+    "id": "TKT-3079",
+    "clientId": "CLI-1044",
+    "requesterId": "REQ-2126",
+    "title": "Everly: Workstation setup (Change) ",
+    "status": "Waiting on Client",
+    "billableAmount": 275,
+    "dueDate": "2027-02-16"
+  },
+  {
+    "id": "TKT-3080",
+    "clientId": "CLI-1037",
+    "requesterId": "REQ-2206",
+    "title": "Jansen: Email delivery issue (Service Request)",
+    "status": "New",
+    "billableAmount": 425,
+    "dueDate": "2027-05-03"
+  },
+  {
+    "id": "TKT-3081",
+    "clientId": "CLI-1040",
+    "requesterId": "REQ-2147",
+    "title": "Wendell: VPN access request (Change)",
+    "status": "New",
+    "billableAmount": 400,
+    "dueDate": "2027-04-29"
+  },
+  {
+    "id": "TKT-3082",
+    "clientId": "CLI-1021",
+    "requesterId": "REQ-2097",
+    "title": "Sutter: Server patching (Incident)",
+    "status": "New",
+    "billableAmount": 1400,
+    "dueDate": "2027-04-02"
+  },
+  {
+    "id": "TKT-3083",
+    "clientId": "CLI-1010",
+    "requesterId": null,
+    "title": "Morrow: Server patching (Change)",
+    "status": "In Progress",
+    "billableAmount": 1225,
+    "dueDate": "2027-01-17"
+  },
+  {
+    "id": "TKT-3084",
+    "clientId": "CLI-1032",
+    "requesterId": null,
+    "title": "Hollister: VPN access request (Incident)",
+    "status": "Resolved",
+    "billableAmount": 425,
+    "dueDate": "2026-07-01"
+  },
+  {
+    "id": "TKT-3085",
+    "clientId": "CLI-1010",
+    "requesterId": "REQ-2121",
+    "title": "Morrow: VPN access request (Change)",
+    "status": "waiting_on_client",
+    "billableAmount": 225,
+    "dueDate": "05/29/2027"
+  },
+  {
+    "id": "TKT-3086",
+    "clientId": "CLI-1056",
+    "requesterId": "REQ-2143",
+    "title": "Alder: VPN access request (Change)",
+    "status": "Cancelled",
+    "billableAmount": 550,
+    "dueDate": "2026-08-19"
+  },
+  {
+    "id": "TKT-3087",
+    "clientId": "CLI-1035",
+    "requesterId": "REQ-2123",
+    "title": "Ostrander: Server patching (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 1975,
+    "dueDate": "2027-01-11"
+  },
+  {
+    "id": "TKT-3088",
+    "clientId": "CLI-1053",
+    "requesterId": "REQ-2273",
+    "title": "Nyberg: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 375,
+    "dueDate": "2026-03-25"
+  },
+  {
+    "id": "TKT-3089",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2165",
+    "title": "Dunbar: Email delivery issue (Incident)",
+    "status": "New",
+    "billableAmount": 475,
+    "dueDate": "2027-05-18"
+  },
+  {
+    "id": "TKT-3090",
+    "clientId": "CLI-1054",
+    "requesterId": "REQ-2032",
+    "title": "Radcliffe: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": "$300.00",
+    "dueDate": "2025-08-31"
+  },
+  {
+    "id": "TKT-3091",
+    "clientId": "CLI-1008",
+    "requesterId": "REQ-2172",
+    "title": "Keller: Email delivery issue (Service Request) ",
+    "status": "New",
+    "billableAmount": 100,
+    "dueDate": "2026-12-06"
+  },
+  {
+    "id": "TKT-3092",
+    "clientId": "CLI-1010",
+    "requesterId": "REQ-2121",
+    "title": "Morrow: Printer failure (Change)",
+    "status": "In Progress",
+    "billableAmount": 425,
+    "dueDate": "2027-04-11"
+  },
+  {
+    "id": "TKT-3093",
+    "clientId": "CLI-1016",
+    "requesterId": "REQ-2228",
+    "title": "Birch Lane: Backup restore (Incident)",
+    "status": "Triaged",
+    "billableAmount": 2125,
+    "dueDate": "05/09/2027"
+  },
+  {
+    "id": "TKT-3094",
+    "clientId": "CLI-1019",
+    "requesterId": "REQ-2186",
+    "title": "Ulrich: Server patching (Incident)",
+    "status": "Resolved",
+    "billableAmount": 450,
+    "dueDate": "2025-08-15"
+  },
+  {
+    "id": "TKT-3095",
+    "clientId": "CLI-1077",
+    "requesterId": "REQ-2100",
+    "title": "Calloway: Email delivery issue (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 850,
+    "dueDate": "2026-10-06"
+  },
+  {
+    "id": "TKT-3096",
+    "clientId": "CLI-1045",
+    "requesterId": "REQ-2211",
+    "title": "Greer: Workstation setup (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 900,
+    "dueDate": "2026-09-12"
+  },
+  {
+    "id": "TKT-3097",
+    "clientId": "CLI-1004",
+    "requesterId": null,
+    "title": "Jardin: Server patching (Change)",
+    "status": "New",
+    "billableAmount": 1850,
+    "dueDate": "2026-12-19"
+  },
+  {
+    "id": "TKT-3098",
+    "clientId": "CLI-1043",
+    "requesterId": null,
+    "title": "Novak: Email delivery issue (Incident)",
+    "status": "In Progress",
+    "billableAmount": 250,
+    "dueDate": "2027-04-15"
+  },
+  {
+    "id": "TKT-3099",
+    "clientId": "CLI-1037",
+    "requesterId": "REQ-2084",
+    "title": "Jansen: Printer failure (Service Request)",
+    "status": "New",
+    "billableAmount": 375,
+    "dueDate": "2027-03-07"
+  },
+  {
+    "id": "TKT-3100",
+    "clientId": "CLI-1050",
+    "requesterId": "REQ-2046",
+    "title": "Lindqvist: Backup restore (Service Request)",
+    "status": "Cancelled",
+    "billableAmount": 2700,
+    "dueDate": "2026-07-07"
+  },
+  {
+    "id": "TKT-3101",
+    "clientId": "CLI-1018",
+    "requesterId": "REQ-2122",
+    "title": "Kenward: Printer failure (Incident)",
+    "status": "Waiting on Client",
+    "billableAmount": 100,
+    "dueDate": "2027-01-11"
+  },
+  {
+    "id": "TKT-3102",
+    "clientId": "CLI-1045",
+    "requesterId": "REQ-2087",
+    "title": "Greer: Server patching (Change)",
+    "status": "Triaged",
+    "billableAmount": 1925,
+    "dueDate": "06/21/2027"
+  },
+  {
+    "id": "TKT-3103",
+    "clientId": "CLI-1052",
+    "requesterId": "REQ-2065",
+    "title": "Finch: Server patching (Change)",
+    "status": "Cancelled",
+    "billableAmount": 2000,
+    "dueDate": "2025-10-26"
+  },
+  {
+    "id": "TKT-3104",
+    "clientId": "CLI-1044",
+    "requesterId": null,
+    "title": "Everly: Backup restore (Service Request)",
+    "status": "Waiting on Client",
+    "billableAmount": 875,
+    "dueDate": "02/15/2027"
+  },
+  {
+    "id": "TKT-3105",
+    "clientId": "CLI-1050",
+    "requesterId": "REQ-2153",
+    "title": "Lindqvist: Server patching (Service Request)",
+    "status": "Cancelled",
+    "billableAmount": 950,
+    "dueDate": "2026-02-28"
+  },
+  {
+    "id": "TKT-3106",
+    "clientId": "CLI-1041",
+    "requesterId": "REQ-2124",
+    "title": "Rowan: Server patching (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 1850,
+    "dueDate": "2026-05-07"
+  },
+  {
+    "id": "TKT-3107",
+    "clientId": "CLI-1011",
+    "requesterId": null,
+    "title": "Daventry: Server patching (Service Request)",
+    "status": "New",
+    "billableAmount": 475,
+    "dueDate": "2027-03-30"
+  },
+  {
+    "id": "TKT-3108",
+    "clientId": "CLI-1037",
+    "requesterId": null,
+    "title": "Jansen: Server patching (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 825,
+    "dueDate": "2027-03-25"
+  },
+  {
+    "id": "TKT-3109",
+    "clientId": "CLI-1060",
+    "requesterId": "REQ-2181",
+    "title": "Yeager: Workstation setup (Incident)",
+    "status": "Triaged",
+    "billableAmount": 800,
+    "dueDate": "2026-12-20"
+  },
+  {
+    "id": "TKT-3110",
+    "clientId": "CLI-1018",
+    "requesterId": null,
+    "title": "Kenward: Email delivery issue (Incident)",
+    "status": "New",
+    "billableAmount": 325,
+    "dueDate": "2026-12-13"
+  },
+  {
+    "id": "TKT-3111",
+    "clientId": "CLI-1026",
+    "requesterId": null,
+    "title": "Northcott: Workstation setup (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 700,
+    "dueDate": "2026-05-06"
+  },
+  {
+    "id": "TKT-3112",
+    "clientId": "CLI-1056",
+    "requesterId": "REQ-2156",
+    "title": "Alder: Email delivery issue (Change)",
+    "status": "New",
+    "billableAmount": 1150,
+    "dueDate": "2027-02-12"
+  },
+  {
+    "id": "TKT-3113",
+    "clientId": "CLI-1052",
+    "requesterId": "REQ-2053",
+    "title": "Finch: Email delivery issue (Service Request)",
+    "status": "new ",
+    "billableAmount": 475,
+    "dueDate": "2027-04-18"
+  },
+  {
+    "id": "TKT-3114",
+    "clientId": "CLI-1014",
+    "requesterId": "REQ-2059",
+    "title": "Vance: Printer failure (Incident)",
+    "status": "New",
+    "billableAmount": 150,
+    "dueDate": "2027-03-31"
+  },
+  {
+    "id": "TKT-3115",
+    "clientId": "CLI-1056",
+    "requesterId": "REQ-2048",
+    "title": "Alder: Server patching (Change)",
+    "status": "New",
+    "billableAmount": 375,
+    "dueDate": "2027-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "TKT-3116",
+    "clientId": "CLI-1030",
+    "requesterId": "REQ-2120",
+    "title": "Dunbar: Email delivery issue (Incident)",
+    "status": "In Progress",
+    "billableAmount": 925,
+    "dueDate": "2027-02-11"
+  },
+  {
+    "id": "TKT-3117",
+    "clientId": "CLI-1045",
+    "requesterId": "REQ-2117",
+    "title": "Greer: Backup restore (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 2375,
+    "dueDate": "2025-08-02"
+  },
+  {
+    "id": "TKT-3118",
+    "clientId": "CLI-1029",
+    "requesterId": "REQ-2264",
+    "title": "Fontaine: Workstation setup (Service Request)",
+    "status": "New",
+    "billableAmount": 250,
+    "dueDate": "2027-05-25"
+  },
+  {
+    "id": "TKT-3119",
+    "clientId": "CLI-1017",
+    "requesterId": "REQ-2142",
+    "title": "Ingersoll: Workstation setup (Incident)",
+    "status": "Resolved",
+    "billableAmount": 700,
+    "dueDate": "2026-07-29"
+  },
+  {
+    "id": "TKT-3120",
+    "clientId": "CLI-1054",
+    "requesterId": "REQ-2079",
+    "title": "Radcliffe: Email delivery issue (Incident)",
+    "status": "in_progress",
+    "billableAmount": 950,
+    "dueDate": "2027-02-09"
+  },
+  {
+    "id": "TKT-3121",
+    "clientId": "CLI-1027",
+    "requesterId": "REQ-2111",
+    "title": "Ives: Email delivery issue (Incident)",
+    "status": "In Progress",
+    "billableAmount": 975,
+    "dueDate": "2027-06-16"
+  },
+  {
+    "id": "TKT-3122",
+    "clientId": "CLI-1063",
+    "requesterId": "REQ-2036",
+    "title": "Calloway: Backup restore (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 1000,
+    "dueDate": "2027-05-13"
+  },
+  {
+    "id": "TKT-3123",
+    "clientId": "CLI-1011",
+    "requesterId": "REQ-2223",
+    "title": "Daventry: VPN access request (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 225,
+    "dueDate": "2025-10-25"
+  },
+  {
+    "id": "TKT-3124",
+    "clientId": "CLI-1064",
+    "requesterId": "REQ-2041",
+    "title": "Kincaid: VPN access request (Change)",
+    "status": "Resolved",
+    "billableAmount": 225,
+    "dueDate": "2026-09-27"
+  },
+  {
+    "id": "TKT-3125",
+    "clientId": "CLI-1008",
+    "requesterId": null,
+    "title": "Keller: Printer failure (Change)",
+    "status": "Resolved",
+    "billableAmount": 350,
+    "dueDate": "2026-06-06"
+  },
+  {
+    "id": "TKT-3126",
+    "clientId": "CLI-1041",
+    "requesterId": "REQ-2095",
+    "title": "Rowan: Workstation setup (Change)",
+    "status": "New",
+    "billableAmount": 700,
+    "dueDate": "2027-02-13"
+  },
+  {
+    "id": "TKT-3127",
+    "clientId": "CLI-1004",
+    "requesterId": "REQ-2230",
+    "title": "Jardin: Workstation setup (Change)",
+    "status": "Cancelled",
+    "billableAmount": 275,
+    "dueDate": "2025-12-06"
+  },
+  {
+    "id": "TKT-3128",
+    "clientId": "CLI-1052",
+    "requesterId": null,
+    "title": "Finch: VPN access request (Change)",
+    "status": "Resolved",
+    "billableAmount": 125,
+    "dueDate": "2026-03-01"
+  },
+  {
+    "id": "TKT-3129",
+    "clientId": "CLI-1054",
+    "requesterId": "REQ-2032",
+    "title": "Radcliffe: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 125,
+    "dueDate": "2026-06-30"
+  },
+  {
+    "id": "TKT-3130",
+    "clientId": "CLI-1002",
+    "requesterId": "REQ-2244",
+    "title": "Jennings: Printer failure (Change)",
+    "status": "In Progress",
+    "billableAmount": "$425.00",
+    "dueDate": "2027-05-14"
+  },
+  {
+    "id": "TKT-3131",
+    "clientId": "CLI-1026",
+    "requesterId": null,
+    "title": "Northcott: Server patching (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 800,
+    "dueDate": "2026-03-22"
+  },
+  {
+    "id": "TKT-3132",
+    "clientId": "CLI-1002",
+    "requesterId": "REQ-2002",
+    "title": "Jennings: Printer failure (Incident)",
+    "status": "Triaged",
+    "billableAmount": 325
+  },
+  {
+    "id": "TKT-3133",
+    "clientId": "CLI-1043",
+    "requesterId": "REQ-2119",
+    "title": "Novak: Email delivery issue (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 200,
+    "dueDate": "10/19/2025"
+  },
+  {
+    "id": "TKT-3134",
+    "clientId": "CLI-1037",
+    "requesterId": null,
+    "title": "Jansen: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 2250,
+    "dueDate": "2026-03-28"
+  },
+  {
+    "id": "TKT-3135",
+    "clientId": "CLI-1023",
+    "requesterId": "REQ-2057",
+    "title": "Ellison: Printer failure (Change)",
+    "status": "New",
+    "billableAmount": 125,
+    "dueDate": "2027-01-04"
+  },
+  {
+    "id": "TKT-3136",
+    "clientId": "CLI-1021",
+    "requesterId": "REQ-2188",
+    "title": "Sutter: Workstation setup (Incident)",
+    "status": "Waiting-on-Client",
+    "billableAmount": 750,
+    "dueDate": "2026-12-09"
+  },
+  {
+    "id": "TKT-3137",
+    "clientId": "CLI-1003",
+    "requesterId": "REQ-2001",
+    "title": "Lowell: Server patching (Service Request)",
+    "status": "In-Progress",
+    "billableAmount": 2125,
+    "dueDate": "2027-01-26"
+  },
+  {
+    "id": "TKT-3138",
+    "clientId": "CLI-1044",
+    "requesterId": "REQ-2014",
+    "title": "Everly: Backup restore (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 400,
+    "dueDate": "2026-03-23"
+  },
+  {
+    "id": "TKT-3139",
+    "clientId": "CLI-1023",
+    "requesterId": "REQ-2093",
+    "title": "Ellison: Workstation setup (Incident)",
+    "status": "Resolved",
+    "billableAmount": 900,
+    "dueDate": "2026-07-01"
+  },
+  {
+    "id": "TKT-3140",
+    "clientId": "CLI-1042",
+    "requesterId": "REQ-2232",
+    "title": "Oakley: Workstation setup (Incident)",
+    "status": "New",
+    "billableAmount": 775,
+    "dueDate": "2027-04-13"
+  },
+  {
+    "id": "TKT-3141",
+    "clientId": "CLI-1032",
+    "requesterId": "REQ-2086",
+    "title": "Hollister: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 350,
+    "dueDate": "2025-11-27"
+  },
+  {
+    "id": "TKT-3142",
+    "clientId": "CLI-1049",
+    "requesterId": null,
+    "title": "Corliss: Email delivery issue (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 600,
+    "dueDate": "2026-06-18"
+  },
+  {
+    "id": "TKT-3143",
+    "clientId": "CLI-1034",
+    "requesterId": "REQ-2194",
+    "title": "Voss: Printer failure (Incident)",
+    "status": "Waiting on Client",
+    "billableAmount": -425,
+    "dueDate": "2027-05-04"
+  },
+  {
+    "id": "TKT-3144",
+    "clientId": "CLI-1051",
+    "requesterId": "REQ-2034",
+    "title": "Langford: Printer failure (Change)",
+    "status": "Cancelled",
+    "billableAmount": 325,
+    "dueDate": "2026-11-18"
+  },
+  {
+    "id": "TKT-3145",
+    "clientId": "CLI-1009",
+    "requesterId": "REQ-2043",
+    "title": "Ivers: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 1175,
+    "dueDate": "2026-10-22"
+  },
+  {
+    "id": "TKT-3146",
+    "clientId": "CLI-1044",
+    "requesterId": "REQ-2014",
+    "title": "Everly: Server patching (Service Request)",
+    "status": "IN PROGRESS",
+    "billableAmount": 2300,
+    "dueDate": "2027-03-04"
+  },
+  {
+    "id": "TKT-3147",
+    "clientId": "CLI-1060",
+    "requesterId": null,
+    "title": "Yeager: Server patching (Incident)",
+    "status": "Resolved",
+    "billableAmount": 1725,
+    "dueDate": "2026-04-17"
+  },
+  {
+    "id": "TKT-3148",
+    "clientId": "CLI-1040",
+    "requesterId": "REQ-2140",
+    "title": "Wendell: Server patching (Change)",
+    "status": "In Progress",
+    "billableAmount": 1275,
+    "dueDate": "2027-04-23"
+  },
+  {
+    "id": "TKT-3149",
+    "clientId": "CLI-1005",
+    "requesterId": "REQ-2160",
+    "title": "Galloway: Server patching (Service Request)",
+    "status": "New",
+    "billableAmount": 2075,
+    "dueDate": "2027-01-16"
+  },
+  {
+    "id": "TKT-3150",
+    "clientId": "CLI-1055",
+    "requesterId": "REQ-2157",
+    "title": "Prescott: VPN access request (Incident)",
+    "status": "In Progress",
+    "billableAmount": 550,
+    "dueDate": "2026-12-19"
+  },
+  {
+    "id": "TKT-3151",
+    "clientId": "CLI-1044",
+    "requesterId": "REQ-2014",
+    "title": "Everly: VPN access request (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 600,
+    "dueDate": "2026-09-01"
+  },
+  {
+    "id": "TKT-3152",
+    "clientId": "CLI-1050",
+    "requesterId": null,
+    "title": "Lindqvist: Printer failure (Change)",
+    "status": "Resolved",
+    "billableAmount": 350,
+    "dueDate": "2025-10-15"
+  },
+  {
+    "id": "TKT-3153",
+    "clientId": "CLI-1035",
+    "requesterId": "REQ-2197",
+    "title": "Ostrander: Email delivery issue (Change)",
+    "status": "New",
+    "billableAmount": 0,
+    "dueDate": "05/27/2027"
+  },
+  {
+    "id": "TKT-3154",
+    "clientId": "CLI-1058",
+    "requesterId": "REQ-2270",
+    "title": "Garland: Printer failure (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 100,
+    "dueDate": "2025-12-22"
+  },
+  {
+    "id": "TKT-3155",
+    "clientId": "CLI-1048",
+    "requesterId": null,
+    "title": "Marchetti: Workstation setup (Change)",
+    "status": "In Progress",
+    "billableAmount": 550,
+    "dueDate": "2026-12-22"
+  },
+  {
+    "id": "TKT-3156",
+    "clientId": "CLI-1044",
+    "requesterId": "REQ-2119",
+    "title": "Everly: Server patching (Change)",
+    "status": "New",
+    "billableAmount": 975,
+    "dueDate": "2027-03-26"
+  },
+  {
+    "id": "TKT-3157",
+    "clientId": "CLI-1047",
+    "requesterId": "REQ-2239",
+    "title": "Sterling: Printer failure (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 125,
+    "dueDate": "2026-01-11"
+  },
+  {
+    "id": "TKT-3158",
+    "clientId": "CLI-1025",
+    "requesterId": "REQ-2018",
+    "title": "Quinlan: Workstation setup (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 650,
+    "dueDate": "2027-05-27"
+  },
+  {
+    "id": "TKT-3159",
+    "clientId": "CLI-1050",
+    "requesterId": "REQ-2173",
+    "title": "Lindqvist: Printer failure (Change)",
+    "status": "Cancelled",
+    "billableAmount": 225,
+    "dueDate": "2026-02-23"
+  },
+  {
+    "id": "TKT-3160",
+    "clientId": "CLI-1060",
+    "requesterId": null,
+    "title": "Yeager: Printer failure (Change)",
+    "status": "Cancelled",
+    "billableAmount": 75,
+    "dueDate": "2026-11-07"
+  },
+  {
+    "id": "TKT-3161",
+    "clientId": "CLI-1009",
+    "requesterId": "REQ-2081",
+    "title": "Ivers: Server patching (Change)",
+    "status": "Waiting on Client",
+    "billableAmount": 2100,
+    "dueDate": "2027-01-30"
+  },
+  {
+    "id": "TKT-3162",
+    "clientId": "CLI-1045",
+    "requesterId": "REQ-2234",
+    "title": "Greer: VPN access request (Service Request)",
+    "status": "Resolved",
+    "billableAmount": 375,
+    "dueDate": "2026-05-14"
+  },
+  {
+    "id": "TKT-3163",
+    "clientId": "CLI-1014",
+    "requesterId": "REQ-2112",
+    "title": "Vance: Printer failure (Incident)",
+    "status": "Resolved",
+    "billableAmount": 75,
+    "dueDate": "2025-07-23"
+  },
+  {
+    "id": "TKT-3164",
+    "clientId": "CLI-1020",
+    "requesterId": "REQ-2015",
+    "title": "Calloway: Email delivery issue (Change)",
+    "status": "Triaged",
+    "billableAmount": 750,
+    "dueDate": "2027-03-23"
+  },
+  {
+    "id": "TKT-3165",
+    "clientId": "CLI-1022",
+    "requesterId": "REQ-2114",
+    "title": "Hawthorne: Backup restore (Change)",
+    "status": "New",
+    "billableAmount": 800,
+    "dueDate": "2026-12-16"
+  },
+  {
+    "id": "TKT-3166",
+    "clientId": "CLI-1031",
+    "requesterId": "REQ-2129",
+    "title": "Thorne: Email delivery issue (Change)",
+    "status": "Waiting on Client",
+    "billableAmount": 150,
+    "dueDate": "2027-01-07"
+  },
+  {
+    "id": "TKT-3167",
+    "clientId": "CLI-1047",
+    "requesterId": "REQ-2254",
+    "title": "Sterling: Printer failure (Service Request)",
+    "status": "New",
+    "billableAmount": 450,
+    "dueDate": "2027-02-06"
+  },
+  {
+    "id": "TKT-3168",
+    "clientId": "CLI-1009",
+    "requesterId": null,
+    "title": "Ivers: VPN access request (Change)",
+    "status": "Resolved",
+    "billableAmount": 325,
+    "dueDate": "2026-02-10"
+  },
+  {
+    "id": "TKT-3169",
+    "clientId": "CLI-1047",
+    "requesterId": "REQ-2239",
+    "title": "Sterling: Email delivery issue (Change)",
+    "status": "New",
+    "billableAmount": 1050,
+    "dueDate": "2027-02-07"
+  },
+  {
+    "id": "TKT-3170",
+    "clientId": "CLI-1099",
+    "requesterId": null,
+    "title": "Eastwood: VPN access request (Change)",
+    "status": "Cancelled",
+    "billableAmount": 275,
+    "dueDate": "2026-03-04"
+  },
+  {
+    "id": "TKT-3171",
+    "clientId": "CLI-1059",
+    "requesterId": "REQ-2195",
+    "title": "Mercer: Workstation setup (Incident)",
+    "status": "New",
+    "billableAmount": 700,
+    "dueDate": "2027-01-22"
+  },
+  {
+    "id": "TKT-3172",
+    "clientId": "CLI-1051",
+    "requesterId": "REQ-2221",
+    "title": "Langford: Printer failure (Service Request)",
+    "status": "Waiting on Client",
+    "billableAmount": 250,
+    "dueDate": "2027-05-22"
+  },
+  {
+    "id": "TKT-3173",
+    "clientId": "CLI-1060",
+    "requesterId": null,
+    "title": "Yeager: VPN access request (Service Request)",
+    "status": "Waiting on Client",
+    "billableAmount": 550,
+    "dueDate": "2026-12-15"
+  },
+  {
+    "id": "TKT-3174",
+    "clientId": "CLI-1029",
+    "requesterId": null,
+    "title": "Fontaine: Server patching (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 1325,
+    "dueDate": "2026-10-06"
+  },
+  {
+    "id": "TKT-3175",
+    "clientId": "CLI-1052",
+    "requesterId": null,
+    "title": "Finch: Email delivery issue (Incident)",
+    "status": "In Progress",
+    "billableAmount": 300,
+    "dueDate": "2027-04-26"
+  },
+  {
+    "id": "TKT-3176",
+    "clientId": "CLI-1062",
+    "requesterId": "REQ-2198",
+    "title": "Ashby: Email delivery issue (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 675,
+    "dueDate": "2026-09-04"
+  },
+  {
+    "id": "TKT-3177",
+    "clientId": "CLI-1055",
+    "requesterId": "REQ-2179",
+    "title": "Prescott: Server patching (Change)",
+    "status": "Resolved",
+    "billableAmount": 975,
+    "dueDate": "2026-10-08"
+  },
+  {
+    "id": "TKT-3178",
+    "clientId": "CLI-1056",
+    "requesterId": "REQ-2220",
+    "title": "Alder: Server patching (Incident)",
+    "status": "Cancelled",
+    "billableAmount": 2075,
+    "dueDate": "2026-04-15"
+  },
+  {
+    "id": "TKT-3179",
+    "clientId": "CLI-1041",
+    "requesterId": null,
+    "title": "Rowan: Backup restore (Change)",
+    "status": "Cancelled",
+    "dueDate": "2026-09-25"
+  },
+  {
+    "id": "TKT-3180",
+    "clientId": "CLI-1015",
+    "requesterId": null,
+    "title": "Whitaker: VPN access request (Change)",
+    "status": "Cancelled",
+    "billableAmount": 450,
+    "dueDate": "2025-08-26"
+  },
+  {
+    "id": "TKT-3181",
+    "clientId": "CLI-1048",
+    "requesterId": "REQ-2193",
+    "title": "Marchetti: Email delivery issue (Service Request)",
+    "status": "Triaged",
+    "billableAmount": 325,
+    "dueDate": "2027-06-08"
+  },
+  {
+    "id": "TKT-3182",
+    "clientId": "CLI-1032",
+    "requesterId": "REQ-2042",
+    "title": "Hollister: Workstation setup (Incident)",
+    "status": "Triaged",
+    "billableAmount": 450,
+    "dueDate": "2027-01-03"
+  }
+]

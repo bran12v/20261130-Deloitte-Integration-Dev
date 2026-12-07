@@ -1,0 +1,574 @@
+[
+  {
+    "id": "CLT-1001",
+    "name": "Veridian Brands",
+    "industry": "Retail",
+    "website": "https://www.veridian-brands.example",
+    "phone": "(303) 555-0148",
+    "annualEventBudget": null
+  },
+  {
+    "id": "CLT-1002",
+    "name": "Tavira Automotive",
+    "industry": "Automotive",
+    "type": "Repeat Client",
+    "website": "https://www.tavira-automotive.example",
+    "phone": "617-555-0128",
+    "annualEventBudget": 912500
+  },
+  {
+    "id": "CLT-1003",
+    "name": "Monarq Bancorp",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": "https://www.monarq-bancorp.example",
+    "phone": "(206) 555-0117",
+    "annualEventBudget": 780000
+  },
+  {
+    "id": "CLT-1004",
+    "name": "Omnira Advisors",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": "https://www.omnira-advisors.example",
+    "phone": "303-555-0188",
+    "annualEventBudget": 460000
+  },
+  {
+    "id": "CLT-1005",
+    "name": "Kairo Outfitters",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.kairo-outfitters.example",
+    "phone": "1-512-555-0116",
+    "annualEventBudget": 855000
+  },
+  {
+    "id": "CLT-1006",
+    "name": "Trivana Capital",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": "https://www.trivana-capital.example",
+    "phone": "(206) 555-0123",
+    "annualEventBudget": 1287500
+  },
+  {
+    "id": "CLT-1007",
+    "name": "Univa Council",
+    "industry": "Professional Associations",
+    "type": "Prospect",
+    "website": "https://www.univa-council.example",
+    "phone": "919-555-0157",
+    "annualEventBudget": 462500
+  },
+  {
+    "id": "CLT-1008",
+    "name": "Zephra Pharma",
+    "industry": null,
+    "type": "Repeat Client",
+    "website": "https://www.zephra-pharma.example",
+    "phone": "206.555.0191",
+    "annualEventBudget": "762500"
+  },
+  {
+    "id": "CLT-1009",
+    "name": "Meridia Cloud",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.meridia-cloud.example",
+    "phone": "(415) 555-0169",
+    "annualEventBudget": 1010000
+  },
+  {
+    "id": "CLT-1010",
+    "name": "Fluxion Retail",
+    "industry": "Retail",
+    "type": "Repeat Client",
+    "website": "https://www.fluxion-retail.example",
+    "phone": "612-555-0195",
+    "annualEventBudget": 452500
+  },
+  {
+    "id": "CLT-1011",
+    "name": "Fortivo Advisors",
+    "industry": "Financial Services",
+    "type": "Agency",
+    "website": "https://www.fortivo-advisors.example",
+    "phone": "512-555-0178",
+    "annualEventBudget": 1380000
+  },
+  {
+    "id": "CLT-1012",
+    "name": "Aurelia Association",
+    "industry": "Professional Associations",
+    "type": "Agency",
+    "website": "https://www.aurelia-association.example",
+    "phone": "919-555-0189",
+    "annualEventBudget": 682500
+  },
+  {
+    "id": "CLT-1013",
+    "name": "Radiana Institute",
+    "industry": "Professional Associations",
+    "type": "Prospect",
+    "website": "https://www.radiana-institute.example",
+    "phone": "415-555-0155",
+    "annualEventBudget": 1012500
+  },
+  {
+    "id": "CLT-1014",
+    "name": "Helion Pharma",
+    "industry": "Pharmaceuticals",
+    "type": "Agency",
+    "website": "https://www.helion-pharma.example",
+    "phone": "919-555-0177",
+    "annualEventBudget": 1277500
+  },
+  {
+    "id": "CLT-1015",
+    "name": "Graviton Mutual",
+    "industry": "Insurance",
+    "type": "Agency",
+    "website": "https://www.graviton-mutual.example",
+    "phone": "512-555-0130",
+    "annualEventBudget": 392500
+  },
+  {
+    "id": "CLT-1016",
+    "name": "Jovian Retail",
+    "industry": "retail",
+    "type": "Repeat Client",
+    "website": "https://www.jovian-retail.example",
+    "phone": "206-555-0129",
+    "annualEventBudget": 480000
+  },
+  {
+    "id": "CLT-1017",
+    "name": "Orbita Capital",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": "https://www.orbita-capital.example",
+    "phone": "612-555-0186",
+    "annualEventBudget": 887500
+  },
+  {
+    "id": "CLT-1018",
+    "name": "Corvana Life Sciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.corvana-life-sciences.example",
+    "phone": "612.555.0108",
+    "annualEventBudget": 1047500
+  },
+  {
+    "id": "CLT-1019",
+    "name": "Yondra Biosciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.yondra-biosciences.example",
+    "phone": "4045550180",
+    "annualEventBudget": 1492500
+  },
+  {
+    "id": "CLT-1020",
+    "name": "Quantara College",
+    "industry": "Education",
+    "type": "Repeat Client",
+    "website": "https://www.quantara-college.example",
+    "phone": "702.555.0199",
+    "annualEventBudget": 550000
+  },
+  {
+    "id": "CLT-1021",
+    "name": "Genvera Biosciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.genvera-biosciences.example",
+    "phone": "612.555.0109",
+    "annualEventBudget": 857500
+  },
+  {
+    "id": "CLT-1022",
+    "name": "Cerulea Dealer Group",
+    "industry": "Automotive",
+    "type": "Repeat Client",
+    "website": "https://www.cerulea-dealer-group.example",
+    "phone": "415-555-0116",
+    "annualEventBudget": 580000
+  },
+  {
+    "id": "CLT-1023",
+    "name": "Xylo Biosciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.xylo-biosciences.example",
+    "phone": "206-555-0185",
+    "annualEventBudget": "$1,400,000"
+  },
+  {
+    "id": "CLT-1024",
+    "name": "Fenrix Society",
+    "industry": "Professional Associations",
+    "type": "Repeat Client",
+    "website": "https://www.fenrix-society.example",
+    "phone": "312-555-0107",
+    "annualEventBudget": null
+  },
+  {
+    "id": "CLT-1025",
+    "name": "Solvara Institute",
+    "industry": "Professional Associations",
+    "type": "Prospect",
+    "website": "https://www.solvara-institute.example",
+    "phone": "3035550159",
+    "annualEventBudget": 1332500
+  },
+  {
+    "id": "CLT-1026",
+    "name": "Jubila Mutual",
+    "industry": "Insurance",
+    "type": "Prospect",
+    "website": "https://www.jubila-mutual.example",
+    "phone": "404-555-0126",
+    "annualEventBudget": 662500
+  },
+  {
+    "id": "CLT-1027",
+    "name": "Wavecrest Insurance",
+    "industry": "Insurance",
+    "type": "Repeat Client",
+    "website": "https://www.wavecrest-insurance.example",
+    "phone": "617-555-0135",
+    "annualEventBudget": 517500
+  },
+  {
+    "id": "CLT-1028",
+    "name": "Quorra Motors",
+    "industry": "Automotive",
+    "type": "Prospect",
+    "phone": "617-555-0135",
+    "annualEventBudget": 1437500
+  },
+  {
+    "id": "CLT-1029",
+    "name": "Altavance College",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.altavance-college.example",
+    "phone": "312-555-0197",
+    "annualEventBudget": 757500
+  },
+  {
+    "id": "CLT-1030",
+    "name": "Equira Life Sciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.equira-life-sciences.example",
+    "phone": "612-555-0121",
+    "annualEventBudget": 1387500
+  },
+  {
+    "id": "CLT-1031",
+    "name": "Yarvis Stores",
+    "industry": "Retail",
+    "type": "Repeat Client",
+    "website": "https://www.yarvis-stores.example",
+    "phone": "512-555-0131",
+    "annualEventBudget": 1097500
+  },
+  {
+    "id": "CLT-1032",
+    "name": "Kinetra College",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.kinetra-college.example",
+    "phone": "(512) 555-0152",
+    "annualEventBudget": 587500
+  },
+  {
+    "id": "CLT-1033",
+    "name": "Praxion Academy  ",
+    "industry": "Education",
+    "type": "prospect",
+    "website": "https://www.praxion-academy.example",
+    "phone": "303.555.0129",
+    "annualEventBudget": 1110000
+  },
+  {
+    "id": "CLT-1034",
+    "name": "Daltera Stores",
+    "industry": "Retail",
+    "type": "Agency",
+    "website": "https://www.daltera-stores.example",
+    "phone": "702-555-0158",
+    "annualEventBudget": 162500
+  },
+  {
+    "id": "CLT-1035",
+    "name": "Pivora Digital",
+    "industry": "Technology",
+    "type": "Repeat Client",
+    "website": "https://www.pivora-digital.example",
+    "phone": "(303) 555-0189",
+    "annualEventBudget": 815000
+  },
+  {
+    "id": "CLT-1036",
+    "name": "Arcadio Motors",
+    "industry": "AUTOMOTIVE",
+    "type": "Repeat Client",
+    "website": "https://www.arcadio-motors.example",
+    "phone": "312-555-0118",
+    "annualEventBudget": 335000
+  },
+  {
+    "id": "CLT-1037",
+    "name": "Zentro Society",
+    "industry": "Professional Associations",
+    "type": "Agency",
+    "website": "https://www.zentro-society.example",
+    "phone": "312-555-0148",
+    "annualEventBudget": 1090000
+  },
+  {
+    "id": "CLT-1038",
+    "name": "Nexova Bancorp",
+    "type": "Prospect",
+    "website": "https://www.nexova-bancorp.example",
+    "phone": "(512) 555-0178",
+    "annualEventBudget": 1192500
+  },
+  {
+    "id": "CLT-1039",
+    "name": "Novalis Cloud",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.novalis-cloud.example",
+    "phone": "404-555-0168",
+    "annualEventBudget": 62500
+  },
+  {
+    "id": "CLT-1040",
+    "name": "  Dynara University",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.dynara-university.example",
+    "phone": "206-555-0173",
+    "annualEventBudget": 560000
+  },
+  {
+    "id": "CLT-1041",
+    "name": "Innovara Motors",
+    "industry": "Automotive ",
+    "type": "Prospect",
+    "website": "https://www.innovara-motors.example",
+    "phone": "555-0107",
+    "annualEventBudget": 1180000
+  },
+  {
+    "id": "CLT-1042",
+    "name": "Cobaltia Wealth Partners",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": "https://www.cobaltia-wealth-partners.example ",
+    "phone": "512-555-0155",
+    "annualEventBudget": 982500
+  },
+  {
+    "id": "CLT-1043",
+    "name": "Luxara Wealth Partners",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": "https://www.luxara-wealth-partners.example",
+    "phone": "919-555-0139",
+    "annualEventBudget": 1415000
+  },
+  {
+    "id": "CLT-1044",
+    "name": "Beaconia Life Sciences",
+    "industry": "Pharmaceuticals",
+    "type": " Prospect",
+    "website": "https://www.beaconia-life-sciences.example",
+    "phone": "206.555.0114",
+    "annualEventBudget": "$1,120,000"
+  },
+  {
+    "id": "CLT-1045",
+    "name": "Halcyra Pharma",
+    "industry": "Sports",
+    "type": "PROSPECT",
+    "website": "https://www.halcyra-pharma.example",
+    "phone": "(312) 555-0105",
+    "annualEventBudget": 37500
+  },
+  {
+    "id": "CLT-1046",
+    "name": "Envira Assurance",
+    "industry": "Insurance",
+    "type": "Repeat Client",
+    "website": "https://www.envira-assurance.example",
+    "phone": "919-555-0130",
+    "annualEventBudget": 692500
+  },
+  {
+    "id": "CLT-1047",
+    "name": "Vantara Cloud",
+    "industry": "Technology",
+    "type": "Repeat Client",
+    "website": "https://www.vantara-cloud.example",
+    "phone": "404.555.0198",
+    "annualEventBudget": 360000
+  },
+  {
+    "id": "CLT-1048",
+    "name": "Ionix Institute",
+    "industry": "Professional Associations",
+    "type": "Agency",
+    "website": "https://www.ionix-institute.example",
+    "phone": "(415) 555-0175",
+    "annualEventBudget": 830000
+  },
+  {
+    "id": "CLT-1049",
+    "name": "Elevra Cloud",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.elevra-cloud.example",
+    "phone": "303-555-0183",
+    "annualEventBudget": "$550,000"
+  },
+  {
+    "id": "CLT-1050",
+    "name": "Ultrex Life Sciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.ultrex-life-sciences.example",
+    "phone": "617-555-0167"
+  },
+  {
+    "id": "CLT-1051",
+    "name": "Delvo Bancorp",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": "https://www.delvo-bancorp.example",
+    "phone": "919-555-0125",
+    "annualEventBudget": 1452500
+  },
+  {
+    "id": "CLT-1052",
+    "name": "Horizonte Underwriters  ",
+    "industry": "insurance",
+    "type": "Repeat Client",
+    "website": "https://www.horizonte-underwriters.example",
+    "phone": "(702) 555-0137",
+    "annualEventBudget": 1165000
+  },
+  {
+    "id": "CLT-1053",
+    "name": "Brightforge Association",
+    "industry": "Professional Associations",
+    "type": "Prospect",
+    "website": "https://www.brightforge-association.example",
+    "phone": "702-555-0171",
+    "annualEventBudget": 1410000
+  },
+  {
+    "id": "CLT-1054",
+    "name": "Galvani Life Sciences",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.galvani-life-sciences.example",
+    "phone": "919-555-0157",
+    "annualEventBudget": 1250000
+  },
+  {
+    "id": "CLT-1055",
+    "name": "Sentira Insurance",
+    "industry": "Insurance",
+    "type": "Repeat Client",
+    "website": "https://www.sentira-insurance.example",
+    "phone": "(206) 555-0190",
+    "annualEventBudget": 197500
+  },
+  {
+    "id": "CLT-1056",
+    "name": "Lumora Institute",
+    "industry": "Professional Associations",
+    "type": "Agency",
+    "website": "https://www.lumora-institute.example",
+    "phone": "919-555-0137",
+    "annualEventBudget": 787500
+  },
+  {
+    "id": "CLT-1057",
+    "name": "Riventa Insurance",
+    "industry": "Insurance",
+    "type": "Repeat Client",
+    "website": "https://www.riventa-insurance.example",
+    "phone": "617-555-0187 x278",
+    "annualEventBudget": 237500
+  },
+  {
+    "id": "CLT-1058",
+    "name": "Xenara Association",
+    "industry": "Professional Associations",
+    "type": "Repeat Client",
+    "website": null,
+    "phone": "(404) 555-0151",
+    "annualEventBudget": 1165000
+  },
+  {
+    "id": "CLT-1059",
+    "name": "Bravura Advisors",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": "https://www.bravura-advisors.example",
+    "phone": "617-555-0126",
+    "annualEventBudget": 405000
+  },
+  {
+    "id": "CLT-1060",
+    "name": "Wyvern Cloud",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.wyvern-cloud.example",
+    "phone": "(312) 555-0177",
+    "annualEventBudget": 97500
+  },
+  {
+    "id": "CLT-1061",
+    "name": "GENVERA BIOSCIENCES",
+    "industry": "Pharmaceuticals",
+    "type": "Repeat Client",
+    "website": "https://www.genvera-biosciences.example",
+    "phone": "919-555-0133",
+    "annualEventBudget": 857500
+  },
+  {
+    "id": "CLT-1062",
+    "name": "orbita capital ",
+    "industry": "Financial Services",
+    "type": "Repeat Client",
+    "website": null,
+    "phone": "312-555-0161",
+    "annualEventBudget": null
+  },
+  {
+    "id": "CLT-1063",
+    "name": " Altavance College",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.altavance-college.example",
+    "phone": "303-555-0134",
+    "annualEventBudget": 757500
+  },
+  {
+    "id": "CLT-1064",
+    "name": "bravura advisors",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": null,
+    "phone": "919-555-0137",
+    "annualEventBudget": 405000
+  }
+]

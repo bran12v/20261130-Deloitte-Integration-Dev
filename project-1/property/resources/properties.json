@@ -1,0 +1,574 @@
+[
+  {
+    "id": "PRP-1001",
+    "name": "Stonegate Station",
+    "propertyType": "Mixed-Use",
+    "type": "Full Service",
+    "website": "https://www.stonegate-station.example",
+    "phone": "919.555.0111",
+    "monthlyRentRoll": 513000
+  },
+  {
+    "id": "PRP-1002",
+    "name": "Northbrook Senior Living",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.northbrook-senior-living.example",
+    "phone": "404-555-0114",
+    "monthlyRentRoll": 29000
+  },
+  {
+    "id": "PRP-1003",
+    "name": "Canterbrook Gardens",
+    "propertyType": "Garden Apartments",
+    "type": "Full Service",
+    "website": "https://www.canterbrook-gardens.example",
+    "phone": "415-555-0191",
+    "monthlyRentRoll": 499000
+  },
+  {
+    "id": "PRP-1004",
+    "name": "  Jasmine Hill Yards",
+    "propertyType": "Mixed-Use",
+    "type": "Full Service",
+    "website": "https://www.jasmine-hill-yards.example",
+    "phone": "919-555-0184"
+  },
+  {
+    "id": "PRP-1005",
+    "name": "Northpoint Place",
+    "propertyType": "high-rise",
+    "type": "Full Service",
+    "website": "https://www.northpoint-place.example",
+    "phone": "6175550130",
+    "monthlyRentRoll": 1026000
+  },
+  {
+    "id": "PRP-1006",
+    "name": "Kingsgate Market Lofts",
+    "propertyType": "Mixed-Use",
+    "type": "Full Service",
+    "website": "https://www.kingsgate-market-lofts.example",
+    "phone": "617.555.0171",
+    "monthlyRentRoll": 298000
+  },
+  {
+    "id": "PRP-1007",
+    "name": "Parkside Village",
+    "type": "Leasing Only",
+    "website": "https://www.parkside-village.example",
+    "phone": "404.555.0181",
+    "monthlyRentRoll": "433000"
+  },
+  {
+    "id": "PRP-1008",
+    "name": "Glenwood Market Lofts",
+    "propertyType": "Mixed-Use",
+    "type": " Full Service",
+    "website": "https://www.glenwood-market-lofts.example",
+    "phone": "1-512-555-0173",
+    "monthlyRentRoll": 1038000
+  },
+  {
+    "id": "PRP-1009",
+    "name": "Mill Pond Shopping Center",
+    "propertyType": "Retail Center",
+    "type": "Full Service",
+    "website": "https://www.mill-pond-shopping-center.example",
+    "phone": "415-555-0170",
+    "monthlyRentRoll": 802000
+  },
+  {
+    "id": "PRP-1010",
+    "name": "Quarry Ridge Town Center",
+    "propertyType": "Retail Center",
+    "type": "Onboarding",
+    "website": "https://www.quarry-ridge-town-center.example",
+    "phone": "312-555-0160",
+    "monthlyRentRoll": 165000
+  },
+  {
+    "id": "PRP-1011",
+    "name": "Riverstone Shopping Center",
+    "propertyType": "Retail Center",
+    "type": "Onboarding",
+    "website": "https://www.riverstone-shopping-center.example",
+    "phone": "(404) 555-0115",
+    "monthlyRentRoll": 41000
+  },
+  {
+    "id": "PRP-1012",
+    "name": "Orchard Hill Shopping Center",
+    "propertyType": "Retail Center",
+    "type": "FULL SERVICE",
+    "website": "https://www.orchard-hill-shopping-center.example",
+    "phone": "617.555.0129",
+    "monthlyRentRoll": 413000
+  },
+  {
+    "id": "PRP-1013",
+    "name": "Elmcrest Market Lofts",
+    "propertyType": "Mixed-Use",
+    "type": "Leasing Only",
+    "website": "https://www.elmcrest-market-lofts.example",
+    "phone": "312-555-0115",
+    "monthlyRentRoll": 84000
+  },
+  {
+    "id": "PRP-1014",
+    "name": "Laurel Run Commons",
+    "propertyType": "Garden Apartments",
+    "type": "Full Service",
+    "website": "https://www.laurel-run-commons.example",
+    "phone": "617-555-0131",
+    "monthlyRentRoll": 363000
+  },
+  {
+    "id": "PRP-1015",
+    "name": "Driftwood Bay Mews",
+    "propertyType": "Townhomes",
+    "type": "Full Service",
+    "website": "https://www.driftwood-bay-mews.example",
+    "phone": "404.555.0123",
+    "monthlyRentRoll": 113000
+  },
+  {
+    "id": "PRP-1016",
+    "name": "Ivy Ridge Campus Commons",
+    "propertyType": "Student Housing",
+    "type": "Onboarding",
+    "website": "https://www.ivy-ridge-campus-commons.example",
+    "phone": "617-555-0148",
+    "monthlyRentRoll": "$627,000"
+  },
+  {
+    "id": "PRP-1017",
+    "name": "Rosewood Exchange",
+    "propertyType": "Mixed-Use",
+    "type": "Onboarding",
+    "website": "https://www.rosewood-exchange.example",
+    "phone": "7025550152",
+    "monthlyRentRoll": 357000
+  },
+  {
+    "id": "PRP-1018",
+    "name": "Oak Terrace Exchange",
+    "propertyType": "Mixed-Use",
+    "type": "Full Service",
+    "website": "https://www.oak-terrace-exchange.example",
+    "phone": "(303) 555-0132",
+    "monthlyRentRoll": 227000
+  },
+  {
+    "id": "PRP-1019",
+    "name": "Sparrow Hill Gardens",
+    "propertyType": "Garden Apartments",
+    "type": "Full Service",
+    "website": "https://www.sparrow-hill-gardens.example",
+    "phone": "(612) 555-0122",
+    "monthlyRentRoll": 1135000
+  },
+  {
+    "id": "PRP-1020",
+    "name": "Timber Creek Manor",
+    "propertyType": "Senior Living",
+    "type": "Full Service",
+    "website": "https://www.timber-creek-manor.example",
+    "phone": "206-555-0182",
+    "monthlyRentRoll": 538000
+  },
+  {
+    "id": "PRP-1021",
+    "name": "Deer Run Retirement Village",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.deer-run-retirement-village.example",
+    "phone": "404-555-0158",
+    "monthlyRentRoll": 431000
+  },
+  {
+    "id": "PRP-1022",
+    "name": "Cypress Point Park Apartments",
+    "propertyType": "Garden Apartments",
+    "type": "Full Service",
+    "website": "https://www.cypress-point-park-apartments.example",
+    "phone": "555-0143",
+    "monthlyRentRoll": null
+  },
+  {
+    "id": "PRP-1023",
+    "name": "Grove Point Heights",
+    "propertyType": "High-Rise",
+    "type": "Full Service",
+    "website": "https://www.grove-point-heights.example",
+    "phone": "+1 206 555 0187",
+    "monthlyRentRoll": 382000
+  },
+  {
+    "id": "PRP-1024",
+    "name": "Linden Park Promenade",
+    "propertyType": "Retail Center",
+    "type": "Leasing Only",
+    "website": "https://www.linden-park-promenade.example",
+    "phone": "612-555-0174",
+    "monthlyRentRoll": 52000
+  },
+  {
+    "id": "PRP-1025",
+    "name": "Juniper Bluff Row",
+    "propertyType": "Townhomes",
+    "type": "Onboarding",
+    "website": "https://www.juniper-bluff-row.example",
+    "phone": "415-555-0182",
+    "monthlyRentRoll": null
+  },
+  {
+    "id": "PRP-1026",
+    "name": "Bayberry Heights  ",
+    "propertyType": "Hotel",
+    "type": "Full Service",
+    "website": "https://www.bayberry-heights.example",
+    "phone": "612-555-0194",
+    "monthlyRentRoll": "$1,099,000"
+  },
+  {
+    "id": "PRP-1027",
+    "name": "Dogwood Plaza",
+    "propertyType": "Office",
+    "type": "Full Service",
+    "website": "https://www.dogwood-plaza.example",
+    "phone": "702-555-0199",
+    "monthlyRentRoll": 1012000
+  },
+  {
+    "id": "PRP-1028",
+    "name": "Upland Park Quarters",
+    "propertyType": "Student Housing",
+    "type": "Full Service",
+    "website": "https://www.upland-park-quarters.example",
+    "phone": "702-555-0199 x122",
+    "monthlyRentRoll": 476000
+  },
+  {
+    "id": "PRP-1029",
+    "name": "Hidden Lake Hall",
+    "propertyType": "student housing",
+    "type": "Full Service",
+    "website": "https://www.hidden-lake-hall.example",
+    "phone": "1-415-555-0126",
+    "monthlyRentRoll": 238000
+  },
+  {
+    "id": "PRP-1030",
+    "name": "Garnet Hill Town Center  ",
+    "propertyType": "Retail Center",
+    "type": "Onboarding",
+    "website": "https://www.garnet-hill-town-center.example",
+    "phone": "(303) 555-0191",
+    "monthlyRentRoll": 970000
+  },
+  {
+    "id": "PRP-1031",
+    "name": "Summit View Tower",
+    "propertyType": "High-Rise",
+    "type": "Leasing Only",
+    "website": "https://www.summit-view-tower.example",
+    "phone": "206.555.0196",
+    "monthlyRentRoll": 861000
+  },
+  {
+    "id": "PRP-1032",
+    "name": "Meadowlark Heights",
+    "propertyType": null,
+    "type": "Onboarding",
+    "website": "https://www.meadowlark-heights.example",
+    "phone": "303-555-0105",
+    "monthlyRentRoll": 1005000
+  },
+  {
+    "id": "PRP-1033",
+    "name": "Westbrook Office Park",
+    "propertyType": "Office",
+    "type": "Full Service",
+    "website": "https://www.westbrook-office-park.example",
+    "phone": "(612) 555-0183",
+    "monthlyRentRoll": 729000
+  },
+  {
+    "id": "PRP-1034",
+    "name": "Alder Creek Student Lofts",
+    "propertyType": "Student Housing",
+    "type": "Onboarding",
+    "website": "https://www.alder-creek-student-lofts.example",
+    "phone": "+1 206 555 0183",
+    "monthlyRentRoll": 319000
+  },
+  {
+    "id": "PRP-1035",
+    "name": "Cedar Glen Commons",
+    "propertyType": "GARDEN APARTMENTS",
+    "website": "https://www.cedar-glen-commons.example",
+    "phone": "702-555-0144",
+    "monthlyRentRoll": 34000
+  },
+  {
+    "id": "PRP-1036",
+    "name": "Copper Creek Heights",
+    "propertyType": "High-Rise",
+    "type": "Onboarding",
+    "website": "https://www.copper-creek-heights.example",
+    "phone": "(312) 555-0169",
+    "monthlyRentRoll": 490000
+  },
+  {
+    "id": "PRP-1037",
+    "name": "Tanglewood Place",
+    "propertyType": "High-Rise",
+    "type": "Full Service",
+    "website": "https://www.tanglewood-place.example",
+    "phone": "+1 415 555 0102",
+    "monthlyRentRoll": "$22,000"
+  },
+  {
+    "id": "PRP-1038",
+    "name": "Quail Run Hall",
+    "propertyType": "Student Housing",
+    "type": "Full Service",
+    "website": "https://www.quail-run-hall.example",
+    "phone": "702-555-0129",
+    "monthlyRentRoll": 280000
+  },
+  {
+    "id": "PRP-1039",
+    "name": "Aspen Glen Manor",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.aspen-glen-manor.example",
+    "phone": "+1 312 555 0143",
+    "monthlyRentRoll": 243000
+  },
+  {
+    "id": "PRP-1040",
+    "name": "Foxridge Place",
+    "propertyType": "High-Rise",
+    "type": "Leasing Only",
+    "website": "https://www.foxridge-place.example",
+    "phone": "(702) 555-0158",
+    "monthlyRentRoll": 1096000
+  },
+  {
+    "id": "PRP-1041",
+    "name": "Eagle Crest Townhomes",
+    "propertyType": "Townhomes",
+    "type": "Leasing Only",
+    "website": "https://www.eagle-crest-townhomes.example",
+    "phone": "(415) 555-0113",
+    "monthlyRentRoll": 258000
+  },
+  {
+    "id": "PRP-1042",
+    "name": "Willow Bend Quarters",
+    "propertyType": "Student Housing",
+    "type": "Onboarding",
+    "website": "https://www.willow-bend-quarters.example",
+    "phone": "3035550156",
+    "monthlyRentRoll": 936000
+  },
+  {
+    "id": "PRP-1043",
+    "name": "Magnolia Business Center",
+    "propertyType": "Office",
+    "type": "Full Service",
+    "website": "https://www.magnolia-business-center.example",
+    "phone": "312.555.0146",
+    "monthlyRentRoll": 303000
+  },
+  {
+    "id": "PRP-1044",
+    "name": "Bluebonnet Station",
+    "propertyType": "Mixed-Use",
+    "type": "Onboarding",
+    "website": "https://www.bluebonnet-station.example",
+    "phone": "612-555-0154",
+    "monthlyRentRoll": 554000
+  },
+  {
+    "id": "PRP-1045",
+    "name": "Kensington Market Lofts",
+    "propertyType": "Mixed-Use",
+    "type": "Onboarding",
+    "website": "https://www.kensington-market-lofts.example",
+    "phone": "(206) 555-0161",
+    "monthlyRentRoll": 701000
+  },
+  {
+    "id": "PRP-1046",
+    "name": "Harbor View Exchange",
+    "propertyType": "Mixed-Use",
+    "type": "Onboarding",
+    "website": "https://www.harbor-view-exchange.example ",
+    "phone": "206-555-0143",
+    "monthlyRentRoll": 239000
+  },
+  {
+    "id": "PRP-1047",
+    "name": "Lakeview Senior Residences",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.lakeview-senior-residences.example",
+    "phone": "(303) 555-0183",
+    "monthlyRentRoll": 339000
+  },
+  {
+    "id": "PRP-1048",
+    "name": "Pine Meadow Manor",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.pine-meadow-manor.example",
+    "phone": "(702) 555-0143",
+    "monthlyRentRoll": 335000
+  },
+  {
+    "id": "PRP-1049",
+    "name": "Briar Ridge Park Apartments",
+    "propertyType": "Garden Apartments",
+    "type": "Full Service",
+    "website": "https://www.briar-ridge-park-apartments.example",
+    "phone": "404-555-0189",
+    "monthlyRentRoll": 932000
+  },
+  {
+    "id": "PRP-1050",
+    "name": "Twin Oaks Gardens",
+    "propertyType": "Garden Apartments",
+    "type": "Onboarding",
+    "website": "https://www.twin-oaks-gardens.example",
+    "phone": "+1 415 555 0191",
+    "monthlyRentRoll": 831000
+  },
+  {
+    "id": "PRP-1051",
+    "name": "Wildflower Crossing",
+    "propertyType": "Townhomes",
+    "type": "Full Service",
+    "website": "https://www.wildflower-crossing.example",
+    "phone": "617-555-0170",
+    "monthlyRentRoll": 452000
+  },
+  {
+    "id": "PRP-1052",
+    "name": "Vista Ridge Senior Residences",
+    "propertyType": "Senior Living",
+    "type": "Full Service",
+    "website": "https://www.vista-ridge-senior-residences.example",
+    "phone": "919-555-0103",
+    "monthlyRentRoll": 65000
+  },
+  {
+    "id": "PRP-1053",
+    "name": "Fox Run Hall",
+    "propertyType": "Student Housing",
+    "type": "Onboarding",
+    "website": "https://www.fox-run-hall.example",
+    "phone": "(206) 555-0135",
+    "monthlyRentRoll": 1146000
+  },
+  {
+    "id": "PRP-1054",
+    "name": "Waterford Business Center",
+    "propertyType": "Office",
+    "type": "Leasing Only",
+    "website": "https://www.waterford-business-center.example",
+    "phone": "617-555-0118",
+    "monthlyRentRoll": 541000
+  },
+  {
+    "id": "PRP-1055",
+    "name": "Village Green Exchange",
+    "propertyType": "Mixed-Use ",
+    "type": "Full Service",
+    "phone": "919-555-0146",
+    "monthlyRentRoll": 926000
+  },
+  {
+    "id": "PRP-1056",
+    "name": "Heron Bay Manor",
+    "propertyType": "Senior Living",
+    "type": "full service",
+    "website": null,
+    "phone": "919.555.0127",
+    "monthlyRentRoll": 1118000
+  },
+  {
+    "id": "PRP-1057",
+    "name": "Fairlane Mews",
+    "propertyType": "Townhomes",
+    "type": "Full Service",
+    "website": "https://www.fairlane-mews.example",
+    "phone": "702-555-0188",
+    "monthlyRentRoll": 823000
+  },
+  {
+    "id": "PRP-1058",
+    "name": "Elm Hollow Office Park",
+    "propertyType": "Office",
+    "type": "Full Service",
+    "website": "https://www.elm-hollow-office-park.example",
+    "phone": "404.555.0188",
+    "monthlyRentRoll": 262000
+  },
+  {
+    "id": "PRP-1059",
+    "name": "Iron Creek Exchange",
+    "propertyType": "Mixed-Use",
+    "type": "Leasing Only",
+    "website": "https://www.iron-creek-exchange.example",
+    "phone": "617-555-0154",
+    "monthlyRentRoll": 506000
+  },
+  {
+    "id": "PRP-1060",
+    "name": "Ashford Park Mews",
+    "propertyType": "Townhomes",
+    "type": "Onboarding",
+    "website": "https://www.ashford-park-mews.example",
+    "phone": "612-555-0139",
+    "monthlyRentRoll": 136000
+  },
+  {
+    "id": "PRP-1061",
+    "name": "ASPEN GLEN MANOR",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.aspen-glen-manor.example",
+    "phone": "512-555-0197",
+    "monthlyRentRoll": 243000
+  },
+  {
+    "id": "PRP-1062",
+    "name": "summit view tower ",
+    "propertyType": "High-Rise",
+    "type": "Leasing Only",
+    "website": null,
+    "phone": "415-555-0155",
+    "monthlyRentRoll": null
+  },
+  {
+    "id": "PRP-1063",
+    "name": " Lakeview Senior Residences",
+    "propertyType": "Senior Living",
+    "type": "Onboarding",
+    "website": "https://www.lakeview-senior-residences.example",
+    "phone": "702-555-0134",
+    "monthlyRentRoll": 339000
+  },
+  {
+    "id": "PRP-1064",
+    "name": "twin oaks gardens",
+    "propertyType": "Garden Apartments",
+    "type": "Onboarding",
+    "website": null,
+    "phone": "415-555-0164",
+    "monthlyRentRoll": 831000
+  }
+]

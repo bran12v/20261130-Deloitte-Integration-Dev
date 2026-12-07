@@ -1,0 +1,574 @@
+[
+  {
+    "id": "CLI-1001",
+    "name": "Nimbus Networks",
+    "industry": "Technology",
+    "type": "Corporate",
+    "website": "https://www.nimbus-networks.example",
+    "phone": "512-555-0154",
+    "annualLegalSpend": 445000
+  },
+  {
+    "id": "CLI-1002",
+    "name": "Yorkfield Health System",
+    "industry": "Healthcare",
+    "type": "Pro Bono",
+    "website": "https://www.yorkfield-health-system.example",
+    "phone": "512-555-0122",
+    "annualLegalSpend": 157500
+  },
+  {
+    "id": "CLI-1003",
+    "name": "Ironside Contracting",
+    "industry": "Construction",
+    "type": "Prospective",
+    "phone": "612-555-0162",
+    "annualLegalSpend": 1162500
+  },
+  {
+    "id": "CLI-1004",
+    "name": "Warden Technologies",
+    "industry": "Media",
+    "type": "Pro Bono",
+    "website": "https://www.warden-technologies.example",
+    "phone": "415-555-0136",
+    "annualLegalSpend": 1262500
+  },
+  {
+    "id": "CLI-1005",
+    "name": "Sandringham Contracting",
+    "industry": "Construction",
+    "type": "Prospective",
+    "website": "https://www.sandringham-contracting.example",
+    "phone": "1-206-555-0137",
+    "annualLegalSpend": 1367500
+  },
+  {
+    "id": "CLI-1006",
+    "name": "Uplands Holdings",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.uplands-holdings.example",
+    "phone": "(919) 555-0143",
+    "annualLegalSpend": 1512500
+  },
+  {
+    "id": "CLI-1007",
+    "name": "Hatherley Data",
+    "industry": "Technology",
+    "type": "Pro Bono",
+    "website": "https://www.hatherley-data.example",
+    "phone": "312-555-0109",
+    "annualLegalSpend": 727500
+  },
+  {
+    "id": "CLI-1008",
+    "name": "Embry Networks",
+    "industry": "Technology",
+    "type": "Corporate",
+    "website": "https://www.embry-networks.example",
+    "phone": "312-555-0136",
+    "annualLegalSpend": 180000
+  },
+  {
+    "id": "CLI-1009",
+    "name": "Dunstan Health System",
+    "industry": "Healthcare",
+    "type": " Corporate",
+    "website": "https://www.dunstan-health-system.example",
+    "phone": "512-555-0161",
+    "annualLegalSpend": 1815000
+  },
+  {
+    "id": "CLI-1010",
+    "name": "Zenon Financial",
+    "industry": "Financial Services",
+    "type": "Corporate",
+    "website": "https://www.zenon-financial.example",
+    "phone": "1-702-555-0103",
+    "annualLegalSpend": "$900,000"
+  },
+  {
+    "id": "CLI-1011",
+    "name": "Albion Retail",
+    "industry": "Retail",
+    "type": "Prospective",
+    "website": "https://www.albion-retail.example",
+    "phone": "617-555-0181",
+    "annualLegalSpend": null
+  },
+  {
+    "id": "CLI-1012",
+    "name": "Yeoman Construction",
+    "industry": "Construction",
+    "type": "CORPORATE",
+    "website": "https://www.yeoman-construction.example",
+    "phone": "404-555-0153",
+    "annualLegalSpend": 467500
+  },
+  {
+    "id": "CLI-1013",
+    "name": "Anchorstone Retail",
+    "industry": "Retail",
+    "type": "Corporate",
+    "website": "https://www.anchorstone-retail.example",
+    "phone": "415-555-0166",
+    "annualLegalSpend": 322500
+  },
+  {
+    "id": "CLI-1014",
+    "name": "Foxmoor Development",
+    "type": "Corporate",
+    "website": "https://www.foxmoor-development.example",
+    "phone": "206.555.0144",
+    "annualLegalSpend": 1950000
+  },
+  {
+    "id": "CLI-1015",
+    "name": "Ardent Trust",
+    "industry": "Financial Services ",
+    "type": "Corporate",
+    "website": "https://www.ardent-trust.example",
+    "phone": "303-555-0165",
+    "annualLegalSpend": 105000
+  },
+  {
+    "id": "CLI-1016",
+    "name": "Juniper Hall Medical",
+    "industry": "Healthcare",
+    "website": "https://www.juniper-hall-medical.example",
+    "phone": "404-555-0101",
+    "annualLegalSpend": "307500"
+  },
+  {
+    "id": "CLI-1017",
+    "name": "Glencoe Carriers",
+    "industry": "Transportation",
+    "type": "Prospective",
+    "website": "https://www.glencoe-carriers.example",
+    "phone": "+1 404 555 0198",
+    "annualLegalSpend": 1497500
+  },
+  {
+    "id": "CLI-1018",
+    "name": "Queensbury Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Pro Bono",
+    "website": "https://www.queensbury-manufacturing.example",
+    "phone": "303-555-0137",
+    "annualLegalSpend": 1635000
+  },
+  {
+    "id": "CLI-1019",
+    "name": "Portcullis Engineering",
+    "industry": "Construction",
+    "type": "Prospective",
+    "website": "https://www.portcullis-engineering.example",
+    "phone": "+1 512 555 0125",
+    "annualLegalSpend": 240000
+  },
+  {
+    "id": "CLI-1020",
+    "name": "Ironmark Retail",
+    "industry": "retail",
+    "type": "Prospective",
+    "website": "https://www.ironmark-retail.example",
+    "phone": "(206) 555-0193",
+    "annualLegalSpend": 367500
+  },
+  {
+    "id": "CLI-1021",
+    "name": "Parapet Development",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.parapet-development.example",
+    "phone": "303-555-0151",
+    "annualLegalSpend": 1307500
+  },
+  {
+    "id": "CLI-1022",
+    "name": "Vellum Retail",
+    "industry": "Retail",
+    "type": "Corporate",
+    "website": "https://www.vellum-retail.example",
+    "phone": "4045550165",
+    "annualLegalSpend": 1787500
+  },
+  {
+    "id": "CLI-1023",
+    "name": "Halberd Data",
+    "industry": "Technology",
+    "type": "Corporate",
+    "website": "https://www.halberd-data.example",
+    "phone": "303-555-0119",
+    "annualLegalSpend": 1250000
+  },
+  {
+    "id": "CLI-1024",
+    "name": "Easterly Medical",
+    "industry": "Healthcare",
+    "type": "Corporate",
+    "website": "https://www.easterly-medical.example",
+    "phone": "312-555-0152",
+    "annualLegalSpend": 905000
+  },
+  {
+    "id": "CLI-1025",
+    "name": "Ravelin Contracting  ",
+    "industry": "Construction",
+    "type": "Corporate",
+    "website": "https://www.ravelin-contracting.example",
+    "phone": "206-555-0164",
+    "annualLegalSpend": 1855000
+  },
+  {
+    "id": "CLI-1026",
+    "name": "Bellhaven Construction",
+    "industry": "Construction",
+    "type": "Prospective",
+    "website": "https://www.bellhaven-construction.example",
+    "phone": "555-0111",
+    "annualLegalSpend": "$72,500"
+  },
+  {
+    "id": "CLI-1027",
+    "name": "Tollgate Merchants",
+    "industry": "Retail",
+    "type": "Corporate",
+    "website": "https://www.tollgate-merchants.example",
+    "phone": "702-555-0183",
+    "annualLegalSpend": 240000
+  },
+  {
+    "id": "CLI-1028",
+    "name": "Vantage Rock Fleet Services",
+    "industry": "Transportation",
+    "type": "Prospective",
+    "website": "https://www.vantage-rock-fleet-services.example",
+    "phone": "617-555-0159",
+    "annualLegalSpend": 625000
+  },
+  {
+    "id": "CLI-1029",
+    "name": "Invergold Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Corporate",
+    "website": "https://www.invergold-manufacturing.example",
+    "phone": "(512) 555-0114",
+    "annualLegalSpend": 867500
+  },
+  {
+    "id": "CLI-1030",
+    "name": "Kingsbridge Carriers",
+    "industry": "Transportation",
+    "type": "Prospective",
+    "website": "https://www.kingsbridge-carriers.example",
+    "phone": "(206) 555-0145",
+    "annualLegalSpend": 1830000
+  },
+  {
+    "id": "CLI-1031",
+    "name": "Oakbridge Data",
+    "industry": "Technology",
+    "type": "Pro Bono",
+    "website": "https://www.oakbridge-data.example",
+    "phone": "1-404-555-0177",
+    "annualLegalSpend": null
+  },
+  {
+    "id": "CLI-1032",
+    "name": "Draycott Goods",
+    "industry": "Retail",
+    "type": "Corporate",
+    "website": "https://www.draycott-goods.example",
+    "phone": "+1 312 555 0149",
+    "annualLegalSpend": 1182500
+  },
+  {
+    "id": "CLI-1033",
+    "name": "Westgate Retail",
+    "industry": "Retail",
+    "type": "Prospective",
+    "website": "https://www.westgate-retail.example",
+    "phone": "702-555-0185",
+    "annualLegalSpend": 1262500
+  },
+  {
+    "id": "CLI-1034",
+    "name": "Talisman Data",
+    "industry": "technology",
+    "type": "Prospective",
+    "website": "https://www.talisman-data.example",
+    "phone": "312-555-0111",
+    "annualLegalSpend": "$647,500"
+  },
+  {
+    "id": "CLI-1035",
+    "name": "Northmoor Development",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.northmoor-development.example",
+    "phone": "312-555-0102",
+    "annualLegalSpend": 852500
+  },
+  {
+    "id": "CLI-1036",
+    "name": "Cairn Properties",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.cairn-properties.example",
+    "phone": "415-555-0127",
+    "annualLegalSpend": 952500
+  },
+  {
+    "id": "CLI-1037",
+    "name": "Highgate Trust",
+    "industry": "Financial Services",
+    "type": "Prospective",
+    "website": "https://www.highgate-trust.example",
+    "phone": "312-555-0144",
+    "annualLegalSpend": 1817500
+  },
+  {
+    "id": "CLI-1038",
+    "name": "Obsidian Transport",
+    "industry": "Transportation",
+    "type": "Corporate",
+    "website": "https://www.obsidian-transport.example",
+    "phone": "(612) 555-0135",
+    "annualLegalSpend": 607500
+  },
+  {
+    "id": "CLI-1039",
+    "name": "Umbra Data",
+    "industry": "Technology",
+    "type": "Corporate",
+    "website": "https://www.umbra-data.example",
+    "phone": "312-555-0101",
+    "annualLegalSpend": 810000
+  },
+  {
+    "id": "CLI-1040",
+    "name": "Sentry Hill Fabricators",
+    "industry": "Manufacturing",
+    "type": "Pro Bono",
+    "website": null,
+    "phone": "702-555-0163",
+    "annualLegalSpend": 350000
+  },
+  {
+    "id": "CLI-1041",
+    "name": "Lodestar Realty",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.lodestar-realty.example",
+    "phone": "415-555-0146",
+    "annualLegalSpend": 1167500
+  },
+  {
+    "id": "CLI-1042",
+    "name": "Fieldstone Financial",
+    "industry": "Financial Services",
+    "type": "Corporate",
+    "website": "https://www.fieldstone-financial.example",
+    "phone": "206-555-0147",
+    "annualLegalSpend": 677500
+  },
+  {
+    "id": "CLI-1043",
+    "name": "Crestmark Realty",
+    "industry": "Real Estate",
+    "type": "Pro Bono",
+    "website": "https://www.crestmark-realty.example",
+    "phone": "404-555-0118",
+    "annualLegalSpend": 1837500
+  },
+  {
+    "id": "CLI-1044",
+    "name": "Cloister Fabricators",
+    "industry": null,
+    "type": "Corporate",
+    "website": "https://www.cloister-fabricators.example",
+    "phone": "617.555.0136",
+    "annualLegalSpend": 1862500
+  },
+  {
+    "id": "CLI-1045",
+    "name": "Marbury Stores",
+    "industry": "Retail",
+    "type": "Corporate",
+    "website": "https://www.marbury-stores.example",
+    "phone": "312-555-0175",
+    "annualLegalSpend": 767500
+  },
+  {
+    "id": "CLI-1046",
+    "name": "Rampart Merchants",
+    "industry": "Retail",
+    "type": "Pro Bono",
+    "website": "https://www.rampart-merchants.example",
+    "phone": "(415) 555-0102",
+    "annualLegalSpend": 800000
+  },
+  {
+    "id": "CLI-1047",
+    "name": "Gatehouse Clinics",
+    "industry": "Healthcare",
+    "type": "Prospective",
+    "website": "https://www.gatehouse-clinics.example",
+    "phone": "702.555.0116",
+    "annualLegalSpend": 665000
+  },
+  {
+    "id": "CLI-1048",
+    "name": "Jessamy Financial",
+    "industry": "Financial Services",
+    "type": "Corporate",
+    "website": "https://www.jessamy-financial.example",
+    "phone": "(512) 555-0101",
+    "annualLegalSpend": 1052500
+  },
+  {
+    "id": "CLI-1049",
+    "name": "  Mariner Technologies",
+    "industry": "TECHNOLOGY",
+    "type": "prospective",
+    "website": "https://www.mariner-technologies.example",
+    "phone": "612-555-0120",
+    "annualLegalSpend": 972500
+  },
+  {
+    "id": "CLI-1050",
+    "name": "Quarterline Holdings",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.quarterline-holdings.example",
+    "phone": "303.555.0125",
+    "annualLegalSpend": 455000
+  },
+  {
+    "id": "CLI-1051",
+    "name": "Falconer Fleet Services",
+    "industry": "Transportation",
+    "type": "Corporate",
+    "website": "https://www.falconer-fleet-services.example ",
+    "phone": "5125550197",
+    "annualLegalSpend": 1250000
+  },
+  {
+    "id": "CLI-1052",
+    "name": "Bastion Properties",
+    "industry": "Real Estate",
+    "type": "Corporate",
+    "website": "https://www.bastion-properties.example",
+    "phone": "4155550136",
+    "annualLegalSpend": 632500
+  },
+  {
+    "id": "CLI-1053",
+    "name": "Keel Construction  ",
+    "industry": "Construction",
+    "type": "Corporate",
+    "website": "https://www.keel-construction.example",
+    "phone": "919-555-0139",
+    "annualLegalSpend": 810000
+  },
+  {
+    "id": "CLI-1054",
+    "name": "Longbow Stores",
+    "industry": "Retail",
+    "type": "Prospective",
+    "website": "https://www.longbow-stores.example",
+    "phone": "512-555-0159",
+    "annualLegalSpend": 1145000
+  },
+  {
+    "id": "CLI-1055",
+    "name": "Bridgemoor Logistics",
+    "industry": "Transportation",
+    "type": "Corporate",
+    "website": "https://www.bridgemoor-logistics.example",
+    "phone": "919-555-0120",
+    "annualLegalSpend": 290000
+  },
+  {
+    "id": "CLI-1056",
+    "name": "Jarrow Care Partners",
+    "industry": "Healthcare",
+    "type": "Corporate",
+    "website": "https://www.jarrow-care-partners.example",
+    "phone": "2065550175",
+    "annualLegalSpend": 1530000
+  },
+  {
+    "id": "CLI-1057",
+    "name": "Garrison Engineering",
+    "industry": "Construction",
+    "type": "Corporate",
+    "website": "https://www.garrison-engineering.example",
+    "phone": "(512) 555-0161",
+    "annualLegalSpend": 715000
+  },
+  {
+    "id": "CLI-1058",
+    "name": "Eldridge Engineering",
+    "industry": "Construction",
+    "type": "Corporate",
+    "website": "https://www.eldridge-engineering.example",
+    "phone": "702-555-0158 x215"
+  },
+  {
+    "id": "CLI-1059",
+    "name": "Dorset Trust",
+    "industry": "Financial Services",
+    "type": "Corporate",
+    "website": "https://www.dorset-trust.example",
+    "phone": "(512) 555-0161",
+    "annualLegalSpend": 1775000
+  },
+  {
+    "id": "CLI-1060",
+    "name": "Kirkwood Clinics",
+    "industry": "Healthcare",
+    "type": "Prospective",
+    "website": "https://www.kirkwood-clinics.example",
+    "phone": "617-555-0163",
+    "annualLegalSpend": 1217500
+  },
+  {
+    "id": "CLI-1061",
+    "name": "CRESTMARK REALTY",
+    "industry": "Real Estate",
+    "type": "Pro Bono",
+    "website": "https://www.crestmark-realty.example",
+    "phone": "919-555-0171",
+    "annualLegalSpend": 1837500
+  },
+  {
+    "id": "CLI-1062",
+    "name": "rampart merchants ",
+    "industry": "Retail",
+    "type": "Pro Bono",
+    "website": null,
+    "phone": "512-555-0131",
+    "annualLegalSpend": null
+  },
+  {
+    "id": "CLI-1063",
+    "name": " Parapet Development",
+    "industry": "Real Estate",
+    "type": "Prospective",
+    "website": "https://www.parapet-development.example",
+    "phone": "612-555-0145",
+    "annualLegalSpend": 1307500
+  },
+  {
+    "id": "CLI-1064",
+    "name": "obsidian transport",
+    "industry": "Transportation",
+    "type": "Corporate",
+    "website": null,
+    "phone": "303-555-0172",
+    "annualLegalSpend": 607500
+  }
+]

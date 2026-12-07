@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "DSP-3001",
+    "merchantId": "MER-1054",
+    "merchantContactId": "MCT-2163",
+    "name": "Fable - Not as described (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 1550,
+    "responseDueDate": "2025-07-15"
+  },
+  {
+    "id": "DSP-3002",
+    "merchantId": "MER-1031",
+    "merchantContactId": "MCT-2141",
+    "name": "Velvet Moth - Duplicate charge (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 255,
+    "responseDueDate": "2026-06-29"
+  },
+  {
+    "id": "DSP-3003",
+    "merchantId": "MER-1059",
+    "merchantContactId": "MCT-2123",
+    "name": "Ironclad - Fraudulent transaction (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 100,
+    "responseDueDate": "2025-12-01"
+  },
+  {
+    "id": "DSP-3004",
+    "merchantId": "MER-1077",
+    "merchantContactId": "MCT-2165",
+    "name": "Pepperpot - Duplicate charge (Pre-Arbitration)",
+    "status": "Evidence Requested",
+    "disputedAmount": 640,
+    "responseDueDate": "2027-02-26"
+  },
+  {
+    "id": "DSP-3005",
+    "merchantId": "MER-1029",
+    "merchantContactId": "MCT-2046",
+    "name": "Mosaic - Fraudulent transaction (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 1130,
+    "responseDueDate": "2026-08-13"
+  },
+  {
+    "id": "DSP-3006",
+    "merchantId": "MER-1024",
+    "merchantContactId": "MCT-2065",
+    "name": "Thimble - Not as described (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": "1790",
+    "responseDueDate": "2027-05-31"
+  },
+  {
+    "id": "DSP-3007",
+    "merchantId": "MER-1099",
+    "merchantContactId": null,
+    "name": "Pepperpot - Subscription canceled (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 310,
+    "responseDueDate": "2027-06-25"
+  },
+  {
+    "id": "DSP-3008",
+    "merchantId": "MER-1019",
+    "merchantContactId": "MCT-2212",
+    "name": "Apricot - Duplicate charge (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 1075,
+    "responseDueDate": "2025-07-23"
+  },
+  {
+    "id": "DSP-3009",
+    "merchantId": "MER-1032",
+    "merchantContactId": "MCT-2199",
+    "name": "Tin Roof - Fraudulent transaction (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 220,
+    "responseDueDate": "2026-03-14"
+  },
+  {
+    "id": "DSP-3010",
+    "merchantId": "MER-1026",
+    "merchantContactId": null,
+    "name": "Upstate - Credit not processed (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 1115,
+    "responseDueDate": "2026-12-10"
+  },
+  {
+    "id": "DSP-3011",
+    "merchantId": "MER-1021",
+    "merchantContactId": null,
+    "name": "Honeycomb - Not as described (Chargeback)",
+    "status": "evidence submitted",
+    "disputedAmount": 2125,
+    "responseDueDate": "2027-05-06"
+  },
+  {
+    "id": "DSP-3012",
+    "merchantId": "MER-1046",
+    "merchantContactId": null,
+    "name": "Ember - Subscription canceled (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 395,
+    "responseDueDate": "2027-05-23"
+  },
+  {
+    "id": "DSP-3013",
+    "merchantId": "MER-1032",
+    "merchantContactId": "MCT-2278",
+    "name": "Tin Roof - Credit not processed (Chargeback) ",
+    "status": "Won",
+    "disputedAmount": 870,
+    "responseDueDate": "2026-06-25"
+  },
+  {
+    "id": "DSP-3014",
+    "merchantId": "MER-1028",
+    "merchantContactId": "MCT-2072",
+    "name": "Olive Branch - Subscription canceled (Chargeback)",
+    "status": " Won",
+    "disputedAmount": 360,
+    "responseDueDate": "2026-04-14"
+  },
+  {
+    "id": "DSP-3015",
+    "merchantId": "MER-1040",
+    "merchantContactId": "MCT-2037",
+    "name": "Lantern Lane - Not as described (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 660,
+    "responseDueDate": "2026-05-24"
+  },
+  {
+    "id": "DSP-3016",
+    "merchantId": "MER-1059",
+    "merchantContactId": "MCT-2123",
+    "name": "Ironclad - Not as described (Pre-Arbitration)",
+    "status": "Evidence Requested",
+    "responseDueDate": "2027-04-08"
+  },
+  {
+    "id": "DSP-3017",
+    "merchantId": "MER-1049",
+    "merchantContactId": "MCT-2250",
+    "name": "Verbena - Subscription canceled (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 510,
+    "responseDueDate": "2025-11-02"
+  },
+  {
+    "id": "DSP-3018",
+    "merchantId": "MER-1059",
+    "merchantContactId": "MCT-2179",
+    "name": "Ironclad - Fraudulent transaction (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": "$3,700.00",
+    "responseDueDate": "2026-12-24"
+  },
+  {
+    "id": "DSP-3019",
+    "merchantId": "MER-1002",
+    "merchantContactId": "MCT-2092",
+    "name": "Moss - Subscription canceled (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 510,
+    "responseDueDate": "2025-10-02"
+  },
+  {
+    "id": "DSP-3020",
+    "merchantId": "MER-1038",
+    "merchantContactId": "MCT-2202",
+    "name": "Plum Street - Not as described (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 310,
+    "responseDueDate": "2026-12-04"
+  },
+  {
+    "id": "DSP-3021",
+    "merchantId": "MER-1005",
+    "merchantContactId": "MCT-2076",
+    "name": "Tumbleweed - Not as described (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 1510,
+    "responseDueDate": "2027-04-13"
+  },
+  {
+    "id": "DSP-3022",
+    "merchantId": "MER-1010",
+    "merchantContactId": "MCT-2167",
+    "name": "Fig & Thistle - Product not received (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 395,
+    "responseDueDate": "2026-06-11"
+  },
+  {
+    "id": "DSP-3023",
+    "merchantId": "MER-1010",
+    "merchantContactId": "MCT-2223",
+    "name": "Fig & Thistle - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 2330,
+    "responseDueDate": "2027-06-05"
+  },
+  {
+    "id": "DSP-3024",
+    "merchantId": "MER-1061",
+    "merchantContactId": null,
+    "name": "Quince - Duplicate charge (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 795,
+    "responseDueDate": "2025-10-11"
+  },
+  {
+    "id": "DSP-3025",
+    "merchantId": "MER-1058",
+    "merchantContactId": "MCT-2204",
+    "name": "Paper Crane - Credit not processed (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 275,
+    "responseDueDate": "2026-06-29"
+  },
+  {
+    "id": "DSP-3026",
+    "merchantId": "MER-1049",
+    "merchantContactId": null,
+    "name": "Verbena - Product not received (Chargeback) ",
+    "status": "Lost",
+    "disputedAmount": 205,
+    "responseDueDate": "2025-12-29"
+  },
+  {
+    "id": "DSP-3027",
+    "merchantId": "MER-1050",
+    "merchantContactId": null,
+    "name": "Wildroot - Fraudulent transaction (Retrieval Request)",
+    "status": "opened ",
+    "disputedAmount": 1720,
+    "responseDueDate": "2027-05-31"
+  },
+  {
+    "id": "DSP-3028",
+    "merchantId": "MER-1012",
+    "merchantContactId": "MCT-2284",
+    "name": "Zephyr Lane - Credit not processed (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 1665,
+    "responseDueDate": "2025-08-03"
+  },
+  {
+    "id": "DSP-3029",
+    "merchantId": "MER-1025",
+    "merchantContactId": "MCT-2160",
+    "name": "Jubilee - Duplicate charge (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1485,
+    "responseDueDate": "2027-01-23"
+  },
+  {
+    "id": "DSP-3030",
+    "merchantId": "MER-1061",
+    "merchantContactId": "MCT-2116",
+    "name": "Quince - Product not received (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1710,
+    "responseDueDate": "2027-03-18"
+  },
+  {
+    "id": "DSP-3031",
+    "merchantId": "MER-1045",
+    "merchantContactId": "MCT-2200",
+    "name": "Willow - Not as described (Chargeback)",
+    "status": "Won",
+    "disputedAmount": "$215.00",
+    "responseDueDate": "2026-06-25"
+  },
+  {
+    "id": "DSP-3032",
+    "merchantId": "MER-1027",
+    "merchantContactId": "MCT-2254",
+    "name": "Dandelion - Credit not processed (Pre-Arbitration)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 680,
+    "responseDueDate": "03/04/2027"
+  },
+  {
+    "id": "DSP-3033",
+    "merchantId": "MER-1035",
+    "merchantContactId": "MCT-2088",
+    "name": "Saltbox - Not as described (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1835,
+    "responseDueDate": "2027-05-10"
+  },
+  {
+    "id": "DSP-3034",
+    "merchantId": "MER-1020",
+    "merchantContactId": "MCT-2012",
+    "name": "Birchbark - Not as described (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 1465,
+    "responseDueDate": "2026-07-01"
+  },
+  {
+    "id": "DSP-3035",
+    "merchantId": "MER-1025",
+    "merchantContactId": "MCT-2177",
+    "name": "Jubilee - Subscription canceled (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 175,
+    "responseDueDate": "2026-10-17"
+  },
+  {
+    "id": "DSP-3036",
+    "merchantId": "MER-1006",
+    "merchantContactId": null,
+    "name": "Harbor Light - Product not received (Pre-Arbitration)",
+    "status": "Expired",
+    "disputedAmount": 1875,
+    "responseDueDate": "2025-08-07"
+  },
+  {
+    "id": "DSP-3037",
+    "merchantId": "MER-1005",
+    "merchantContactId": null,
+    "name": "Tumbleweed - Credit not processed (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 1090,
+    "responseDueDate": "2027-03-24"
+  },
+  {
+    "id": "DSP-3038",
+    "merchantId": "MER-1027",
+    "merchantContactId": null,
+    "name": "Dandelion - Credit not processed (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 1620,
+    "responseDueDate": "05/25/2027"
+  },
+  {
+    "id": "DSP-3039",
+    "merchantId": "MER-1037",
+    "merchantContactId": "MCT-2187",
+    "name": "Yarrow - Credit not processed (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 980,
+    "responseDueDate": "2026-11-12"
+  },
+  {
+    "id": "DSP-3040",
+    "merchantId": "MER-1006",
+    "merchantContactId": "MCT-2285",
+    "name": "Harbor Light - Duplicate charge (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 355,
+    "responseDueDate": "2026-01-03"
+  },
+  {
+    "id": "DSP-3041",
+    "merchantId": "MER-1003",
+    "merchantContactId": "MCT-2120",
+    "name": "  ",
+    "status": "Evidence Requested",
+    "disputedAmount": 1125,
+    "responseDueDate": "2027-06-07"
+  },
+  {
+    "id": "DSP-3042",
+    "merchantId": "MER-1036",
+    "merchantContactId": "MCT-2282",
+    "name": "Urban Fern - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": null,
+    "responseDueDate": "2027-05-17"
+  },
+  {
+    "id": "DSP-3043",
+    "merchantId": "MER-1041",
+    "merchantContactId": "MCT-2050",
+    "name": "Foxtail - Credit not processed (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1625,
+    "responseDueDate": "2027-01-10"
+  },
+  {
+    "id": "DSP-3044",
+    "merchantId": "MER-1045",
+    "merchantContactId": "MCT-2213",
+    "name": "Willow - Not as described (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 2135,
+    "responseDueDate": "2025-10-23"
+  },
+  {
+    "id": "DSP-3045",
+    "merchantId": "MER-1046",
+    "merchantContactId": "MCT-2146",
+    "name": "Ember - Product not received (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 370,
+    "responseDueDate": "2025-08-03"
+  },
+  {
+    "id": "DSP-3046",
+    "merchantId": "MER-1050",
+    "merchantContactId": "MCT-2110",
+    "name": "Wildroot - Fraudulent transaction (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 3470,
+    "responseDueDate": "2026-12-05"
+  },
+  {
+    "id": "DSP-3047",
+    "merchantId": "MER-1036",
+    "merchantContactId": "MCT-2282",
+    "name": "Urban Fern - Not as described (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 145,
+    "responseDueDate": "2027-06-19"
+  },
+  {
+    "id": "DSP-3048",
+    "merchantId": "MER-1031",
+    "merchantContactId": null,
+    "name": "Velvet Moth - Product not received (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 375,
+    "responseDueDate": "2027-06-02"
+  },
+  {
+    "id": "DSP-3049",
+    "merchantId": "MER-1017",
+    "merchantContactId": "MCT-2010",
+    "name": "Zest - Fraudulent transaction (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 3495,
+    "responseDueDate": "2026-06-16"
+  },
+  {
+    "id": "DSP-3050",
+    "merchantId": "MER-1032",
+    "merchantContactId": "MCT-2106",
+    "name": "Tin Roof - Subscription canceled (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 235,
+    "responseDueDate": "2027-03-14"
+  },
+  {
+    "id": "DSP-3051",
+    "merchantId": "MER-1040",
+    "merchantContactId": "MCT-2037",
+    "name": "Lantern Lane - Not as described (Pre-Arbitration)",
+    "status": "Opened",
+    "disputedAmount": 1770,
+    "responseDueDate": "2027-02-25"
+  },
+  {
+    "id": "DSP-3052",
+    "merchantId": "MER-1020",
+    "merchantContactId": "MCT-2242",
+    "name": "Birchbark - Subscription canceled (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 535,
+    "responseDueDate": "2027-04-14"
+  },
+  {
+    "id": "DSP-3053",
+    "merchantId": "MER-1062",
+    "merchantContactId": "MCT-2201",
+    "name": "Rosemary Lane - Subscription canceled (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 590,
+    "responseDueDate": "2027-04-15"
+  },
+  {
+    "id": "DSP-3054",
+    "merchantId": "MER-1025",
+    "merchantContactId": "MCT-2272",
+    "name": "Jubilee - Product not received (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 1725,
+    "responseDueDate": "2026-03-14"
+  },
+  {
+    "id": "DSP-3055",
+    "merchantId": "MER-1056",
+    "merchantContactId": "MCT-2168",
+    "name": "Pepperpot - Fraudulent transaction (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 2495,
+    "responseDueDate": "2025-08-24"
+  },
+  {
+    "id": "DSP-3056",
+    "merchantId": "MER-1020",
+    "merchantContactId": "MCT-2169",
+    "name": "Birchbark - Duplicate charge (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 140,
+    "responseDueDate": "2027-06-18"
+  },
+  {
+    "id": "DSP-3057",
+    "merchantId": "MER-1044",
+    "merchantContactId": "MCT-2099",
+    "name": "Lark - Product not received (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 430,
+    "responseDueDate": "2026-08-12"
+  },
+  {
+    "id": "DSP-3058",
+    "merchantId": "MER-1014",
+    "merchantContactId": null,
+    "name": "Oak & Anchor - Not as described (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 860,
+    "responseDueDate": "2026-07-27"
+  },
+  {
+    "id": "DSP-3059",
+    "merchantId": "MER-1040",
+    "merchantContactId": "MCT-2019",
+    "name": "Lantern Lane - Not as described (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2250,
+    "responseDueDate": "2027-06-25"
+  },
+  {
+    "id": "DSP-3060",
+    "merchantId": "MER-1007",
+    "merchantContactId": "MCT-2131",
+    "name": "Goldfinch - Credit not processed (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 710,
+    "responseDueDate": "2025-07-27"
+  },
+  {
+    "id": "DSP-3061",
+    "merchantId": "MER-1041",
+    "merchantContactId": "MCT-2211",
+    "name": "Foxtail - Fraudulent transaction (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 695,
+    "responseDueDate": "2026-05-04"
+  },
+  {
+    "id": "DSP-3062",
+    "merchantId": "MER-1051",
+    "merchantContactId": null,
+    "name": "Cardamom - Credit not processed (Chargeback)",
+    "status": "OPENED",
+    "disputedAmount": 1505,
+    "responseDueDate": "2027-01-16"
+  },
+  {
+    "id": "DSP-3063",
+    "merchantId": "MER-1013",
+    "merchantContactId": null,
+    "name": "Nutmeg - Not as described (Chargeback)",
+    "status": "Evidence-Requested",
+    "disputedAmount": 710,
+    "responseDueDate": "2027-02-20"
+  },
+  {
+    "id": "DSP-3064",
+    "merchantId": "MER-1047",
+    "merchantContactId": null,
+    "name": "Juniper - Fraudulent transaction (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 2210,
+    "responseDueDate": "2026-02-27"
+  },
+  {
+    "id": "DSP-3065",
+    "merchantId": "MER-1052",
+    "merchantContactId": "MCT-2133",
+    "name": "Yellow Door - Product not received (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 45,
+    "responseDueDate": "2027-04-15"
+  },
+  {
+    "id": "DSP-3066",
+    "merchantId": "MER-1001",
+    "merchantContactId": "MCT-2117",
+    "name": "Gingham - Not as described (Pre-Arbitration)",
+    "status": "EVIDENCE REQUESTED",
+    "disputedAmount": 1760,
+    "responseDueDate": "2027-01-24"
+  },
+  {
+    "id": "DSP-3067",
+    "merchantId": "MER-1015",
+    "merchantContactId": "MCT-2100",
+    "name": "Driftless - Product not received (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 375,
+    "responseDueDate": "2025-07-30"
+  },
+  {
+    "id": "DSP-3068",
+    "merchantId": "MER-1015",
+    "merchantContactId": "MCT-2153",
+    "name": "Driftless - Fraudulent transaction (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 1215,
+    "responseDueDate": "2026-08-24"
+  },
+  {
+    "id": "DSP-3069",
+    "merchantId": "MER-1023",
+    "merchantContactId": null,
+    "name": "Acorn - Not as described (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2000,
+    "responseDueDate": "2027-05-20"
+  },
+  {
+    "id": "DSP-3070",
+    "merchantId": "MER-1020",
+    "merchantContactId": null,
+    "name": "Birchbark - Credit not processed (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 1370,
+    "responseDueDate": "2026-04-19"
+  },
+  {
+    "id": "DSP-3071",
+    "merchantId": "MER-1063",
+    "merchantContactId": "MCT-2264",
+    "name": "Jasmine - Duplicate charge (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 770,
+    "responseDueDate": "2026-04-27"
+  },
+  {
+    "id": "DSP-3072",
+    "merchantId": "MER-1053",
+    "merchantContactId": "MCT-2151",
+    "name": "Sunbeam - Fraudulent transaction (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 1940,
+    "responseDueDate": "2025-11-04"
+  },
+  {
+    "id": "DSP-3073",
+    "merchantId": "MER-1020",
+    "merchantContactId": "MCT-2012",
+    "name": "Birchbark - Duplicate charge (Pre-Arbitration)",
+    "status": "under_review",
+    "disputedAmount": 245,
+    "responseDueDate": "2027-05-05"
+  },
+  {
+    "id": "DSP-3074",
+    "merchantId": "MER-1033",
+    "merchantContactId": "MCT-2196",
+    "name": "Sage - Product not received (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 165,
+    "responseDueDate": "2026-09-27"
+  },
+  {
+    "id": "DSP-3075",
+    "merchantId": "MER-1047",
+    "merchantContactId": "MCT-2230",
+    "name": "Juniper - Not as described (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 60,
+    "responseDueDate": "2026-06-25"
+  },
+  {
+    "id": "DSP-3076",
+    "merchantId": "MER-1010",
+    "merchantContactId": "MCT-2167",
+    "name": "Fig & Thistle - Credit not processed (Retrieval Request)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1730,
+    "responseDueDate": "2027-05-10"
+  },
+  {
+    "id": "DSP-3077",
+    "merchantId": "MER-1064",
+    "merchantContactId": null,
+    "name": "Copperleaf - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 470,
+    "responseDueDate": "2027-05-30"
+  },
+  {
+    "id": "DSP-3078",
+    "merchantId": "MER-1010",
+    "merchantContactId": "MCT-2293",
+    "name": "Fig & Thistle - Fraudulent transaction (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 2865,
+    "responseDueDate": "2027-03-17"
+  },
+  {
+    "id": "DSP-3079",
+    "merchantId": "MER-1005",
+    "merchantContactId": "MCT-2189",
+    "name": "Tumbleweed - Credit not processed (Retrieval Request)",
+    "status": "Evidence Requested",
+    "disputedAmount": 575,
+    "responseDueDate": "2027-02-27"
+  },
+  {
+    "id": "DSP-3080",
+    "merchantId": "MER-1050",
+    "merchantContactId": null,
+    "name": "Wildroot - Duplicate charge (Pre-Arbitration)",
+    "status": "Opened",
+    "disputedAmount": 0,
+    "responseDueDate": "2027-06-16"
+  },
+  {
+    "id": "DSP-3081",
+    "merchantId": "MER-1008",
+    "merchantContactId": "MCT-2291",
+    "name": "Red Kite - Duplicate charge (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 480,
+    "responseDueDate": "2027-03-17"
+  },
+  {
+    "id": "DSP-3082",
+    "merchantId": "MER-1034",
+    "merchantContactId": "MCT-2295",
+    "name": "Elmwood - Product not received (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 455,
+    "responseDueDate": "2027-05-05"
+  },
+  {
+    "id": "DSP-3083",
+    "merchantId": "MER-1046",
+    "merchantContactId": "MCT-2056",
+    "name": "Ember - Not as described (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 1820,
+    "responseDueDate": "2025-12-31"
+  },
+  {
+    "id": "DSP-3084",
+    "merchantId": "MER-1006",
+    "merchantContactId": null,
+    "name": "Harbor Light - Credit not processed (Pre-Arbitration)",
+    "status": "Under Review",
+    "disputedAmount": 1505,
+    "responseDueDate": "2027-02-21"
+  },
+  {
+    "id": "DSP-3085",
+    "merchantId": "MER-1045",
+    "merchantContactId": "MCT-2213",
+    "name": "Willow - Credit not processed (Pre-Arbitration)",
+    "status": "Opened",
+    "disputedAmount": 1195,
+    "responseDueDate": "2027-02-09"
+  },
+  {
+    "id": "DSP-3086",
+    "merchantId": "MER-1022",
+    "merchantContactId": "MCT-2086",
+    "name": "Cobblestone - Duplicate charge (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 965,
+    "responseDueDate": "2025-08-06"
+  },
+  {
+    "id": "DSP-3087",
+    "merchantId": "MER-1057",
+    "merchantContactId": null,
+    "name": "Wren & Ivy - Not as described (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1240,
+    "responseDueDate": "2027-04-29"
+  },
+  {
+    "id": "DSP-3088",
+    "merchantId": "MER-1059",
+    "merchantContactId": null,
+    "name": "Ironclad - Credit not processed (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 860,
+    "responseDueDate": "2025-07-16"
+  },
+  {
+    "id": "DSP-3089",
+    "merchantId": "MER-1010",
+    "merchantContactId": "MCT-2105",
+    "name": "Fig & Thistle - Fraudulent transaction (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 895,
+    "responseDueDate": "2026-07-27T00:00:00.000Z"
+  },
+  {
+    "id": "DSP-3090",
+    "merchantId": "MER-1032",
+    "merchantContactId": null,
+    "name": "Tin Roof - Product not received (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 2045,
+    "responseDueDate": "2027-04-25T00:00:00.000Z"
+  },
+  {
+    "id": "DSP-3091",
+    "merchantId": "MER-1037",
+    "merchantContactId": "MCT-2194",
+    "name": "Yarrow - Subscription canceled (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 320,
+    "responseDueDate": "2027-04-16"
+  },
+  {
+    "id": "DSP-3092",
+    "merchantId": "MER-1002",
+    "merchantContactId": null,
+    "name": "Moss - Credit not processed (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 15,
+    "responseDueDate": "2026-05-13"
+  },
+  {
+    "id": "DSP-3093",
+    "merchantId": "MER-1027",
+    "merchantContactId": null,
+    "name": "Dandelion - Subscription canceled (Pre-Arbitration)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 485,
+    "responseDueDate": "2027-04-25T00:00:00.000Z"
+  },
+  {
+    "id": "DSP-3094",
+    "merchantId": "MER-1049",
+    "merchantContactId": null,
+    "name": "Verbena - Fraudulent transaction (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 1100,
+    "responseDueDate": "2025-10-26"
+  },
+  {
+    "id": "DSP-3095",
+    "merchantId": "MER-1019",
+    "merchantContactId": "MCT-2026",
+    "name": "Apricot - Not as described (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 1110,
+    "responseDueDate": "2025-09-01"
+  },
+  {
+    "id": "DSP-3096",
+    "merchantId": "MER-1025",
+    "merchantContactId": "MCT-2126",
+    "name": "Jubilee - Product not received (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 560,
+    "responseDueDate": "2026-12-03"
+  },
+  {
+    "id": "DSP-3097",
+    "merchantId": "MER-1014",
+    "merchantContactId": "MCT-2144",
+    "name": "Oak & Anchor - Subscription canceled (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 395,
+    "responseDueDate": "2026-03-24"
+  },
+  {
+    "id": "DSP-3098",
+    "merchantId": "MER-1026",
+    "merchantContactId": "MCT-2274",
+    "name": "Upstate - Fraudulent transaction (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 3750,
+    "responseDueDate": "2027-02-13"
+  },
+  {
+    "id": "DSP-3099",
+    "merchantId": "MER-1018",
+    "merchantContactId": null,
+    "name": "Marigold - Fraudulent transaction (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 1950,
+    "responseDueDate": "2027-02-28"
+  },
+  {
+    "id": "DSP-3100",
+    "merchantId": "MER-1003",
+    "merchantContactId": null,
+    "name": "Kettle - Not as described (Pre-Arbitration)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1320,
+    "responseDueDate": "2027-05-17"
+  },
+  {
+    "id": "DSP-3101",
+    "merchantId": "MER-1044",
+    "merchantContactId": "MCT-2209",
+    "name": "Lark - Fraudulent transaction (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": "$635.00",
+    "responseDueDate": "2027-03-12"
+  },
+  {
+    "id": "DSP-3102",
+    "merchantId": "MER-1060",
+    "merchantContactId": "MCT-2070",
+    "name": "Barley - Subscription canceled (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 400,
+    "responseDueDate": "2025-12-18"
+  },
+  {
+    "id": "DSP-3103",
+    "merchantId": "MER-1033",
+    "merchantContactId": "MCT-2011",
+    "name": "Sage - Not as described (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 1500,
+    "responseDueDate": "2027-02-25"
+  },
+  {
+    "id": "DSP-3104",
+    "merchantId": "MER-1049",
+    "merchantContactId": null,
+    "name": "Verbena - Subscription canceled (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 530,
+    "responseDueDate": "2027-03-17"
+  },
+  {
+    "id": "DSP-3105",
+    "merchantId": "MER-1028",
+    "merchantContactId": "MCT-2031",
+    "name": "Olive Branch - Credit not processed (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 1365,
+    "responseDueDate": "2026-09-03"
+  },
+  {
+    "id": "DSP-3106",
+    "merchantId": "MER-1003",
+    "merchantContactId": null,
+    "name": "Kettle - Duplicate charge (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": "125",
+    "responseDueDate": "2026-08-16"
+  },
+  {
+    "id": "DSP-3107",
+    "merchantId": "MER-1052",
+    "merchantContactId": "MCT-2273",
+    "name": "Yellow Door - Duplicate charge (Retrieval Request)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1425,
+    "responseDueDate": "05/03/2027"
+  },
+  {
+    "id": "DSP-3108",
+    "merchantId": "MER-1028",
+    "merchantContactId": null,
+    "name": "Olive Branch - Credit not processed (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 960,
+    "responseDueDate": "2025-12-14"
+  },
+  {
+    "id": "DSP-3109",
+    "merchantId": "MER-1047",
+    "merchantContactId": "MCT-2230",
+    "name": "Juniper - Not as described (Pre-Arbitration)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2435,
+    "responseDueDate": "2026-12-13"
+  },
+  {
+    "id": "DSP-3110",
+    "merchantId": "MER-1042",
+    "merchantContactId": "MCT-2041",
+    "name": "Indigo - Credit not processed (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1435,
+    "responseDueDate": "2026-06-01"
+  },
+  {
+    "id": "DSP-3111",
+    "merchantId": "MER-1015",
+    "merchantContactId": "MCT-2067",
+    "name": "Driftless - Subscription canceled (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 205,
+    "responseDueDate": "2026-01-01"
+  },
+  {
+    "id": "DSP-3112",
+    "merchantId": "MER-1033",
+    "merchantContactId": "MCT-2140",
+    "name": "Sage - Subscription canceled (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 185,
+    "responseDueDate": "2025-09-16"
+  },
+  {
+    "id": "DSP-3113",
+    "merchantId": "MER-1004",
+    "merchantContactId": "MCT-2004",
+    "name": "Quarter Moon - Duplicate charge (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1430,
+    "responseDueDate": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "DSP-3114",
+    "merchantId": "MER-1040",
+    "merchantContactId": null,
+    "name": "Lantern Lane - Product not received (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1035,
+    "responseDueDate": "2026-10-04"
+  },
+  {
+    "id": "DSP-3115",
+    "merchantId": "MER-1060",
+    "merchantContactId": "MCT-2102",
+    "name": "Barley - Product not received (Pre-Arbitration)",
+    "status": "Under Review",
+    "disputedAmount": -1510,
+    "responseDueDate": "2027-01-29"
+  },
+  {
+    "id": "DSP-3116",
+    "merchantId": "MER-1054",
+    "merchantContactId": null,
+    "name": "Fable - Not as described (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 1660,
+    "responseDueDate": "2027-02-11"
+  },
+  {
+    "id": "DSP-3117",
+    "merchantId": "MER-1044",
+    "merchantContactId": "MCT-2044",
+    "name": "Lark - Duplicate charge (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 620,
+    "responseDueDate": "2027-05-23"
+  },
+  {
+    "id": "DSP-3118",
+    "merchantId": "MER-1003",
+    "merchantContactId": "MCT-2136",
+    "name": "Kettle - Subscription canceled (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 205,
+    "responseDueDate": "2025-10-01"
+  },
+  {
+    "id": "DSP-3119",
+    "merchantId": "MER-1018",
+    "merchantContactId": "MCT-2005",
+    "name": "Marigold - Product not received (Pre-Arbitration)",
+    "status": "On Hold",
+    "disputedAmount": 240,
+    "responseDueDate": "2025-07-10"
+  },
+  {
+    "id": "DSP-3120",
+    "merchantId": "MER-1017",
+    "merchantContactId": null,
+    "name": "Zest - Product not received (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 430,
+    "responseDueDate": "07/09/2025"
+  },
+  {
+    "id": "DSP-3121",
+    "merchantId": "MER-1025",
+    "merchantContactId": "MCT-2229",
+    "name": "Jubilee - Not as described (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1485
+  },
+  {
+    "id": "DSP-3122",
+    "merchantId": "MER-1030",
+    "merchantContactId": "MCT-2192",
+    "name": "Hearth - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 300,
+    "responseDueDate": "2027-03-02"
+  },
+  {
+    "id": "DSP-3123",
+    "merchantId": "MER-1001",
+    "merchantContactId": "MCT-2038",
+    "name": "Gingham - Credit not processed (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1100,
+    "responseDueDate": "2026-10-12"
+  },
+  {
+    "id": "DSP-3124",
+    "merchantId": "MER-1040",
+    "merchantContactId": "MCT-2058",
+    "name": "Lantern Lane - Not as described (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2535,
+    "responseDueDate": "2027-06-22"
+  },
+  {
+    "id": "DSP-3125",
+    "merchantId": "MER-1057",
+    "merchantContactId": "MCT-2999",
+    "name": "Wren & Ivy - Subscription canceled (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 280,
+    "responseDueDate": "2027-01-22"
+  },
+  {
+    "id": "DSP-3126",
+    "merchantId": "MER-1059",
+    "merchantContactId": "MCT-2123",
+    "name": "Ironclad - Not as described (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2665,
+    "responseDueDate": "2026-12-25"
+  },
+  {
+    "id": "DSP-3127",
+    "merchantId": "MER-1014",
+    "merchantContactId": "MCT-2144",
+    "name": "Oak & Anchor - Duplicate charge (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": "285",
+    "responseDueDate": "2025-08-03"
+  },
+  {
+    "id": "DSP-3128",
+    "merchantId": "MER-1051",
+    "merchantContactId": "MCT-2294",
+    "name": "Cardamom - Fraudulent transaction (Chargeback)",
+    "status": "Won",
+    "disputedAmount": -365,
+    "responseDueDate": "2026-02-21"
+  },
+  {
+    "id": "DSP-3129",
+    "merchantId": "MER-1036",
+    "merchantContactId": "MCT-2269",
+    "name": "Urban Fern - Subscription canceled (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 235,
+    "responseDueDate": "2027-01-30"
+  },
+  {
+    "id": "DSP-3130",
+    "merchantId": "MER-1055",
+    "merchantContactId": "MCT-2064",
+    "name": "Kindling - Subscription canceled (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 375,
+    "responseDueDate": "2027-05-04"
+  },
+  {
+    "id": "DSP-3131",
+    "merchantId": "MER-1029",
+    "merchantContactId": null,
+    "name": "Mosaic - Product not received (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1555,
+    "responseDueDate": "2026-09-22"
+  },
+  {
+    "id": "DSP-3132",
+    "merchantId": "MER-1020",
+    "merchantContactId": null,
+    "name": "Birchbark - Not as described (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 515,
+    "responseDueDate": "2027-06-20"
+  },
+  {
+    "id": "DSP-3133",
+    "merchantId": "MER-1022",
+    "merchantContactId": "MCT-2142",
+    "name": "Cobblestone - Fraudulent transaction (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 2820,
+    "responseDueDate": "2027-01-19"
+  },
+  {
+    "id": "DSP-3134",
+    "merchantId": "MER-1022",
+    "merchantContactId": "MCT-2244",
+    "name": "Cobblestone - Subscription canceled (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 550,
+    "responseDueDate": "2026-06-26"
+  },
+  {
+    "id": "DSP-3135",
+    "merchantId": "MER-1037",
+    "merchantContactId": null,
+    "name": "Yarrow - Credit not processed (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 95,
+    "responseDueDate": "2027-02-26"
+  },
+  {
+    "id": "DSP-3136",
+    "merchantId": "MER-1044",
+    "merchantContactId": "MCT-2243",
+    "name": "Lark - Product not received (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 690,
+    "responseDueDate": "2026-04-24"
+  },
+  {
+    "id": "DSP-3137",
+    "merchantId": "MER-1045",
+    "merchantContactId": null,
+    "name": "Willow - Credit not processed (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 245,
+    "responseDueDate": "2025-07-19"
+  },
+  {
+    "id": "DSP-3138",
+    "merchantId": "MER-1004",
+    "merchantContactId": "MCT-2226",
+    "name": "Quarter Moon - Credit not processed (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1565,
+    "responseDueDate": "2026-06-05"
+  },
+  {
+    "id": "DSP-3139",
+    "merchantId": "MER-1021",
+    "merchantContactId": null,
+    "name": "Honeycomb - Credit not processed (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 410,
+    "responseDueDate": "2025-10-28"
+  },
+  {
+    "id": "DSP-3140",
+    "merchantId": "MER-1042",
+    "merchantContactId": "MCT-2283",
+    "name": "Indigo - Credit not processed (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": "$1,045.00",
+    "responseDueDate": "2027-02-02"
+  },
+  {
+    "id": "DSP-3141",
+    "merchantId": "MER-1049",
+    "merchantContactId": null,
+    "name": "Verbena - Product not received (Pre-Arbitration)",
+    "status": "evidence_requested",
+    "disputedAmount": 735,
+    "responseDueDate": "2027-06-23"
+  },
+  {
+    "id": "DSP-3142",
+    "merchantId": "MER-1048",
+    "merchantContactId": "MCT-2154",
+    "name": "Lilac - Credit not processed (Chargeback)",
+    "status": "won",
+    "disputedAmount": 1780,
+    "responseDueDate": "2026-05-02"
+  },
+  {
+    "id": "DSP-3143",
+    "merchantId": "MER-1024",
+    "merchantContactId": "MCT-2095",
+    "name": "Thimble - Product not received (Chargeback) ",
+    "status": "Won",
+    "disputedAmount": 150,
+    "responseDueDate": "2025-10-13"
+  },
+  {
+    "id": "DSP-3144",
+    "merchantId": "MER-1007",
+    "merchantContactId": null,
+    "name": "Goldfinch - Fraudulent transaction (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 265,
+    "responseDueDate": "01/02/2027"
+  },
+  {
+    "id": "DSP-3145",
+    "merchantId": "MER-1002",
+    "merchantContactId": "MCT-2176",
+    "name": "Moss - Subscription canceled (Pre-Arbitration)",
+    "status": "Under Review",
+    "disputedAmount": 285,
+    "responseDueDate": "2027-03-12"
+  },
+  {
+    "id": "DSP-3146",
+    "merchantId": "MER-1006",
+    "merchantContactId": null,
+    "name": "Harbor Light - Subscription canceled (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 165,
+    "responseDueDate": "2026-01-31"
+  },
+  {
+    "id": "DSP-3147",
+    "merchantId": "MER-1003",
+    "merchantContactId": "MCT-2232",
+    "name": "Kettle - Credit not processed (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1735,
+    "responseDueDate": "2027-04-30"
+  },
+  {
+    "id": "DSP-3148",
+    "merchantId": "MER-1044",
+    "merchantContactId": "MCT-2046",
+    "name": "Lark - Subscription canceled (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 100,
+    "responseDueDate": "2026-08-23"
+  },
+  {
+    "id": "DSP-3149",
+    "merchantId": "MER-1029",
+    "merchantContactId": "MCT-2043",
+    "name": "Mosaic - Product not received (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 870,
+    "responseDueDate": "2026-09-13"
+  },
+  {
+    "id": "DSP-3150",
+    "merchantId": "MER-1047",
+    "merchantContactId": "MCT-2237",
+    "name": "Juniper - Fraudulent transaction (Retrieval Request)",
+    "status": "LOST",
+    "disputedAmount": 1935,
+    "responseDueDate": "2025-12-24"
+  },
+  {
+    "id": "DSP-3151",
+    "merchantId": "MER-1030",
+    "merchantContactId": "MCT-2192",
+    "name": "Hearth - Subscription canceled (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 490,
+    "responseDueDate": "2026-12-10"
+  },
+  {
+    "id": "DSP-3152",
+    "merchantId": "MER-1005",
+    "merchantContactId": null,
+    "name": "Tumbleweed - Product not received (Pre-Arbitration)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1770,
+    "responseDueDate": "2026-12-02"
+  },
+  {
+    "id": "DSP-3153",
+    "merchantId": "MER-1018",
+    "merchantContactId": "MCT-2005",
+    "name": "Marigold - Product not received (Retrieval Request)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 1105,
+    "responseDueDate": "2027-02-25"
+  },
+  {
+    "id": "DSP-3154",
+    "merchantId": "MER-1023",
+    "merchantContactId": "MCT-2276",
+    "name": "Acorn - Duplicate charge (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 780,
+    "responseDueDate": "2025-11-19"
+  },
+  {
+    "id": "DSP-3155",
+    "merchantId": "MER-1032",
+    "merchantContactId": "MCT-2199",
+    "name": "Tin Roof - Subscription canceled (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": -450,
+    "responseDueDate": "2026-07-06"
+  },
+  {
+    "id": "DSP-3156",
+    "merchantId": "MER-1045",
+    "merchantContactId": "MCT-2261",
+    "name": "Willow - Subscription canceled (Pre-Arbitration)",
+    "status": "Evidence Requested",
+    "disputedAmount": 15,
+    "responseDueDate": "2027-04-02"
+  },
+  {
+    "id": "DSP-3157",
+    "merchantId": "MER-1037",
+    "merchantContactId": "MCT-2281",
+    "name": "Yarrow - Subscription canceled (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 335,
+    "responseDueDate": "2027-02-21"
+  },
+  {
+    "id": "DSP-3158",
+    "merchantId": "MER-1024",
+    "merchantContactId": "MCT-2107",
+    "name": "Thimble - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 215,
+    "responseDueDate": "2027-04-23"
+  },
+  {
+    "id": "DSP-3159",
+    "merchantId": "MER-1051",
+    "merchantContactId": "MCT-2135",
+    "name": "Cardamom - Subscription canceled (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 340,
+    "responseDueDate": "2027-04-02"
+  },
+  {
+    "id": "DSP-3160",
+    "merchantId": "MER-1006",
+    "merchantContactId": "MCT-2251",
+    "name": "Harbor Light - Credit not processed (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 0,
+    "responseDueDate": "2027-03-20"
+  },
+  {
+    "id": "DSP-3161",
+    "merchantId": "MER-1050",
+    "merchantContactId": "MCT-2148",
+    "name": "Wildroot - Duplicate charge (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 205,
+    "responseDueDate": "2027-04-10"
+  },
+  {
+    "id": "DSP-3162",
+    "merchantId": "MER-1043",
+    "merchantContactId": "MCT-2104",
+    "name": "Blue Heron - Duplicate charge (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 850,
+    "responseDueDate": "2027-05-01"
+  },
+  {
+    "id": "DSP-3163",
+    "merchantId": "MER-1033",
+    "merchantContactId": null,
+    "name": "Sage - Product not received (Chargeback)",
+    "status": "Won",
+    "disputedAmount": 1175,
+    "responseDueDate": "2026-02-27"
+  },
+  {
+    "id": "DSP-3164",
+    "merchantId": "MER-1029",
+    "merchantContactId": null,
+    "name": "Mosaic - Product not received (Retrieval Request)",
+    "status": "Won",
+    "disputedAmount": 1000,
+    "responseDueDate": "2026-05-23"
+  },
+  {
+    "id": "DSP-3165",
+    "merchantId": "MER-1058",
+    "merchantContactId": "MCT-2040",
+    "name": "Paper Crane - Fraudulent transaction (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 3555,
+    "responseDueDate": "2026-02-03"
+  },
+  {
+    "id": "DSP-3166",
+    "merchantId": "MER-1063",
+    "merchantContactId": null,
+    "name": "Jasmine - Subscription canceled (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 370,
+    "responseDueDate": "2026-12-06"
+  },
+  {
+    "id": "DSP-3167",
+    "merchantId": "MER-1043",
+    "merchantContactId": "MCT-2104",
+    "name": "Blue Heron - Duplicate charge (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 475,
+    "responseDueDate": "2027-04-04"
+  },
+  {
+    "id": "DSP-3168",
+    "merchantId": "MER-0042",
+    "merchantContactId": "MCT-2075",
+    "name": "Goldfinch - Fraudulent transaction (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 2880,
+    "responseDueDate": "2027-05-22"
+  },
+  {
+    "id": "DSP-3169",
+    "merchantId": "MER-1013",
+    "merchantContactId": null,
+    "name": "Nutmeg - Subscription canceled (Chargeback)",
+    "status": "Evidence Requested",
+    "disputedAmount": 265,
+    "responseDueDate": "2027-04-15"
+  },
+  {
+    "id": "DSP-3170",
+    "merchantId": "MER-1045",
+    "merchantContactId": null,
+    "name": "Willow - Duplicate charge (Retrieval Request)",
+    "status": "Lost",
+    "disputedAmount": 400,
+    "responseDueDate": "2025-07-18"
+  },
+  {
+    "id": "DSP-3171",
+    "merchantId": "MER-1052",
+    "merchantContactId": null,
+    "name": "Yellow Door - Credit not processed (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 1470,
+    "responseDueDate": "12/10/2025"
+  },
+  {
+    "id": "DSP-3172",
+    "merchantId": "MER-1043",
+    "merchantContactId": "MCT-2270",
+    "name": "Blue Heron - Credit not processed (Retrieval Request)",
+    "status": "Opened",
+    "disputedAmount": 835,
+    "responseDueDate": "2027-03-03"
+  },
+  {
+    "id": "DSP-3173",
+    "merchantId": "MER-1050",
+    "merchantContactId": null,
+    "name": "Wildroot - Credit not processed (Pre-Arbitration)",
+    "status": "Won",
+    "disputedAmount": 1265,
+    "responseDueDate": "2026-01-11"
+  },
+  {
+    "id": "DSP-3174",
+    "merchantId": "MER-1057",
+    "merchantContactId": "MCT-2028",
+    "name": "Wren & Ivy - Not as described (Chargeback)",
+    "status": "under review",
+    "disputedAmount": 385,
+    "responseDueDate": "12/22/2026"
+  },
+  {
+    "id": "DSP-3175",
+    "merchantId": "MER-1056",
+    "merchantContactId": "MCT-2168",
+    "name": "Pepperpot - Duplicate charge (Chargeback)",
+    "status": "Evidence Submitted",
+    "disputedAmount": 275,
+    "responseDueDate": "2027-03-03"
+  },
+  {
+    "id": "DSP-3176",
+    "merchantId": "MER-1037",
+    "merchantContactId": null,
+    "name": "Yarrow - Product not received (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 960,
+    "responseDueDate": "2027-02-02"
+  },
+  {
+    "id": "DSP-3177",
+    "merchantId": "MER-1001",
+    "merchantContactId": "MCT-2055",
+    "name": "Gingham - Duplicate charge (Retrieval Request)",
+    "status": "Under Review",
+    "disputedAmount": 865,
+    "responseDueDate": "2027-06-08"
+  },
+  {
+    "id": "DSP-3178",
+    "merchantId": "MER-1027",
+    "merchantContactId": "MCT-2254",
+    "name": "Dandelion - Not as described (Pre-Arbitration)",
+    "status": "Under Review",
+    "disputedAmount": 2625,
+    "responseDueDate": "2027-03-06"
+  },
+  {
+    "id": "DSP-3179",
+    "merchantId": "MER-1024",
+    "merchantContactId": "MCT-2095",
+    "name": "Thimble - Not as described (Retrieval Request)",
+    "status": "Evidence Requested",
+    "disputedAmount": 2215,
+    "responseDueDate": "2027-06-10"
+  },
+  {
+    "id": "DSP-3180",
+    "merchantId": "MER-1034",
+    "merchantContactId": "MCT-2266",
+    "name": "Elmwood - Fraudulent transaction (Chargeback)",
+    "status": "Under-Review",
+    "disputedAmount": 2380,
+    "responseDueDate": "2027-01-06"
+  },
+  {
+    "id": "DSP-3181",
+    "merchantId": "MER-1013",
+    "merchantContactId": null,
+    "name": "Nutmeg - Duplicate charge (Chargeback)",
+    "status": "Opened",
+    "disputedAmount": 925,
+    "responseDueDate": "2027-01-27"
+  },
+  {
+    "id": "DSP-3182",
+    "merchantId": "MER-1026",
+    "merchantContactId": "MCT-2155",
+    "name": "Upstate - Credit not processed (Chargeback)",
+    "status": "Lost",
+    "disputedAmount": 1645,
+    "responseDueDate": "2025-11-23"
+  },
+  {
+    "id": "DSP-3183",
+    "merchantId": "MER-1049",
+    "merchantContactId": "MCT-2007",
+    "name": "Verbena - Credit not processed (Pre-Arbitration)",
+    "status": "Lost",
+    "disputedAmount": 540,
+    "responseDueDate": "2026-04-10"
+  },
+  {
+    "id": "DSP-3184",
+    "merchantId": "MER-1014",
+    "merchantContactId": "MCT-2236",
+    "name": "Oak & Anchor - Credit not processed (Retrieval Request)",
+    "status": "Evidence Requested",
+    "disputedAmount": 1570,
+    "responseDueDate": "2027-06-07"
+  },
+  {
+    "id": "DSP-3185",
+    "merchantId": "MER-1032",
+    "merchantContactId": "MCT-2278",
+    "name": "Tin Roof - Product not received (Pre-Arbitration)",
+    "status": "evidence requested",
+    "disputedAmount": 225,
+    "responseDueDate": "2026-12-14"
+  },
+  {
+    "id": "DSP-3186",
+    "merchantId": "MER-1044",
+    "merchantContactId": null,
+    "name": "Lark - Duplicate charge (Chargeback)",
+    "status": "Under Review",
+    "disputedAmount": 35,
+    "responseDueDate": "05/18/2027"
+  }
+]

@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "DNT-40001",
+    "merchantContactId": "MCT-2055",
+    "disputeId": "DSP-3123",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-01T08:18:42Z"
+  },
+  {
+    "id": "DNT-40002",
+    "merchantContactId": "MCT-2006",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-05-01T23:03:06Z"
+  },
+  {
+    "id": "DNT-40003",
+    "merchantContactId": "MCT-2168",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-05-02T03:03:55Z"
+  },
+  {
+    "id": "DNT-40004",
+    "merchantContactId": "MCT-2243",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-05-02T06:14:44Z"
+  },
+  {
+    "id": "DNT-40005",
+    "merchantContactId": "MCT-2072",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-05-03T10:09:59Z"
+  },
+  {
+    "id": "DNT-40006",
+    "merchantContactId": "MCT-2275",
+    "disputeId": "DSP-3172",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-03T11:21:16Z"
+  },
+  {
+    "id": "DNT-40007",
+    "merchantContactId": "MCT-2030",
+    "disputeId": "DSP-3161",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-05-03T17:06:48Z"
+  },
+  {
+    "id": "DNT-40008",
+    "merchantContactId": "MCT-2078",
+    "disputeId": "DSP-3038",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-05-03T18:57:39Z"
+  },
+  {
+    "id": "DNT-40009",
+    "merchantContactId": "MCT-2269",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-03T20:37:20Z"
+  },
+  {
+    "id": "DNT-40010",
+    "merchantContactId": "MCT-2191",
+    "disputeId": "DSP-3152",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-04T18:10:20Z"
+  },
+  {
+    "id": "DNT-40011",
+    "merchantContactId": "MCT-2102",
+    "disputeId": "DSP-3102",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-05T03:53:15Z"
+  },
+  {
+    "id": "DNT-40012",
+    "merchantContactId": "MCT-2044",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-05T11:29:53Z"
+  },
+  {
+    "id": "DNT-40013",
+    "merchantContactId": "MCT-2250",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-05T20:06:56Z"
+  },
+  {
+    "id": "DNT-40014",
+    "merchantContactId": "MCT-2138",
+    "disputeId": "DSP-3055",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-05-06T00:23:20Z"
+  },
+  {
+    "id": "DNT-40015",
+    "merchantContactId": "MCT-2126",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-06T05:47:53Z"
+  },
+  {
+    "id": "DNT-40016",
+    "merchantContactId": "MCT-2222",
+    "disputeId": "DSP-3169",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-06T11:15:29Z"
+  },
+  {
+    "id": "DNT-40017",
+    "merchantContactId": "MCT-2071",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-05-07T02:16:53Z"
+  },
+  {
+    "id": "DNT-40018",
+    "merchantContactId": "MCT-2054",
+    "disputeId": "DSP-3138",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-07T08:37:40Z"
+  },
+  {
+    "id": "DNT-40019",
+    "merchantContactId": "MCT-2028",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-05-07T14:21:10Z"
+  },
+  {
+    "id": "DNT-40020",
+    "merchantContactId": "MCT-2254",
+    "disputeId": "DSP-3038",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-05-07T14:22:05Z"
+  },
+  {
+    "id": "DNT-40021",
+    "merchantContactId": "MCT-2181",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-07T17:54:58Z"
+  },
+  {
+    "id": "DNT-40022",
+    "merchantContactId": "MCT-2284",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-05-08T00:22:10Z"
+  },
+  {
+    "id": "DNT-40023",
+    "merchantContactId": "MCT-2210",
+    "disputeId": "DSP-3020",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-05-08T05:10:26Z"
+  },
+  {
+    "id": "DNT-40024",
+    "merchantContactId": "MCT-2252",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-05-09T08:03:19Z"
+  },
+  {
+    "id": "DNT-40025",
+    "merchantContactId": "MCT-2180",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-09T18:07:13Z"
+  },
+  {
+    "id": "DNT-40026",
+    "merchantContactId": "MCT-2097",
+    "disputeId": "DSP-3142",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-10T19:30:28Z"
+  },
+  {
+    "id": "DNT-40027",
+    "merchantContactId": "MCT-2166",
+    "disputeId": "DSP-3001",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-11T23:57:59Z"
+  },
+  {
+    "id": "DNT-40028",
+    "merchantContactId": "MCT-2128",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-05-12T18:53:51Z"
+  },
+  {
+    "id": "DNT-40029",
+    "merchantContactId": "MCT-2184",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-13T10:42:52Z"
+  },
+  {
+    "id": "DNT-40030",
+    "merchantContactId": "MCT-2085",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-13T12:48:26Z"
+  },
+  {
+    "id": "DNT-40031",
+    "merchantContactId": "MCT-2075",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-14T15:02:12Z"
+  },
+  {
+    "id": "DNT-40032",
+    "merchantContactId": "MCT-2141",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-14T21:38:22Z"
+  },
+  {
+    "id": "DNT-40033",
+    "merchantContactId": "MCT-2269",
+    "disputeId": "DSP-3129",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-15T10:14:12Z"
+  },
+  {
+    "id": "DNT-40034",
+    "merchantContactId": "MCT-2016",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-05-16T01:05:00Z"
+  },
+  {
+    "id": "DNT-40035",
+    "merchantContactId": "MCT-2063",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-16T10:22:15Z"
+  },
+  {
+    "id": "DNT-40036",
+    "merchantContactId": "MCT-2165",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-16T11:25:23Z"
+  },
+  {
+    "id": "DNT-40037",
+    "merchantContactId": "MCT-2086",
+    "disputeId": "DSP-3134",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-16T11:45:31Z"
+  },
+  {
+    "id": "DNT-40038",
+    "merchantContactId": "MCT-2158",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-16T12:53:57Z"
+  },
+  {
+    "id": "DNT-40039",
+    "merchantContactId": "MCT-2083",
+    "disputeId": "DSP-3153",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-05-18T01:12:17Z"
+  },
+  {
+    "id": "DNT-40040",
+    "merchantContactId": "MCT-2016",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-18T03:04:28Z"
+  },
+  {
+    "id": "DNT-40041",
+    "merchantContactId": "MCT-2200",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-05-18T14:50:23Z"
+  },
+  {
+    "id": "DNT-40042",
+    "merchantContactId": "MCT-2218",
+    "disputeId": "DSP-3020",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-19T09:34:25Z"
+  },
+  {
+    "id": "DNT-40043",
+    "merchantContactId": "MCT-2208",
+    "disputeId": "DSP-3150",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-19T14:05:15Z"
+  },
+  {
+    "id": "DNT-40044",
+    "merchantContactId": "MCT-2234",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-05-20T03:11:39Z"
+  },
+  {
+    "id": "DNT-40045",
+    "merchantContactId": "MCT-2074",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-20T04:01:26Z"
+  },
+  {
+    "id": "DNT-40046",
+    "merchantContactId": "MCT-2181",
+    "disputeId": "DSP-3028",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-21T10:11:55Z"
+  },
+  {
+    "id": "DNT-40047",
+    "merchantContactId": "MCT-2169",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-21T12:57:01Z"
+  },
+  {
+    "id": "DNT-40048",
+    "merchantContactId": "MCT-2117",
+    "disputeId": "DSP-3123",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-05-22T06:56:00Z"
+  },
+  {
+    "id": "DNT-40049",
+    "merchantContactId": "MCT-2273",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-05-22T20:22:57Z"
+  },
+  {
+    "id": "DNT-40050",
+    "merchantContactId": "MCT-2044",
+    "disputeId": "DSP-3117",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-05-22T22:13:12Z"
+  },
+  {
+    "id": "DNT-40051",
+    "merchantContactId": "MCT-2214",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-05-24 22:04"
+  },
+  {
+    "id": "DNT-40052",
+    "merchantContactId": "MCT-2146",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-05-25T14:41:33Z"
+  },
+  {
+    "id": "DNT-40053",
+    "merchantContactId": "MCT-2218",
+    "disputeId": "DSP-3020",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-26T04:14:18Z"
+  },
+  {
+    "id": "DNT-40054",
+    "merchantContactId": "MCT-2266",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-05-27T09:58:49Z"
+  },
+  {
+    "id": "DNT-40055",
+    "merchantContactId": "MCT-2215",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-05-28T08:55:20Z"
+  },
+  {
+    "id": "DNT-40056",
+    "merchantContactId": "MCT-2229",
+    "disputeId": "DSP-3096",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-05-28T16:45:52Z"
+  },
+  {
+    "id": "DNT-40057",
+    "merchantContactId": "MCT-2178",
+    "disputeId": "DSP-3048",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-28T17:07:52Z"
+  },
+  {
+    "id": "DNT-40058",
+    "merchantContactId": "MCT-2056",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-05-29T11:43:22Z"
+  },
+  {
+    "id": "DNT-40059",
+    "merchantContactId": "MCT-2009",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-05-31T02:40:15Z"
+  },
+  {
+    "id": "DNT-40060",
+    "merchantContactId": "MCT-2214",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-05-31T05:24:24Z"
+  },
+  {
+    "id": "DNT-40061",
+    "merchantContactId": "MCT-2293",
+    "disputeId": "DSP-3089",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-05-31T14:26:00Z"
+  },
+  {
+    "id": "DNT-40062",
+    "merchantContactId": "MCT-2291",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-06-01T15:13:35Z"
+  },
+  {
+    "id": "DNT-40063",
+    "merchantContactId": "MCT-2263",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-02T13:26:41Z"
+  },
+  {
+    "id": "DNT-40064",
+    "merchantContactId": "MCT-2225",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-06-02T14:59:14Z"
+  },
+  {
+    "id": "DNT-40065",
+    "merchantContactId": "MCT-2095",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-06-02T21:51:54Z"
+  },
+  {
+    "id": "DNT-40066",
+    "merchantContactId": "MCT-2095",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-02T23:30:00Z"
+  },
+  {
+    "id": "DNT-40067",
+    "merchantContactId": "MCT-2207",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-03T21:11:14Z"
+  },
+  {
+    "id": "DNT-40068",
+    "merchantContactId": "MCT-2177",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-04T05:20:57Z"
+  },
+  {
+    "id": "DNT-40069",
+    "merchantContactId": "MCT-2131",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-06-05T01:47:01Z"
+  },
+  {
+    "id": "DNT-40070",
+    "merchantContactId": "MCT-2131",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-06-05T20:36:01Z"
+  },
+  {
+    "id": "DNT-40071",
+    "merchantContactId": "MCT-2255",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-06T23:04:51Z"
+  },
+  {
+    "id": "DNT-40072",
+    "merchantContactId": "MCT-2114",
+    "disputeId": "DSP-3025",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-07T06:58:36Z"
+  },
+  {
+    "id": "DNT-40073",
+    "merchantContactId": "MCT-2198",
+    "disputeId": "DSP-3028",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-06-07T19:43:28Z"
+  },
+  {
+    "id": "DNT-40074",
+    "merchantContactId": "MCT-2295",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-08T03:15:04Z"
+  },
+  {
+    "id": "DNT-40075",
+    "merchantContactId": "MCT-2032",
+    "disputeId": "DSP-3180",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-06-08T08:08:32Z"
+  },
+  {
+    "id": "DNT-40076",
+    "merchantContactId": "MCT-2029",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-08T17:47:31Z"
+  },
+  {
+    "id": "DNT-40077",
+    "merchantContactId": "MCT-2233",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-06-08T18:11:29Z"
+  },
+  {
+    "id": "DNT-40078",
+    "merchantContactId": "MCT-2227",
+    "disputeId": "DSP-3012",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-06-09T10:21:54Z"
+  },
+  {
+    "id": "DNT-40079",
+    "merchantContactId": "MCT-2132",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-06-09T11:48:49Z"
+  },
+  {
+    "id": "DNT-40080",
+    "merchantContactId": "MCT-2006",
+    "disputeId": null,
+    "type": "EMAIL ",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-09T22:53:56Z"
+  },
+  {
+    "id": "DNT-40081",
+    "merchantContactId": "MCT-2097",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-06-10T09:30:05Z"
+  },
+  {
+    "id": "DNT-40082",
+    "merchantContactId": "MCT-2160",
+    "disputeId": "DSP-3035",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-10T18:30:30Z"
+  },
+  {
+    "id": "DNT-40083",
+    "merchantContactId": "MCT-2243",
+    "disputeId": "DSP-3101",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-11T03:00:55Z"
+  },
+  {
+    "id": "DNT-40084",
+    "merchantContactId": "MCT-2033",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-11T18:38:19Z"
+  },
+  {
+    "id": "DNT-40085",
+    "merchantContactId": "MCT-2109",
+    "disputeId": "DSP-3055",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-06-12T21:46:30Z"
+  },
+  {
+    "id": "DNT-40086",
+    "merchantContactId": "MCT-2245",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-06-13T10:50:44Z"
+  },
+  {
+    "id": "DNT-40087",
+    "merchantContactId": "MCT-2267",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-14T14:14:49Z"
+  },
+  {
+    "id": "DNT-40088",
+    "merchantContactId": "MCT-2045",
+    "disputeId": "DSP-3121",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-06-15T01:06:24Z"
+  },
+  {
+    "id": "DNT-40089",
+    "merchantContactId": "MCT-2114",
+    "disputeId": "DSP-3165",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-15T09:07:58Z"
+  },
+  {
+    "id": "DNT-40090",
+    "merchantContactId": "MCT-2191",
+    "disputeId": "DSP-3037",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-06-15T13:13:47Z"
+  },
+  {
+    "id": "DNT-40091",
+    "merchantContactId": "MCT-2214",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-06-16T06:19:04Z"
+  },
+  {
+    "id": "DNT-40092",
+    "merchantContactId": "MCT-2153",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-06-18T15:38:19Z"
+  },
+  {
+    "id": "DNT-40093",
+    "merchantContactId": "MCT-2149",
+    "disputeId": "DSP-3020",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-18T16:49:09Z"
+  },
+  {
+    "id": "DNT-40094",
+    "merchantContactId": "MCT-2287",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-18T18:25:10Z"
+  },
+  {
+    "id": "DNT-40095",
+    "merchantContactId": "MCT-2295",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-06-20T08:18:13Z"
+  },
+  {
+    "id": "DNT-40096",
+    "merchantContactId": "MCT-2070",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-06-20T09:11:12Z"
+  },
+  {
+    "id": "DNT-40097",
+    "merchantContactId": "MCT-2115",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-06-20T14:40:14Z"
+  },
+  {
+    "id": "DNT-40098",
+    "merchantContactId": "MCT-2020",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-06-20T20:54:07Z"
+  },
+  {
+    "id": "DNT-40099",
+    "merchantContactId": "MCT-2226",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-06-21T11:01:56Z"
+  },
+  {
+    "id": "DNT-40100",
+    "merchantContactId": "MCT-2209",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-06-21T17:52:26Z"
+  },
+  {
+    "id": "DNT-40101",
+    "merchantContactId": "MCT-2179",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-06-22T05:26:47Z"
+  },
+  {
+    "id": "DNT-40102",
+    "merchantContactId": "MCT-2259",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-22T13:32:45Z"
+  },
+  {
+    "id": "DNT-40103",
+    "merchantContactId": "MCT-2271",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-22T18:31:45Z"
+  },
+  {
+    "id": "DNT-40104",
+    "merchantContactId": "MCT-2121",
+    "disputeId": "DSP-3097",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-06-23T05:16:58Z"
+  },
+  {
+    "id": "DNT-40105",
+    "merchantContactId": "MCT-2192",
+    "disputeId": "DSP-3122",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-23T11:12:13Z"
+  },
+  {
+    "id": "DNT-40106",
+    "merchantContactId": "MCT-2178",
+    "disputeId": "DSP-3002",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-23T14:13:16Z"
+  },
+  {
+    "id": "DNT-40107",
+    "merchantContactId": "MCT-2099",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-06-23T19:08:09Z"
+  },
+  {
+    "id": "DNT-40108",
+    "merchantContactId": "MCT-2150",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-06-24T08:35:01Z"
+  },
+  {
+    "id": "DNT-40109",
+    "merchantContactId": "MCT-2030",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-06-24T12:23:39Z"
+  },
+  {
+    "id": "DNT-40110",
+    "merchantContactId": "MCT-2206",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-06-26T06:48:15Z"
+  },
+  {
+    "id": "DNT-40111",
+    "merchantContactId": "MCT-2280",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-26T19:35:44Z"
+  },
+  {
+    "id": "DNT-40112",
+    "merchantContactId": "MCT-2026",
+    "disputeId": "DSP-3095",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-06-27T12:14:44Z"
+  },
+  {
+    "id": "DNT-40113",
+    "merchantContactId": "MCT-2220",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-06-27T20:25:08Z"
+  },
+  {
+    "id": "DNT-40114",
+    "merchantContactId": "MCT-2187",
+    "disputeId": "DSP-3135",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-06-28T17:51:15Z"
+  },
+  {
+    "id": "DNT-40115",
+    "merchantContactId": "MCT-2054",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-06-29T10:24:14Z"
+  },
+  {
+    "id": "DNT-40116",
+    "merchantContactId": "MCT-2277",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-06-29T10:42:58Z"
+  },
+  {
+    "id": "DNT-40117",
+    "merchantContactId": "MCT-2005",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-06-29T17:47:45Z"
+  },
+  {
+    "id": "DNT-40118",
+    "merchantContactId": "MCT-2014",
+    "disputeId": "DSP-3125",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-06-29T18:03:00Z"
+  },
+  {
+    "id": "DNT-40119",
+    "merchantContactId": "MCT-2068",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-06-29T22:39:41Z"
+  },
+  {
+    "id": "DNT-40120",
+    "merchantContactId": "MCT-2277",
+    "disputeId": "DSP-3172",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-06-30T11:21:45Z"
+  },
+  {
+    "id": "DNT-40121",
+    "merchantContactId": "MCT-2173",
+    "disputeId": "DSP-3010",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-07-01T07:49:17Z"
+  },
+  {
+    "id": "DNT-40122",
+    "merchantContactId": "MCT-2293",
+    "disputeId": "DSP-3022",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-01T16:06:52Z"
+  },
+  {
+    "id": "DNT-40123",
+    "merchantContactId": "MCT-2129",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-02T05:26:12Z"
+  },
+  {
+    "id": "DNT-40124",
+    "merchantContactId": "MCT-2206",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-07-03T02:53:56Z"
+  },
+  {
+    "id": "DNT-40125",
+    "merchantContactId": "MCT-2247",
+    "disputeId": "DSP-3172",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-07-03T11:08:16Z"
+  },
+  {
+    "id": "DNT-40126",
+    "merchantContactId": "MCT-2206",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-07-03T17:58:43Z"
+  },
+  {
+    "id": "DNT-40127",
+    "merchantContactId": "MCT-2247",
+    "disputeId": "DSP-3162",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-03T21:58:20Z"
+  },
+  {
+    "id": "DNT-40128",
+    "merchantContactId": "MCT-2177",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-03T23:44:51Z"
+  },
+  {
+    "id": "DNT-40129",
+    "merchantContactId": "MCT-2265",
+    "disputeId": null,
+    "type": "PORTAL MESSAGE ",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-07-05T15:59:17Z"
+  },
+  {
+    "id": "DNT-40130",
+    "merchantContactId": "MCT-2124",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-05T21:33:08Z"
+  },
+  {
+    "id": "DNT-40131",
+    "merchantContactId": "MCT-2013",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-07-07T01:44:20Z"
+  },
+  {
+    "id": "DNT-40132",
+    "merchantContactId": "MCT-2256",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-07-07T06:19:21Z"
+  },
+  {
+    "id": "DNT-40133",
+    "merchantContactId": "MCT-2018",
+    "disputeId": "DSP-3083",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-07-07T06:29:03Z"
+  },
+  {
+    "id": "DNT-40134",
+    "merchantContactId": "MCT-2137",
+    "disputeId": "DSP-3094",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-07-07T19:07:11Z"
+  },
+  {
+    "id": "DNT-40135",
+    "merchantContactId": "MCT-2238",
+    "disputeId": "DSP-3069",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-07T22:24:55Z"
+  },
+  {
+    "id": "DNT-40136",
+    "merchantContactId": "MCT-2185",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-08T07:16:36Z"
+  },
+  {
+    "id": "DNT-40137",
+    "merchantContactId": "MCT-2174",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-09T08:50:54Z"
+  },
+  {
+    "id": "DNT-40138",
+    "merchantContactId": "MCT-2280",
+    "disputeId": "DSP-3141",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-09T15:30:23Z"
+  },
+  {
+    "id": "DNT-40139",
+    "merchantContactId": "MCT-2187",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-07-09T23:26:38Z"
+  },
+  {
+    "id": "DNT-40140",
+    "merchantContactId": "MCT-2229",
+    "disputeId": null,
+    "type": "email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-07-10T13:36:29Z"
+  },
+  {
+    "id": "DNT-40141",
+    "merchantContactId": "MCT-2251",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-11T02:51:55Z"
+  },
+  {
+    "id": "DNT-40142",
+    "merchantContactId": "MCT-2277",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-07-11T08:24:38Z"
+  },
+  {
+    "id": "DNT-40143",
+    "merchantContactId": "MCT-2060",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-07-12T05:17:01Z"
+  },
+  {
+    "id": "DNT-40144",
+    "merchantContactId": "MCT-2165",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-07-12T19:06:47Z"
+  },
+  {
+    "id": "DNT-40145",
+    "merchantContactId": "MCT-2085",
+    "disputeId": "DSP-3077",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-07-12T21:56:25Z"
+  },
+  {
+    "id": "DNT-40146",
+    "merchantContactId": "MCT-2241",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-07-12T22:04:01Z"
+  },
+  {
+    "id": "DNT-40147",
+    "merchantContactId": "MCT-2125",
+    "disputeId": "DSP-3175",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-07-13T01:23:56Z"
+  },
+  {
+    "id": "DNT-40148",
+    "merchantContactId": "MCT-2028",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-13T14:15:45Z"
+  },
+  {
+    "id": "DNT-40149",
+    "merchantContactId": "MCT-2117",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-16T06:44:13Z"
+  },
+  {
+    "id": "DNT-40150",
+    "merchantContactId": "MCT-2251",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-16T13:35:43Z"
+  },
+  {
+    "id": "DNT-40151",
+    "merchantContactId": "MCT-2112",
+    "disputeId": "DSP-3022",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-16T23:19:45Z"
+  },
+  {
+    "id": "DNT-40152",
+    "merchantContactId": "MCT-2210",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-07-17T00:31:38Z"
+  },
+  {
+    "id": "DNT-40153",
+    "merchantContactId": "MCT-2114",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-07-17T09:45:48Z"
+  },
+  {
+    "id": "DNT-40154",
+    "merchantContactId": "MCT-2084",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-07-18T11:46:04Z"
+  },
+  {
+    "id": "DNT-40155",
+    "merchantContactId": "MCT-2078",
+    "disputeId": "DSP-3032",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-18T20:49:54Z"
+  },
+  {
+    "id": "DNT-40156",
+    "merchantContactId": "MCT-2240",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-18T21:39:53Z"
+  },
+  {
+    "id": "DNT-40157",
+    "merchantContactId": "MCT-2229",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-18T22:47:10Z"
+  },
+  {
+    "id": "DNT-40158",
+    "merchantContactId": "MCT-2237",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-18T23:31:18Z"
+  },
+  {
+    "id": "DNT-40159",
+    "merchantContactId": "MCT-2287",
+    "disputeId": "DSP-3122",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-07-19T08:10:06Z"
+  },
+  {
+    "id": "DNT-40160",
+    "merchantContactId": "MCT-2173",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-07-20T05:51:19Z"
+  },
+  {
+    "id": "DNT-40161",
+    "merchantContactId": "MCT-2083",
+    "disputeId": "DSP-3119",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-20T06:07:33Z"
+  },
+  {
+    "id": "DNT-40162",
+    "merchantContactId": "MCT-2012",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-21T07:57:37Z"
+  },
+  {
+    "id": "DNT-40163",
+    "merchantContactId": "MCT-2086",
+    "disputeId": "DSP-3133",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-21T17:55:54Z"
+  },
+  {
+    "id": "DNT-40164",
+    "merchantContactId": "MCT-2222",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-07-21T18:13:19Z"
+  },
+  {
+    "id": "DNT-40165",
+    "merchantContactId": "MCT-2274",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-07-22T15:58:21Z"
+  },
+  {
+    "id": "DNT-40166",
+    "merchantContactId": "MCT-2126",
+    "disputeId": "DSP-3029",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-07-23T04:24:05Z"
+  },
+  {
+    "id": "DNT-40167",
+    "merchantContactId": "MCT-2182",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-07-23T15:10:00Z"
+  },
+  {
+    "id": "DNT-40168",
+    "merchantContactId": "MCT-2031",
+    "disputeId": "DSP-3014",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-07-23T17:22:48Z"
+  },
+  {
+    "id": "DNT-40169",
+    "merchantContactId": "MCT-2078",
+    "disputeId": "DSP-3178",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-25T21:29:24Z"
+  },
+  {
+    "id": "DNT-40170",
+    "merchantContactId": "MCT-2158",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-07-25T22:40:52Z"
+  },
+  {
+    "id": "DNT-40171",
+    "merchantContactId": "MCT-2115",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-07-26T17:30:13Z"
+  },
+  {
+    "id": "DNT-40172",
+    "merchantContactId": "MCT-2290",
+    "disputeId": "DSP-3066",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-07-26T21:54:35Z"
+  },
+  {
+    "id": "DNT-40173",
+    "merchantContactId": "MCT-2240",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-26T22:18:32Z"
+  },
+  {
+    "id": "DNT-40174",
+    "merchantContactId": "MCT-2193",
+    "disputeId": "DSP-3065",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-07-27T03:15:44Z"
+  },
+  {
+    "id": "DNT-40175",
+    "merchantContactId": "MCT-2008",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-07-27T06:39:29Z"
+  },
+  {
+    "id": "DNT-40176",
+    "merchantContactId": "MCT-2138",
+    "disputeId": "DSP-3175",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-07-28T01:08:51Z"
+  },
+  {
+    "id": "DNT-40177",
+    "merchantContactId": "MCT-2247",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-07-28T15:29:20Z"
+  },
+  {
+    "id": "DNT-40178",
+    "merchantContactId": "MCT-2117",
+    "disputeId": "DSP-3123",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-07-29T13:33:17Z"
+  },
+  {
+    "id": "DNT-40179",
+    "merchantContactId": "MCT-2089",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-07-29T14:34:51Z"
+  },
+  {
+    "id": "DNT-40180",
+    "merchantContactId": "MCT-2125",
+    "disputeId": "DSP-3055",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-07-30T04:41:33Z"
+  },
+  {
+    "id": "DNT-40181",
+    "merchantContactId": "MCT-2092",
+    "disputeId": "DSP-3145",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-07-30T10:18:51Z"
+  },
+  {
+    "id": "DNT-40182",
+    "merchantContactId": "MCT-2275",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-08-01T00:01:24Z"
+  },
+  {
+    "id": "DNT-40183",
+    "merchantContactId": "MCT-2169",
+    "disputeId": "DSP-3034",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-01T01:50:43Z"
+  },
+  {
+    "id": "DNT-40184",
+    "merchantContactId": "MCT-2149",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-01T05:05:16Z"
+  },
+  {
+    "id": "DNT-40185",
+    "merchantContactId": "MCT-2164",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-01T10:24:17Z"
+  },
+  {
+    "id": "DNT-40186",
+    "merchantContactId": "MCT-2093",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-08-01T12:10:41Z"
+  },
+  {
+    "id": "DNT-40187",
+    "merchantContactId": "MCT-2133",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-08-01T14:36:47Z"
+  },
+  {
+    "id": "DNT-40188",
+    "merchantContactId": "MCT-2130",
+    "disputeId": "DSP-3008",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-01T18:20:06Z"
+  },
+  {
+    "id": "DNT-40189",
+    "merchantContactId": "MCT-2211",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-08-02T03:07:50Z"
+  },
+  {
+    "id": "DNT-40190",
+    "merchantContactId": "MCT-2264",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-08-02T13:18:04Z"
+  },
+  {
+    "id": "DNT-40191",
+    "merchantContactId": "MCT-2110",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-08-02T21:24:39Z"
+  },
+  {
+    "id": "DNT-40192",
+    "merchantContactId": "MCT-2291",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-03T16:04:16Z"
+  },
+  {
+    "id": "DNT-40193",
+    "merchantContactId": "MCT-2065",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-08-03T16:31:01Z"
+  },
+  {
+    "id": "DNT-40194",
+    "merchantContactId": "MCT-2210",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-08-03T20:28:06Z"
+  },
+  {
+    "id": "DNT-40195",
+    "merchantContactId": "MCT-2031",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-04T17:02:18Z"
+  },
+  {
+    "id": "DNT-40196",
+    "merchantContactId": "MCT-2013",
+    "disputeId": null,
+    "type": "CALL ",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-08-04T19:34:58Z"
+  },
+  {
+    "id": "DNT-40197",
+    "merchantContactId": "MCT-2078",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-08-04T23:42:35Z"
+  },
+  {
+    "id": "DNT-40198",
+    "merchantContactId": "MCT-2007",
+    "disputeId": "DSP-3094",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-06T05:21:11Z"
+  },
+  {
+    "id": "DNT-40199",
+    "merchantContactId": "MCT-2015",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-08-06T17:02:00Z"
+  },
+  {
+    "id": "DNT-40200",
+    "merchantContactId": "MCT-2194",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-08-07T06:21:41Z"
+  },
+  {
+    "id": "DNT-40201",
+    "merchantContactId": "MCT-2133",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-08-08T02:42:48Z"
+  },
+  {
+    "id": "DNT-40202",
+    "merchantContactId": "MCT-2232",
+    "disputeId": "DSP-3041",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-08-08T14:26:40Z"
+  },
+  {
+    "id": "DNT-40203",
+    "merchantContactId": "MCT-2182",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-08-10T03:59:16Z"
+  },
+  {
+    "id": "DNT-40204",
+    "merchantContactId": "MCT-2263",
+    "disputeId": "DSP-3091",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-10T11:52:29Z"
+  },
+  {
+    "id": "DNT-40205",
+    "merchantContactId": "MCT-2172",
+    "disputeId": "DSP-3095",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-08-11T17:12:12Z"
+  },
+  {
+    "id": "DNT-40206",
+    "merchantContactId": "MCT-2151",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-08-12T00:10:23Z"
+  },
+  {
+    "id": "DNT-40207",
+    "merchantContactId": "MCT-2206",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-08-12T02:59:58Z"
+  },
+  {
+    "id": "DNT-40208",
+    "merchantContactId": "MCT-2224",
+    "disputeId": "DSP-3123",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-08-12T03:38:02Z"
+  },
+  {
+    "id": "DNT-40209",
+    "merchantContactId": "MCT-2196",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-12T10:57:46Z"
+  },
+  {
+    "id": "DNT-40210",
+    "merchantContactId": "MCT-2140",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-12T21:08:22Z"
+  },
+  {
+    "id": "DNT-40211",
+    "merchantContactId": "MCT-2129",
+    "disputeId": "DSP-3124",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-08-12T23:58:58Z"
+  },
+  {
+    "id": "DNT-40212",
+    "merchantContactId": "MCT-2285",
+    "disputeId": "DSP-3084",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-08-14 08:11"
+  },
+  {
+    "id": "DNT-40213",
+    "merchantContactId": "MCT-2258",
+    "disputeId": "DSP-3180",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-15T08:03:23Z"
+  },
+  {
+    "id": "DNT-40214",
+    "merchantContactId": "MCT-2034",
+    "disputeId": "DSP-3153",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-16T05:57:07Z"
+  },
+  {
+    "id": "DNT-40215",
+    "merchantContactId": "MCT-2278",
+    "disputeId": "DSP-3050",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-08-16T09:05:48Z"
+  },
+  {
+    "id": "DNT-40216",
+    "merchantContactId": "MCT-2039",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-16T09:52:32Z"
+  },
+  {
+    "id": "DNT-40217",
+    "merchantContactId": "MCT-2146",
+    "disputeId": "DSP-3045",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-08-17T03:40:28Z"
+  },
+  {
+    "id": "DNT-40218",
+    "merchantContactId": "MCT-2178",
+    "disputeId": "DSP-3002",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-08-17T15:16:58Z"
+  },
+  {
+    "id": "DNT-40219",
+    "merchantContactId": "MCT-2134",
+    "disputeId": "DSP-3178",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-08-17T17:33:17Z"
+  },
+  {
+    "id": "DNT-40220",
+    "merchantContactId": "MCT-2244",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-08-17T22:58:08Z"
+  },
+  {
+    "id": "DNT-40221",
+    "merchantContactId": "MCT-2043",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-19T04:22:30Z"
+  },
+  {
+    "id": "DNT-40222",
+    "merchantContactId": "MCT-2044",
+    "disputeId": "DSP-3057",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-08-20T14:28:30Z"
+  },
+  {
+    "id": "DNT-40223",
+    "merchantContactId": "MCT-2158",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-20T21:01:16Z"
+  },
+  {
+    "id": "DNT-40224",
+    "merchantContactId": "MCT-2268",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-08-21T14:33:21Z"
+  },
+  {
+    "id": "DNT-40225",
+    "merchantContactId": "MCT-2142",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-08-22T03:04:36Z"
+  },
+  {
+    "id": "DNT-40226",
+    "merchantContactId": "MCT-2120",
+    "disputeId": "DSP-3100",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-08-22T07:15:32Z"
+  },
+  {
+    "id": "DNT-40227",
+    "merchantContactId": "MCT-2008",
+    "disputeId": "DSP-3069",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-24T00:41:03Z"
+  },
+  {
+    "id": "DNT-40228",
+    "merchantContactId": "MCT-2194",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-24T04:36:34Z"
+  },
+  {
+    "id": "DNT-40229",
+    "merchantContactId": "MCT-2266",
+    "disputeId": "DSP-3082",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-08-24T12:23:44Z"
+  },
+  {
+    "id": "DNT-40230",
+    "merchantContactId": "MCT-2029",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-25T12:56:24Z"
+  },
+  {
+    "id": "DNT-40231",
+    "merchantContactId": "MCT-2239",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-08-25T13:20:08Z"
+  },
+  {
+    "id": "DNT-40232",
+    "merchantContactId": "MCT-2245",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-26T01:44:40Z"
+  },
+  {
+    "id": "DNT-40233",
+    "merchantContactId": "MCT-2159",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-08-26T12:13:35Z"
+  },
+  {
+    "id": "DNT-40234",
+    "merchantContactId": "MCT-2136",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-08-27T13:26:56Z"
+  },
+  {
+    "id": "DNT-40235",
+    "merchantContactId": "MCT-2014",
+    "disputeId": "DSP-3174",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-08-28T14:45:23Z"
+  },
+  {
+    "id": "DNT-40236",
+    "merchantContactId": "MCT-2007",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-08-28T17:49:33Z"
+  },
+  {
+    "id": "DNT-40237",
+    "merchantContactId": "MCT-2222",
+    "disputeId": "DSP-3169",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-08-28T19:36:32Z"
+  },
+  {
+    "id": "DNT-40238",
+    "merchantContactId": "MCT-2107",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-08-28T21:50:32Z"
+  },
+  {
+    "id": "DNT-40239",
+    "merchantContactId": "MCT-2228",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-08-28T22:05:35Z"
+  },
+  {
+    "id": "DNT-40240",
+    "merchantContactId": "MCT-2041",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-08-30T14:13:02Z"
+  },
+  {
+    "id": "DNT-40241",
+    "merchantContactId": "MCT-2209",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-08-30T14:52:20Z"
+  },
+  {
+    "id": "DNT-40242",
+    "merchantContactId": "MCT-2089",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-08-30 23:55"
+  },
+  {
+    "id": "DNT-40243",
+    "merchantContactId": "MCT-2034",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-08-31T00:45:10Z"
+  },
+  {
+    "id": "DNT-40244",
+    "merchantContactId": "MCT-2166",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-08-31T01:22:40Z"
+  },
+  {
+    "id": "DNT-40245",
+    "merchantContactId": "MCT-2118",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-08-31T09:31:06Z"
+  },
+  {
+    "id": "DNT-40246",
+    "merchantContactId": "MCT-2122",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-08-31T11:54:42Z"
+  },
+  {
+    "id": "DNT-40247",
+    "merchantContactId": "MCT-2250",
+    "disputeId": "DSP-3026",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-08-31T19:45:46Z"
+  },
+  {
+    "id": "DNT-40248",
+    "merchantContactId": "MCT-2193",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-08-31T23:50:53Z"
+  },
+  {
+    "id": "DNT-40249",
+    "merchantContactId": "MCT-2034",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-01T03:07:58Z"
+  },
+  {
+    "id": "DNT-40250",
+    "merchantContactId": "MCT-2186",
+    "disputeId": "DSP-3135",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-01T12:52:00Z"
+  },
+  {
+    "id": "DNT-40251",
+    "merchantContactId": "MCT-2083",
+    "disputeId": "DSP-3153",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-01T19:29:44Z"
+  },
+  {
+    "id": "DNT-40252",
+    "merchantContactId": "MCT-2199",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-01T20:11:16Z"
+  },
+  {
+    "id": "DNT-40253",
+    "merchantContactId": "MCT-2184",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-09-01T22:01:12Z"
+  },
+  {
+    "id": "DNT-40254",
+    "merchantContactId": "MCT-2099",
+    "disputeId": "DSP-3186",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-01T22:04:50Z"
+  },
+  {
+    "id": "DNT-40255",
+    "merchantContactId": "MCT-2148",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-02T14:48:07Z"
+  },
+  {
+    "id": "DNT-40256",
+    "merchantContactId": "MCT-2093",
+    "disputeId": "DSP-3092",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-02T17:01:32Z"
+  },
+  {
+    "id": "DNT-40257",
+    "merchantContactId": "MCT-2032",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-02T21:25:55Z"
+  },
+  {
+    "id": "DNT-40258",
+    "merchantContactId": "MCT-2193",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-09-04T17:20:33Z"
+  },
+  {
+    "id": "DNT-40259",
+    "merchantContactId": "MCT-2125",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-09-04T17:30:44Z"
+  },
+  {
+    "id": "DNT-40260",
+    "merchantContactId": "MCT-2096",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-09-04T18:09:58Z"
+  },
+  {
+    "id": "DNT-40261",
+    "merchantContactId": "MCT-2132",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-09-06T07:25:57Z"
+  },
+  {
+    "id": "DNT-40262",
+    "merchantContactId": "MCT-2194",
+    "disputeId": null,
+    "type": "portal message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-09-06T10:45:31Z"
+  },
+  {
+    "id": "DNT-40263",
+    "merchantContactId": "MCT-2096",
+    "disputeId": "DSP-3171",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-07T17:01:41Z"
+  },
+  {
+    "id": "DNT-40264",
+    "merchantContactId": "MCT-2229",
+    "disputeId": "DSP-3121",
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-08T01:42:01Z"
+  },
+  {
+    "id": "DNT-40265",
+    "merchantContactId": "MCT-2110",
+    "disputeId": "DSP-3046",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-09-08T15:32:19Z"
+  },
+  {
+    "id": "DNT-40266",
+    "merchantContactId": "MCT-2171",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-09-08T19:01:27Z"
+  },
+  {
+    "id": "DNT-40267",
+    "merchantContactId": "MCT-2107",
+    "disputeId": "DSP-3006",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-09T16:45:34Z"
+  },
+  {
+    "id": "DNT-40268",
+    "merchantContactId": "MCT-2123",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-09-09T23:09:03Z"
+  },
+  {
+    "id": "DNT-40269",
+    "merchantContactId": "MCT-2020",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-09-10T05:04:34Z"
+  },
+  {
+    "id": "DNT-40270",
+    "merchantContactId": "MCT-2157",
+    "disputeId": "DSP-3011",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-09-10T08:07:29Z"
+  },
+  {
+    "id": "DNT-40271",
+    "merchantContactId": "MCT-2236",
+    "disputeId": "DSP-3097",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-09-10T14:03:36Z"
+  },
+  {
+    "id": "DNT-40272",
+    "merchantContactId": "MCT-2028",
+    "disputeId": "DSP-3125",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-11T02:41:17Z"
+  },
+  {
+    "id": "DNT-40273",
+    "merchantContactId": "MCT-2283",
+    "disputeId": "DSP-3140",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-11T06:57:25Z"
+  },
+  {
+    "id": "DNT-40274",
+    "merchantContactId": "MCT-2149",
+    "disputeId": "DSP-3020",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-09-11T12:27:04Z"
+  },
+  {
+    "id": "DNT-40275",
+    "merchantContactId": "MCT-2140",
+    "disputeId": "DSP-3112",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-12T13:30:25Z"
+  },
+  {
+    "id": "DNT-40276",
+    "merchantContactId": "MCT-2166",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-12T17:30:35Z"
+  },
+  {
+    "id": "DNT-40277",
+    "merchantContactId": "MCT-2022",
+    "disputeId": "DSP-3066",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-09-14T00:43:38Z"
+  },
+  {
+    "id": "DNT-40278",
+    "merchantContactId": "MCT-2253",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-14T06:39:49Z"
+  },
+  {
+    "id": "DNT-40279",
+    "merchantContactId": "MCT-2014",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-14T09:31:03Z"
+  },
+  {
+    "id": "DNT-40280",
+    "merchantContactId": "MCT-2024",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-14T09:38:27Z"
+  },
+  {
+    "id": "DNT-40281",
+    "merchantContactId": "MCT-2034",
+    "disputeId": "DSP-3153",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-14T23:24:25Z"
+  },
+  {
+    "id": "DNT-40282",
+    "merchantContactId": "MCT-2214",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-09-15T01:39:34Z"
+  },
+  {
+    "id": "DNT-40283",
+    "merchantContactId": "MCT-2139",
+    "disputeId": "DSP-3053",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-09-15T13:59:21Z"
+  },
+  {
+    "id": "DNT-40284",
+    "merchantContactId": "MCT-2034",
+    "disputeId": "DSP-3153",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-09-15T23:23:26Z"
+  },
+  {
+    "id": "DNT-40285",
+    "merchantContactId": "MCT-2108",
+    "disputeId": "DSP-3111",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-09-16T10:56:22Z"
+  },
+  {
+    "id": "DNT-40286",
+    "merchantContactId": "MCT-2183",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-09-16T14:43:25Z"
+  },
+  {
+    "id": "DNT-40287",
+    "merchantContactId": "MCT-2038",
+    "disputeId": "DSP-3177",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-17 07:18"
+  },
+  {
+    "id": "DNT-40288",
+    "merchantContactId": "MCT-2008",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-17 16:01"
+  },
+  {
+    "id": "DNT-40289",
+    "merchantContactId": "MCT-2019",
+    "disputeId": "DSP-3059",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-18T01:47:38Z"
+  },
+  {
+    "id": "DNT-40290",
+    "merchantContactId": "MCT-2100",
+    "disputeId": "DSP-3067",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-18T02:01:09Z"
+  },
+  {
+    "id": "DNT-40291",
+    "merchantContactId": "MCT-2150",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-09-20T02:31:09Z"
+  },
+  {
+    "id": "DNT-40292",
+    "merchantContactId": "MCT-2153",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-09-20 12:42"
+  },
+  {
+    "id": "DNT-40293",
+    "merchantContactId": "MCT-2090",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-09-20T14:31:15Z"
+  },
+  {
+    "id": "DNT-40294",
+    "merchantContactId": "MCT-2264",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-09-20T17:15:25Z"
+  },
+  {
+    "id": "DNT-40295",
+    "merchantContactId": "MCT-2188",
+    "disputeId": "DSP-3088",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-09-20 17:18"
+  },
+  {
+    "id": "DNT-40296",
+    "merchantContactId": "MCT-2128",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-09-20T19:04:29Z"
+  },
+  {
+    "id": "DNT-40297",
+    "merchantContactId": "MCT-2164",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-21T00:04:03Z"
+  },
+  {
+    "id": "DNT-40298",
+    "merchantContactId": "MCT-2187",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-09-21T13:16:04Z"
+  },
+  {
+    "id": "DNT-40299",
+    "merchantContactId": "MCT-2118",
+    "disputeId": "DSP-3030",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-09-22T00:23:59Z"
+  },
+  {
+    "id": "DNT-40300",
+    "merchantContactId": "MCT-2132",
+    "disputeId": "DSP-3120",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-09-22T03:52:31Z"
+  },
+  {
+    "id": "DNT-40301",
+    "merchantContactId": "MCT-2093",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-09-22T11:57:43Z"
+  },
+  {
+    "id": "DNT-40302",
+    "merchantContactId": "MCT-2211",
+    "disputeId": "DSP-3043",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-09-22T19:06:11Z"
+  },
+  {
+    "id": "DNT-40303",
+    "merchantContactId": "MCT-2163",
+    "disputeId": "DSP-3001",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-09-23T01:04:57Z"
+  },
+  {
+    "id": "DNT-40304",
+    "merchantContactId": "MCT-2069",
+    "disputeId": "DSP-3011",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-23T05:00:58Z"
+  },
+  {
+    "id": "DNT-40305",
+    "merchantContactId": "MCT-2194",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-09-23T09:23:17Z"
+  },
+  {
+    "id": "DNT-40306",
+    "merchantContactId": "MCT-2025",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-25T11:46:41Z"
+  },
+  {
+    "id": "DNT-40307",
+    "merchantContactId": "MCT-2212",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-09-26T03:46:26Z"
+  },
+  {
+    "id": "DNT-40308",
+    "merchantContactId": "MCT-2211",
+    "disputeId": "DSP-3043",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-09-28T07:38:45Z"
+  },
+  {
+    "id": "DNT-40309",
+    "merchantContactId": "MCT-2058",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-09-28T08:55:21Z"
+  },
+  {
+    "id": "DNT-40310",
+    "merchantContactId": "MCT-2272",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-09-28T13:50:23Z"
+  },
+  {
+    "id": "DNT-40311",
+    "merchantContactId": "MCT-2209",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-29T04:19:29Z"
+  },
+  {
+    "id": "DNT-40312",
+    "merchantContactId": "MCT-2027",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-09-29T12:52:32Z"
+  },
+  {
+    "id": "DNT-40313",
+    "merchantContactId": "MCT-2144",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-09-29T14:14:20Z"
+  },
+  {
+    "id": "DNT-40314",
+    "merchantContactId": "MCT-2041",
+    "disputeId": "DSP-3140",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-09-29T17:28:26Z"
+  },
+  {
+    "id": "DNT-40315",
+    "merchantContactId": "MCT-2006",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-09-30T19:31:33Z"
+  },
+  {
+    "id": "DNT-40316",
+    "merchantContactId": "MCT-2252",
+    "disputeId": "DSP-3024",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-03T03:48:50Z"
+  },
+  {
+    "id": "DNT-40317",
+    "merchantContactId": "MCT-2167",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-03T12:17:20Z"
+  },
+  {
+    "id": "DNT-40318",
+    "merchantContactId": "MCT-2025",
+    "disputeId": "DSP-3015",
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-10-03T20:59:15Z"
+  },
+  {
+    "id": "DNT-40319",
+    "merchantContactId": "MCT-2051",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-10-04T09:30:54Z"
+  },
+  {
+    "id": "DNT-40320",
+    "merchantContactId": "MCT-2099",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-05T00:19:42Z"
+  },
+  {
+    "id": "DNT-40321",
+    "merchantContactId": "MCT-2204",
+    "disputeId": "DSP-3165",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-10-05T11:54:18Z"
+  },
+  {
+    "id": "DNT-40322",
+    "merchantContactId": "MCT-2191",
+    "disputeId": "DSP-3021",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-05T13:00:58Z"
+  },
+  {
+    "id": "DNT-40323",
+    "merchantContactId": "MCT-2259",
+    "disputeId": "DSP-3103",
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-10-05T16:38:14Z"
+  },
+  {
+    "id": "DNT-40324",
+    "merchantContactId": "MCT-2104",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-05T22:29:22Z"
+  },
+  {
+    "id": "DNT-40325",
+    "merchantContactId": "MCT-2282",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-06T22:18:47Z"
+  },
+  {
+    "id": "DNT-40326",
+    "merchantContactId": "MCT-2135",
+    "disputeId": "DSP-3062",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-07T01:20:46Z"
+  },
+  {
+    "id": "DNT-40327",
+    "merchantContactId": "MCT-2104",
+    "disputeId": "DSP-3172",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-07T01:24:44Z"
+  },
+  {
+    "id": "DNT-40328",
+    "merchantContactId": "MCT-2172",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-08T09:48:52Z"
+  },
+  {
+    "id": "DNT-40329",
+    "merchantContactId": "MCT-2169",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-08T16:58:29Z"
+  },
+  {
+    "id": "DNT-40330",
+    "merchantContactId": "MCT-2271",
+    "disputeId": "DSP-3153",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-10-09T01:25:11Z"
+  },
+  {
+    "id": "DNT-40331",
+    "merchantContactId": "MCT-2066",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-10T02:17:22Z"
+  },
+  {
+    "id": "DNT-40332",
+    "merchantContactId": "MCT-2139",
+    "disputeId": "DSP-3053",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-10T03:56:27Z"
+  },
+  {
+    "id": "DNT-40333",
+    "merchantContactId": "MCT-2252",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-10T10:25:19Z"
+  },
+  {
+    "id": "DNT-40334",
+    "merchantContactId": "MCT-2175",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-10-10T17:20:15Z"
+  },
+  {
+    "id": "DNT-40335",
+    "merchantContactId": "MCT-2162",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-11T01:12:01Z"
+  },
+  {
+    "id": "DNT-40336",
+    "merchantContactId": "MCT-2113",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-11T03:44:37Z"
+  },
+  {
+    "id": "DNT-40337",
+    "merchantContactId": "MCT-2183",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-11T09:15:26Z"
+  },
+  {
+    "id": "DNT-40338",
+    "merchantContactId": "MCT-2175",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-11T17:35:48Z"
+  },
+  {
+    "id": "DNT-40339",
+    "merchantContactId": "MCT-2084",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-10-12T11:30:21Z"
+  },
+  {
+    "id": "DNT-40340",
+    "merchantContactId": "MCT-2114",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-12T17:46:47Z"
+  },
+  {
+    "id": "DNT-40341",
+    "merchantContactId": "MCT-2155",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-10-13T01:09:01Z"
+  },
+  {
+    "id": "DNT-40342",
+    "merchantContactId": "MCT-2120",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-15T21:08:01Z"
+  },
+  {
+    "id": "DNT-40343",
+    "merchantContactId": "MCT-2018",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-10-15T21:42:53Z"
+  },
+  {
+    "id": "DNT-40344",
+    "merchantContactId": "MCT-2005",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-10-16T06:39:21Z"
+  },
+  {
+    "id": "DNT-40345",
+    "merchantContactId": "MCT-2058",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-16T18:13:33Z"
+  },
+  {
+    "id": "DNT-40346",
+    "merchantContactId": "MCT-2079",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-10-18T05:46:56Z"
+  },
+  {
+    "id": "DNT-40347",
+    "merchantContactId": "MCT-2130",
+    "disputeId": "DSP-3008",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-10-19T13:39:44Z"
+  },
+  {
+    "id": "DNT-40348",
+    "merchantContactId": "MCT-2177",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-10-19T14:50:02Z"
+  },
+  {
+    "id": "DNT-40349",
+    "merchantContactId": "MCT-2031",
+    "disputeId": "DSP-3108",
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-19T17:36:16Z"
+  },
+  {
+    "id": "DNT-40350",
+    "merchantContactId": "MCT-2197",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-10-19T18:00:50Z"
+  },
+  {
+    "id": "DNT-40351",
+    "merchantContactId": "MCT-2282",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-10-19T20:50:25Z"
+  },
+  {
+    "id": "DNT-40352",
+    "merchantContactId": "MCT-2064",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-10-19T22:02:29Z"
+  },
+  {
+    "id": "DNT-40353",
+    "merchantContactId": "MCT-2059",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-20T08:23:14Z"
+  },
+  {
+    "id": "DNT-40354",
+    "merchantContactId": "MCT-2277",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-20T09:01:04Z"
+  },
+  {
+    "id": "DNT-40355",
+    "merchantContactId": "MCT-2155",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-10-20T17:54:47Z"
+  },
+  {
+    "id": "DNT-40356",
+    "merchantContactId": "MCT-2064",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-21T11:50:16Z"
+  },
+  {
+    "id": "DNT-40357",
+    "merchantContactId": "MCT-2160",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-10-21T21:49:39Z"
+  },
+  {
+    "id": "DNT-40358",
+    "merchantContactId": "MCT-2188",
+    "disputeId": "DSP-3126",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-22T06:01:39Z"
+  },
+  {
+    "id": "DNT-40359",
+    "merchantContactId": "MCT-2241",
+    "disputeId": "DSP-3080",
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-22T11:40:43Z"
+  },
+  {
+    "id": "DNT-40360",
+    "merchantContactId": "MCT-2130",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-22T15:48:07Z"
+  },
+  {
+    "id": "DNT-40361",
+    "merchantContactId": "MCT-2227",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-22T20:47:13Z"
+  },
+  {
+    "id": "DNT-40362",
+    "merchantContactId": "MCT-2152",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-22T22:43:21Z"
+  },
+  {
+    "id": "DNT-40363",
+    "merchantContactId": "MCT-2174",
+    "disputeId": "DSP-3086",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-23T04:57:06Z"
+  },
+  {
+    "id": "DNT-40364",
+    "merchantContactId": "MCT-2010",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-10-23T05:25:42Z"
+  },
+  {
+    "id": "DNT-40365",
+    "merchantContactId": "MCT-2223",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-10-23T22:29:24Z"
+  },
+  {
+    "id": "DNT-40366",
+    "merchantContactId": "MCT-2187",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-23T23:05:52Z"
+  },
+  {
+    "id": "DNT-40367",
+    "merchantContactId": "MCT-2089",
+    "disputeId": null,
+    "type": "portal message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-10-24T03:11:53Z"
+  },
+  {
+    "id": "DNT-40368",
+    "merchantContactId": "MCT-2055",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-10-24T07:35:46Z"
+  },
+  {
+    "id": "DNT-40369",
+    "merchantContactId": "MCT-2044",
+    "disputeId": "DSP-3186",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-24T13:22:01Z"
+  },
+  {
+    "id": "DNT-40370",
+    "merchantContactId": "MCT-2119",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-10-24T22:16:14Z"
+  },
+  {
+    "id": "DNT-40371",
+    "merchantContactId": "MCT-2002",
+    "disputeId": "DSP-3019",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-10-25T13:18:18Z"
+  },
+  {
+    "id": "DNT-40372",
+    "merchantContactId": "MCT-2210",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-25 17:08"
+  },
+  {
+    "id": "DNT-40373",
+    "merchantContactId": "MCT-2288",
+    "disputeId": "DSP-3091",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-10-26T11:17:56Z"
+  },
+  {
+    "id": "DNT-40374",
+    "merchantContactId": "MCT-2159",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded shipping label",
+    "occurredAt": "2026-10-27T12:09:55Z"
+  },
+  {
+    "id": "DNT-40375",
+    "merchantContactId": "MCT-2259",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-10-27T12:13:37Z"
+  },
+  {
+    "id": "DNT-40376",
+    "merchantContactId": "MCT-2088",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-10-28T16:36:06Z"
+  },
+  {
+    "id": "DNT-40377",
+    "merchantContactId": "MCT-2141",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-10-29T13:29:31Z"
+  },
+  {
+    "id": "DNT-40378",
+    "merchantContactId": "MCT-2157",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-10-30T09:33:24Z"
+  },
+  {
+    "id": "DNT-40379",
+    "merchantContactId": "MCT-2096",
+    "disputeId": "DSP-3171",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-10-30T22:52:31Z"
+  },
+  {
+    "id": "DNT-40380",
+    "merchantContactId": "MCT-2081",
+    "disputeId": "DSP-3090",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-10-31T00:27:35Z"
+  },
+  {
+    "id": "DNT-40381",
+    "merchantContactId": "MCT-2110",
+    "disputeId": "DSP-3027",
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-10-31T06:49:07Z"
+  },
+  {
+    "id": "DNT-40382",
+    "merchantContactId": "MCT-2114",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-10-31T12:14:16Z"
+  },
+  {
+    "id": "DNT-40383",
+    "merchantContactId": "MCT-2011",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-11-01T13:17:58Z"
+  },
+  {
+    "id": "DNT-40384",
+    "merchantContactId": "MCT-2016",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-11-01T15:40:15Z"
+  },
+  {
+    "id": "DNT-40385",
+    "merchantContactId": "MCT-2266",
+    "disputeId": "DSP-3082",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-11-01T23:03:59Z"
+  },
+  {
+    "id": "DNT-40386",
+    "merchantContactId": "MCT-2069",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-11-02T06:26:36Z"
+  },
+  {
+    "id": "DNT-40387",
+    "merchantContactId": "MCT-2072",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-11-02T11:56:53Z"
+  },
+  {
+    "id": "DNT-40388",
+    "merchantContactId": "MCT-2135",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-11-02T12:36:41Z"
+  },
+  {
+    "id": "DNT-40389",
+    "merchantContactId": "MCT-2064",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-02T13:48:53Z"
+  },
+  {
+    "id": "DNT-40390",
+    "merchantContactId": "MCT-2059",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-11-02T19:47:03Z"
+  },
+  {
+    "id": "DNT-40391",
+    "merchantContactId": "MCT-2193",
+    "disputeId": "DSP-3171",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-11-02T23:23:15Z"
+  },
+  {
+    "id": "DNT-40392",
+    "merchantContactId": "MCT-2007",
+    "disputeId": "DSP-3183",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-11-03T06:38:35Z"
+  },
+  {
+    "id": "DNT-40393",
+    "merchantContactId": "MCT-2174",
+    "disputeId": "DSP-3086",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-03T15:29:30Z"
+  },
+  {
+    "id": "DNT-40394",
+    "merchantContactId": "MCT-2213",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-11-03T18:45:14Z"
+  },
+  {
+    "id": "DNT-40395",
+    "merchantContactId": "MCT-2241",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-03T22:37:44Z"
+  },
+  {
+    "id": "DNT-40396",
+    "merchantContactId": "MCT-2015",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-11-04T02:46:57Z"
+  },
+  {
+    "id": "DNT-40397",
+    "merchantContactId": "MCT-2037",
+    "disputeId": "DSP-3124",
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-11-05T00:48:31Z"
+  },
+  {
+    "id": "DNT-40398",
+    "merchantContactId": "MCT-2097",
+    "disputeId": "DSP-3142",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-05T21:40:54Z"
+  },
+  {
+    "id": "DNT-40399",
+    "merchantContactId": "MCT-2196",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-11-06T00:28:41Z"
+  },
+  {
+    "id": "DNT-40400",
+    "merchantContactId": "MCT-2084",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-11-06T08:42:34Z"
+  },
+  {
+    "id": "DNT-40401",
+    "merchantContactId": "MCT-2059",
+    "disputeId": "DSP-3157",
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-11-07T00:57:18Z"
+  },
+  {
+    "id": "DNT-40402",
+    "merchantContactId": "MCT-2160",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Explained the reason code",
+    "occurredAt": "2026-11-07T01:15:39Z"
+  },
+  {
+    "id": "DNT-40403",
+    "merchantContactId": "MCT-2228",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-08T17:22:00Z"
+  },
+  {
+    "id": "DNT-40404",
+    "merchantContactId": "MCT-2044",
+    "disputeId": "DSP-3148",
+    "type": "Portal Message",
+    "subject": "Uploaded refund policy",
+    "occurredAt": "2026-11-09T20:55:47Z"
+  },
+  {
+    "id": "DNT-40405",
+    "merchantContactId": "MCT-2286",
+    "disputeId": "DSP-3029",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-11-10T13:34:05Z"
+  },
+  {
+    "id": "DNT-40406",
+    "merchantContactId": "MCT-2022",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded customer emails",
+    "occurredAt": "2026-11-11T02:43:38Z"
+  },
+  {
+    "id": "DNT-40407",
+    "merchantContactId": "MCT-2177",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-11T18:16:57Z"
+  },
+  {
+    "id": "DNT-40408",
+    "merchantContactId": "MCT-2132",
+    "disputeId": "DSP-3049",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-12T10:11:59Z"
+  },
+  {
+    "id": "DNT-40409",
+    "merchantContactId": "MCT-2286",
+    "disputeId": "DSP-3035",
+    "type": "Email",
+    "subject": "Received tracking proof",
+    "occurredAt": "2026-11-12T13:07:39Z"
+  },
+  {
+    "id": "DNT-40410",
+    "merchantContactId": "MCT-2012",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-12T17:51:37Z"
+  },
+  {
+    "id": "DNT-40411",
+    "merchantContactId": "MCT-2251",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Requested signed receipt",
+    "occurredAt": "2026-11-14T08:44:00Z"
+  },
+  {
+    "id": "DNT-40412",
+    "merchantContactId": "MCT-2260",
+    "disputeId": "DSP-3153",
+    "type": "Email",
+    "subject": "Sent outcome letter",
+    "occurredAt": "2026-11-14T20:43:56Z"
+  },
+  {
+    "id": "DNT-40413",
+    "merchantContactId": "MCT-2258",
+    "disputeId": null,
+    "type": "Portal Message",
+    "subject": "Uploaded invoice",
+    "occurredAt": "2026-11-15T09:06:54Z"
+  },
+  {
+    "id": "DNT-40414",
+    "merchantContactId": "MCT-2094",
+    "disputeId": "DSP-3115",
+    "type": "Portal Message",
+    "subject": "Withdrew response",
+    "occurredAt": "2026-11-15T10:19:37Z"
+  },
+  {
+    "id": "DNT-40415",
+    "merchantContactId": "MCT-2138",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Walked through the response portal",
+    "occurredAt": "2026-11-17T09:20:50Z"
+  },
+  {
+    "id": "DNT-40416",
+    "merchantContactId": "MCT-2170",
+    "disputeId": "DSP-3028",
+    "type": "Email",
+    "subject": "Sent evidence checklist",
+    "occurredAt": "2026-11-18T03:41:36Z"
+  },
+  {
+    "id": "DNT-40417",
+    "merchantContactId": "MCT-2080",
+    "disputeId": null,
+    "type": "Email",
+    "subject": "Sent deadline reminder",
+    "occurredAt": "2026-11-18T16:30:28Z"
+  },
+  {
+    "id": "DNT-40418",
+    "merchantContactId": "MCT-2014",
+    "disputeId": "DSP-3125",
+    "type": "Call",
+    "subject": "Outcome call",
+    "occurredAt": "2026-11-19T10:44:08Z"
+  },
+  {
+    "id": "DNT-40419",
+    "merchantContactId": "MCT-2229",
+    "disputeId": "DSP-3035",
+    "type": "Call",
+    "subject": "Requested delivery proof",
+    "occurredAt": "2026-11-19T19:41:38Z"
+  },
+  {
+    "id": "DNT-40420",
+    "merchantContactId": "MCT-2128",
+    "disputeId": null,
+    "type": "Call",
+    "subject": "Discussed refund option",
+    "occurredAt": "2026-11-19T20:39:17Z"
+  }
+]

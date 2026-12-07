@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "ACT-40001",
+    "contactId": "CON-2106",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-02T02:04:47Z"
+  },
+  {
+    "id": "ACT-40002",
+    "contactId": "CON-2125",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-02T02:35:26Z"
+  },
+  {
+    "id": "ACT-40003",
+    "contactId": "CON-2089",
+    "opportunityId": "OPP-3154",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-05-02T10:31:09Z"
+  },
+  {
+    "id": "ACT-40004",
+    "contactId": "CON-2278",
+    "opportunityId": "OPP-3193",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-05-02T11:18:50Z"
+  },
+  {
+    "id": "ACT-40005",
+    "contactId": "CON-2179",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-05-04T04:06:29Z"
+  },
+  {
+    "id": "ACT-40006",
+    "contactId": "CON-2264",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-04T10:31:28Z"
+  },
+  {
+    "id": "ACT-40007",
+    "contactId": "CON-2061",
+    "opportunityId": "OPP-3059",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-05T06:04:01Z"
+  },
+  {
+    "id": "ACT-40008",
+    "contactId": "CON-2029",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-07T11:25:04Z"
+  },
+  {
+    "id": "ACT-40009",
+    "contactId": "CON-2067",
+    "opportunityId": "OPP-3155",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-07T12:15:49Z"
+  },
+  {
+    "id": "ACT-40010",
+    "contactId": "CON-2117",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-07T23:45:00Z"
+  },
+  {
+    "id": "ACT-40011",
+    "contactId": "CON-2102",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-08T04:53:59Z"
+  },
+  {
+    "id": "ACT-40012",
+    "contactId": "CON-2118",
+    "opportunityId": "OPP-3083",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-05-08T08:14:11Z"
+  },
+  {
+    "id": "ACT-40013",
+    "contactId": "CON-2102",
+    "opportunityId": null,
+    "type": "MEETING ",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-05-09T08:13:02Z"
+  },
+  {
+    "id": "ACT-40014",
+    "contactId": "CON-2203",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-11T06:22:14Z"
+  },
+  {
+    "id": "ACT-40015",
+    "contactId": "CON-2249",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-05-11T07:17:26Z"
+  },
+  {
+    "id": "ACT-40016",
+    "contactId": "CON-2083",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-05-11T11:18:22Z"
+  },
+  {
+    "id": "ACT-40017",
+    "contactId": "CON-2213",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-12T05:48:59Z"
+  },
+  {
+    "id": "ACT-40018",
+    "contactId": "CON-2119",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-12T19:11:00Z"
+  },
+  {
+    "id": "ACT-40019",
+    "contactId": "CON-2169",
+    "opportunityId": "OPP-3125",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-13T01:45:28Z"
+  },
+  {
+    "id": "ACT-40020",
+    "contactId": "CON-2243",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-05-13T20:40:32Z"
+  },
+  {
+    "id": "ACT-40021",
+    "contactId": "CON-2192",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-05-13T21:25:59Z"
+  },
+  {
+    "id": "ACT-40022",
+    "contactId": "CON-2156",
+    "opportunityId": "OPP-3139",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-05-14T04:07:58Z"
+  },
+  {
+    "id": "ACT-40023",
+    "contactId": "CON-2266",
+    "opportunityId": null,
+    "type": "call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-14T11:44:03Z"
+  },
+  {
+    "id": "ACT-40024",
+    "contactId": "CON-2014",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-14T18:21:42Z"
+  },
+  {
+    "id": "ACT-40025",
+    "contactId": "CON-2196",
+    "opportunityId": "OPP-3038",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-14T22:28:21Z"
+  },
+  {
+    "id": "ACT-40026",
+    "contactId": "CON-2044",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-05-16T20:24:34Z"
+  },
+  {
+    "id": "ACT-40027",
+    "contactId": "CON-2116",
+    "opportunityId": "OPP-3169",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-05-17T11:40:11Z"
+  },
+  {
+    "id": "ACT-40028",
+    "contactId": "CON-2090",
+    "opportunityId": "OPP-3182",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-19T05:31:18Z"
+  },
+  {
+    "id": "ACT-40029",
+    "contactId": "CON-2062",
+    "opportunityId": "OPP-3163",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-05-19T17:06:55Z"
+  },
+  {
+    "id": "ACT-40030",
+    "contactId": "CON-2104",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-20T09:24:45Z"
+  },
+  {
+    "id": "ACT-40031",
+    "contactId": "CON-2244",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-05-21T00:40:39Z"
+  },
+  {
+    "id": "ACT-40032",
+    "contactId": "CON-2235",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-21T11:11:40Z"
+  },
+  {
+    "id": "ACT-40033",
+    "contactId": "CON-2069",
+    "opportunityId": "OPP-3172",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-21T16:32:10Z"
+  },
+  {
+    "id": "ACT-40034",
+    "contactId": "CON-2054",
+    "opportunityId": "OPP-3137",
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-05-21T21:08:55Z"
+  },
+  {
+    "id": "ACT-40035",
+    "contactId": "CON-2264",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-05-21T23:06:19Z"
+  },
+  {
+    "id": "ACT-40036",
+    "contactId": "CON-2281",
+    "opportunityId": "OPP-3129",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-05-22T02:33:50Z"
+  },
+  {
+    "id": "ACT-40037",
+    "contactId": "CON-2190",
+    "opportunityId": "OPP-3078",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-05-22T07:32:08Z"
+  },
+  {
+    "id": "ACT-40038",
+    "contactId": "CON-2200",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-05-22T09:07:32Z"
+  },
+  {
+    "id": "ACT-40039",
+    "contactId": "CON-2012",
+    "opportunityId": "OPP-3027",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-22T19:37:16Z"
+  },
+  {
+    "id": "ACT-40040",
+    "contactId": "CON-2106",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-05-22T22:21:26Z"
+  },
+  {
+    "id": "ACT-40041",
+    "contactId": "CON-2245",
+    "opportunityId": "OPP-3077",
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-05-23T05:03:25Z"
+  },
+  {
+    "id": "ACT-40042",
+    "contactId": "CON-2087",
+    "opportunityId": "OPP-3086",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-05-23T06:20:26Z"
+  },
+  {
+    "id": "ACT-40043",
+    "contactId": "CON-2245",
+    "opportunityId": "OPP-3088",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-23T13:01:32Z"
+  },
+  {
+    "id": "ACT-40044",
+    "contactId": "CON-2027",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-23T13:58:35Z"
+  },
+  {
+    "id": "ACT-40045",
+    "contactId": "CON-2154",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-05-23T14:40:17Z"
+  },
+  {
+    "id": "ACT-40046",
+    "contactId": "CON-2149",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-23T17:58:51Z"
+  },
+  {
+    "id": "ACT-40047",
+    "contactId": "CON-2080",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-05-24T06:43:20Z"
+  },
+  {
+    "id": "ACT-40048",
+    "contactId": "CON-2117",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-24T17:59:07Z"
+  },
+  {
+    "id": "ACT-40049",
+    "contactId": "CON-2219",
+    "opportunityId": "OPP-3026",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-05-24T22:34:14Z"
+  },
+  {
+    "id": "ACT-40050",
+    "contactId": "CON-2174",
+    "opportunityId": "OPP-3082",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-25T22:44:28Z"
+  },
+  {
+    "id": "ACT-40051",
+    "contactId": "CON-2070",
+    "opportunityId": "OPP-3138",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-05-25T23:30:09Z"
+  },
+  {
+    "id": "ACT-40052",
+    "contactId": "CON-2275",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-05-26T13:21:10Z"
+  },
+  {
+    "id": "ACT-40053",
+    "contactId": "CON-2158",
+    "opportunityId": "OPP-3135",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-26T19:06:39Z"
+  },
+  {
+    "id": "ACT-40054",
+    "contactId": "CON-2280",
+    "opportunityId": "OPP-3051",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-27T00:02:45Z"
+  },
+  {
+    "id": "ACT-40055",
+    "contactId": "CON-2282",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-27T05:52:48Z"
+  },
+  {
+    "id": "ACT-40056",
+    "contactId": "CON-2113",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-05-27T08:35:50Z"
+  },
+  {
+    "id": "ACT-40057",
+    "contactId": "CON-2057",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-05-27T21:51:16Z"
+  },
+  {
+    "id": "ACT-40058",
+    "contactId": "CON-2093",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-27T21:57:07Z"
+  },
+  {
+    "id": "ACT-40059",
+    "contactId": "CON-2087",
+    "opportunityId": "OPP-3055",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-28T18:03:15Z"
+  },
+  {
+    "id": "ACT-40060",
+    "contactId": "CON-2025",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-05-30T13:50:32Z"
+  },
+  {
+    "id": "ACT-40061",
+    "contactId": "CON-2073",
+    "opportunityId": "OPP-3058",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-30T16:16:29Z"
+  },
+  {
+    "id": "ACT-40062",
+    "contactId": "CON-2105",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-05-31T01:03:03Z"
+  },
+  {
+    "id": "ACT-40063",
+    "contactId": "CON-2279",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-05-31T09:30:50Z"
+  },
+  {
+    "id": "ACT-40064",
+    "contactId": "CON-2247",
+    "opportunityId": "OPP-3068",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-05-31T18:10:00Z"
+  },
+  {
+    "id": "ACT-40065",
+    "contactId": "CON-2070",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-05-31T21:55:17Z"
+  },
+  {
+    "id": "ACT-40066",
+    "contactId": "CON-2133",
+    "opportunityId": "OPP-3086",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-06-01T00:13:08Z"
+  },
+  {
+    "id": "ACT-40067",
+    "contactId": "CON-2145",
+    "opportunityId": "OPP-3184",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-06-01T01:18:58Z"
+  },
+  {
+    "id": "ACT-40068",
+    "contactId": "CON-2168",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-06-01T07:34:33Z"
+  },
+  {
+    "id": "ACT-40069",
+    "contactId": "CON-2270",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-02T11:49:19Z"
+  },
+  {
+    "id": "ACT-40070",
+    "contactId": "CON-2229",
+    "opportunityId": "OPP-3119",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-06-03T18:36:21Z"
+  },
+  {
+    "id": "ACT-40071",
+    "contactId": "CON-2260",
+    "opportunityId": "OPP-3101",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-06-03T23:15:25Z"
+  },
+  {
+    "id": "ACT-40072",
+    "contactId": "CON-2199",
+    "opportunityId": "OPP-3100",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-06-04T10:11:00Z"
+  },
+  {
+    "id": "ACT-40073",
+    "contactId": "CON-2164",
+    "opportunityId": "OPP-3174",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-04T13:23:16Z"
+  },
+  {
+    "id": "ACT-40074",
+    "contactId": "CON-2022",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-06-04T13:44:08Z"
+  },
+  {
+    "id": "ACT-40075",
+    "contactId": "CON-2038",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-06-04T17:45:18Z"
+  },
+  {
+    "id": "ACT-40076",
+    "contactId": "CON-2254",
+    "opportunityId": "OPP-3072",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-06-04 22:31"
+  },
+  {
+    "id": "ACT-40077",
+    "contactId": "CON-2104",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-05T01:12:10Z"
+  },
+  {
+    "id": "ACT-40078",
+    "contactId": "CON-2191",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-06-05T06:35:19Z"
+  },
+  {
+    "id": "ACT-40079",
+    "contactId": "CON-2080",
+    "opportunityId": "OPP-3094",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-05T08:41:46Z"
+  },
+  {
+    "id": "ACT-40080",
+    "contactId": "CON-2110",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-06T00:52:59Z"
+  },
+  {
+    "id": "ACT-40081",
+    "contactId": "CON-2260",
+    "opportunityId": "OPP-3044",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-06-08T04:14:09Z"
+  },
+  {
+    "id": "ACT-40082",
+    "contactId": "CON-2242",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-08T09:25:56Z"
+  },
+  {
+    "id": "ACT-40083",
+    "contactId": "CON-2224",
+    "opportunityId": "OPP-3028",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-06-08T19:49:33Z"
+  },
+  {
+    "id": "ACT-40084",
+    "contactId": "CON-2023",
+    "opportunityId": "OPP-3186",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-09T05:05:53Z"
+  },
+  {
+    "id": "ACT-40085",
+    "contactId": "CON-2208",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-06-09T07:27:24Z"
+  },
+  {
+    "id": "ACT-40086",
+    "contactId": "CON-2088",
+    "opportunityId": "OPP-3110",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-06-10T04:23:23Z"
+  },
+  {
+    "id": "ACT-40087",
+    "contactId": "CON-2243",
+    "opportunityId": "OPP-3193",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-10T10:27:22Z"
+  },
+  {
+    "id": "ACT-40088",
+    "contactId": "CON-2101",
+    "opportunityId": "OPP-3126",
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-06-10T22:38:50Z"
+  },
+  {
+    "id": "ACT-40089",
+    "contactId": "CON-2033",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-11T07:03:57Z"
+  },
+  {
+    "id": "ACT-40090",
+    "contactId": "CON-2032",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-11T13:03:00Z"
+  },
+  {
+    "id": "ACT-40091",
+    "contactId": "CON-2082",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-11T15:05:31Z"
+  },
+  {
+    "id": "ACT-40092",
+    "contactId": "CON-2088",
+    "opportunityId": "OPP-3069",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-06-11T16:26:06Z"
+  },
+  {
+    "id": "ACT-40093",
+    "contactId": "CON-2140",
+    "opportunityId": "OPP-3113",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-06-11T21:46:31Z"
+  },
+  {
+    "id": "ACT-40094",
+    "contactId": "CON-2204",
+    "opportunityId": "OPP-3081",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-06-12T22:24:33Z"
+  },
+  {
+    "id": "ACT-40095",
+    "contactId": "CON-2012",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-06-13T14:34:48Z"
+  },
+  {
+    "id": "ACT-40096",
+    "contactId": "CON-2004",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-06-15T01:20:20Z"
+  },
+  {
+    "id": "ACT-40097",
+    "contactId": "CON-2003",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-15T15:35:18Z"
+  },
+  {
+    "id": "ACT-40098",
+    "contactId": "CON-2244",
+    "opportunityId": "OPP-3187",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-15T21:09:00Z"
+  },
+  {
+    "id": "ACT-40099",
+    "contactId": "CON-2049",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-15T23:54:31Z"
+  },
+  {
+    "id": "ACT-40100",
+    "contactId": "CON-2284",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-06-16T00:08:15Z"
+  },
+  {
+    "id": "ACT-40101",
+    "contactId": "CON-2084",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-16T21:31:33Z"
+  },
+  {
+    "id": "ACT-40102",
+    "contactId": "CON-2149",
+    "opportunityId": "OPP-3072",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-17T13:48:09Z"
+  },
+  {
+    "id": "ACT-40103",
+    "contactId": "CON-2117",
+    "opportunityId": "OPP-3180",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-18T04:36:51Z"
+  },
+  {
+    "id": "ACT-40104",
+    "contactId": "CON-2081",
+    "opportunityId": "OPP-3022",
+    "type": "MEETING ",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-06-20T19:08:42Z"
+  },
+  {
+    "id": "ACT-40105",
+    "contactId": "CON-2040",
+    "opportunityId": "OPP-3024",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-06-20T21:27:58Z"
+  },
+  {
+    "id": "ACT-40106",
+    "contactId": "CON-2278",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-21T21:18:39Z"
+  },
+  {
+    "id": "ACT-40107",
+    "contactId": "CON-2035",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-06-21T22:49:52Z"
+  },
+  {
+    "id": "ACT-40108",
+    "contactId": "CON-2275",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-21T23:37:29Z"
+  },
+  {
+    "id": "ACT-40109",
+    "contactId": "CON-2025",
+    "opportunityId": "OPP-3052",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-22T08:20:03Z"
+  },
+  {
+    "id": "ACT-40110",
+    "contactId": "CON-2209",
+    "opportunityId": "OPP-3137",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-06-23T03:01:38Z"
+  },
+  {
+    "id": "ACT-40111",
+    "contactId": "CON-2254",
+    "opportunityId": "OPP-3172",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-06-23T18:42:08Z"
+  },
+  {
+    "id": "ACT-40112",
+    "contactId": "CON-2001",
+    "opportunityId": "OPP-3036",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-23T22:13:03Z"
+  },
+  {
+    "id": "ACT-40113",
+    "contactId": "CON-2091",
+    "opportunityId": "OPP-3082",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-06-23T23:52:57Z"
+  },
+  {
+    "id": "ACT-40114",
+    "contactId": "CON-2186",
+    "opportunityId": "OPP-3061",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-24T06:58:15Z"
+  },
+  {
+    "id": "ACT-40115",
+    "contactId": "CON-2010",
+    "opportunityId": "OPP-3076",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-24T15:04:20Z"
+  },
+  {
+    "id": "ACT-40116",
+    "contactId": "CON-2226",
+    "opportunityId": "OPP-3175",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-25T09:28:40Z"
+  },
+  {
+    "id": "ACT-40117",
+    "contactId": "CON-2175",
+    "opportunityId": "OPP-3199",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-25T20:47:26Z"
+  },
+  {
+    "id": "ACT-40118",
+    "contactId": "CON-2062",
+    "opportunityId": "OPP-3151",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-06-26T07:04:57Z"
+  },
+  {
+    "id": "ACT-40119",
+    "contactId": "CON-2283",
+    "opportunityId": "OPP-3148",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-06-26T07:40:49Z"
+  },
+  {
+    "id": "ACT-40120",
+    "contactId": "CON-2270",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-26T18:39:21Z"
+  },
+  {
+    "id": "ACT-40121",
+    "contactId": "CON-2025",
+    "opportunityId": "OPP-3153",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-06-27T03:43:57Z"
+  },
+  {
+    "id": "ACT-40122",
+    "contactId": "CON-2222",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-06-27T16:29:09Z"
+  },
+  {
+    "id": "ACT-40123",
+    "contactId": "CON-2036",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-06-27 18:08"
+  },
+  {
+    "id": "ACT-40124",
+    "contactId": "CON-2064",
+    "opportunityId": "OPP-3121",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-06-27T20:48:29Z"
+  },
+  {
+    "id": "ACT-40125",
+    "contactId": "CON-2275",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-06-28T01:32:48Z"
+  },
+  {
+    "id": "ACT-40126",
+    "contactId": "CON-2154",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-06-28T07:12:41Z"
+  },
+  {
+    "id": "ACT-40127",
+    "contactId": "CON-2045",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-29T05:14:26Z"
+  },
+  {
+    "id": "ACT-40128",
+    "contactId": "CON-2138",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-06-29T06:39:41Z"
+  },
+  {
+    "id": "ACT-40129",
+    "contactId": "CON-2048",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-06-29T07:14:53Z"
+  },
+  {
+    "id": "ACT-40130",
+    "contactId": "CON-2263",
+    "opportunityId": null,
+    "type": "meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-06-29T19:21:09Z"
+  },
+  {
+    "id": "ACT-40131",
+    "contactId": "CON-2240",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-07-01T05:28:38Z"
+  },
+  {
+    "id": "ACT-40132",
+    "contactId": "CON-2218",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-01T06:27:40Z"
+  },
+  {
+    "id": "ACT-40133",
+    "contactId": "CON-2100",
+    "opportunityId": "OPP-3166",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-02T03:58:47Z"
+  },
+  {
+    "id": "ACT-40134",
+    "contactId": "CON-2082",
+    "opportunityId": "OPP-3008",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-04T13:00:52Z"
+  },
+  {
+    "id": "ACT-40135",
+    "contactId": "CON-2209",
+    "opportunityId": "OPP-3137",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-04T15:58:31Z"
+  },
+  {
+    "id": "ACT-40136",
+    "contactId": "CON-2232",
+    "opportunityId": "OPP-3194",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-05T02:03:26Z"
+  },
+  {
+    "id": "ACT-40137",
+    "contactId": "CON-2045",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-07-05T17:27:25Z"
+  },
+  {
+    "id": "ACT-40138",
+    "contactId": "CON-2248",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-05T19:07:44Z"
+  },
+  {
+    "id": "ACT-40139",
+    "contactId": "CON-2240",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-06T11:39:34Z"
+  },
+  {
+    "id": "ACT-40140",
+    "contactId": "CON-2192",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-06T20:13:16Z"
+  },
+  {
+    "id": "ACT-40141",
+    "contactId": "CON-2028",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-06T21:11:05Z"
+  },
+  {
+    "id": "ACT-40142",
+    "contactId": "CON-2214",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-07T12:21:50Z"
+  },
+  {
+    "id": "ACT-40143",
+    "contactId": "CON-2252",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-07-08T01:42:59Z"
+  },
+  {
+    "id": "ACT-40144",
+    "contactId": "CON-2075",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-08T20:04:42Z"
+  },
+  {
+    "id": "ACT-40145",
+    "contactId": "CON-2028",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-07-08T20:53:09Z"
+  },
+  {
+    "id": "ACT-40146",
+    "contactId": "CON-2196",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-08T22:23:00Z"
+  },
+  {
+    "id": "ACT-40147",
+    "contactId": "CON-2047",
+    "opportunityId": "OPP-3155",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-09T06:40:42Z"
+  },
+  {
+    "id": "ACT-40148",
+    "contactId": "CON-2103",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-10T06:25:11Z"
+  },
+  {
+    "id": "ACT-40149",
+    "contactId": "CON-2203",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-07-10T06:50:20Z"
+  },
+  {
+    "id": "ACT-40150",
+    "contactId": "CON-2247",
+    "opportunityId": "OPP-3068",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-07-10T21:14:35Z"
+  },
+  {
+    "id": "ACT-40151",
+    "contactId": "CON-2016",
+    "opportunityId": "OPP-3145",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-11T01:09:58Z"
+  },
+  {
+    "id": "ACT-40152",
+    "contactId": "CON-2257",
+    "opportunityId": "OPP-3051",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-12T01:47:50Z"
+  },
+  {
+    "id": "ACT-40153",
+    "contactId": "CON-2230",
+    "opportunityId": "OPP-3137",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-07-12T02:10:00Z"
+  },
+  {
+    "id": "ACT-40154",
+    "contactId": "CON-2269",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-12T09:30:40Z"
+  },
+  {
+    "id": "ACT-40155",
+    "contactId": "CON-2077",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-12T19:50:13Z"
+  },
+  {
+    "id": "ACT-40156",
+    "contactId": "CON-2032",
+    "opportunityId": "OPP-3194",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-07-14T07:06:29Z"
+  },
+  {
+    "id": "ACT-40157",
+    "contactId": "CON-2049",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-07-14T08:18:08Z"
+  },
+  {
+    "id": "ACT-40158",
+    "contactId": "CON-2175",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-15T03:41:22Z"
+  },
+  {
+    "id": "ACT-40159",
+    "contactId": "CON-2086",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-15T09:28:50Z"
+  },
+  {
+    "id": "ACT-40160",
+    "contactId": "CON-2171",
+    "opportunityId": "OPP-3161",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-15T10:36:53Z"
+  },
+  {
+    "id": "ACT-40161",
+    "contactId": "CON-2277",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-07-15T15:19:09Z"
+  },
+  {
+    "id": "ACT-40162",
+    "contactId": "CON-2182",
+    "opportunityId": "OPP-3100",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-07-15T22:51:44Z"
+  },
+  {
+    "id": "ACT-40163",
+    "contactId": "CON-2185",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-16T08:13:13Z"
+  },
+  {
+    "id": "ACT-40164",
+    "contactId": "CON-2075",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-16T14:32:56Z"
+  },
+  {
+    "id": "ACT-40165",
+    "contactId": "CON-2269",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-16T19:13:35Z"
+  },
+  {
+    "id": "ACT-40166",
+    "contactId": "CON-2044",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-17 00:44"
+  },
+  {
+    "id": "ACT-40167",
+    "contactId": "CON-2087",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-07-18T08:00:28Z"
+  },
+  {
+    "id": "ACT-40168",
+    "contactId": "CON-2246",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-18T11:22:43Z"
+  },
+  {
+    "id": "ACT-40169",
+    "contactId": "CON-2213",
+    "opportunityId": "OPP-3184",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-18T15:02:42Z"
+  },
+  {
+    "id": "ACT-40170",
+    "contactId": "CON-2222",
+    "opportunityId": "OPP-3004",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-19T08:28:30Z"
+  },
+  {
+    "id": "ACT-40171",
+    "contactId": "CON-2117",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-19T22:29:10Z"
+  },
+  {
+    "id": "ACT-40172",
+    "contactId": "CON-2085",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-20T03:28:49Z"
+  },
+  {
+    "id": "ACT-40173",
+    "contactId": "CON-2154",
+    "opportunityId": "OPP-3128",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-07-20T05:51:13Z"
+  },
+  {
+    "id": "ACT-40174",
+    "contactId": "CON-2037",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-20T14:58:39Z"
+  },
+  {
+    "id": "ACT-40175",
+    "contactId": "CON-2159",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-20T19:35:38Z"
+  },
+  {
+    "id": "ACT-40176",
+    "contactId": "CON-2177",
+    "opportunityId": "OPP-3066",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-07-20T20:43:30Z"
+  },
+  {
+    "id": "ACT-40177",
+    "contactId": "CON-2060",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-21 22:09"
+  },
+  {
+    "id": "ACT-40178",
+    "contactId": "CON-2113",
+    "opportunityId": "OPP-3148",
+    "type": "CALL ",
+    "subject": "Escalation call",
+    "occurredAt": "2026-07-22T10:24:19Z"
+  },
+  {
+    "id": "ACT-40179",
+    "contactId": "CON-2151",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-07-22T12:12:24Z"
+  },
+  {
+    "id": "ACT-40180",
+    "contactId": "CON-2033",
+    "opportunityId": "OPP-3039",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-22T19:35:04Z"
+  },
+  {
+    "id": "ACT-40181",
+    "contactId": "CON-2182",
+    "opportunityId": "OPP-3100",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-07-23T03:16:52Z"
+  },
+  {
+    "id": "ACT-40182",
+    "contactId": "CON-2205",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-07-23 13:27"
+  },
+  {
+    "id": "ACT-40183",
+    "contactId": "CON-2210",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-23T17:27:17Z"
+  },
+  {
+    "id": "ACT-40184",
+    "contactId": "CON-2041",
+    "opportunityId": "OPP-3070",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-07-23T20:41:23Z"
+  },
+  {
+    "id": "ACT-40185",
+    "contactId": "CON-2043",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-07-24T02:59:17Z"
+  },
+  {
+    "id": "ACT-40186",
+    "contactId": "CON-2013",
+    "opportunityId": "OPP-3124",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-24T13:34:20Z"
+  },
+  {
+    "id": "ACT-40187",
+    "contactId": "CON-2160",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-26T06:14:00Z"
+  },
+  {
+    "id": "ACT-40188",
+    "contactId": "CON-2119",
+    "opportunityId": "OPP-3129",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-07-28T04:20:53Z"
+  },
+  {
+    "id": "ACT-40189",
+    "contactId": "CON-2254",
+    "opportunityId": "OPP-3172",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-07-29T00:51:49Z"
+  },
+  {
+    "id": "ACT-40190",
+    "contactId": "CON-2273",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-07-29T07:33:31Z"
+  },
+  {
+    "id": "ACT-40191",
+    "contactId": "CON-2225",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-29T18:14:26Z"
+  },
+  {
+    "id": "ACT-40192",
+    "contactId": "CON-2110",
+    "opportunityId": "OPP-3195",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-07-30T09:29:00Z"
+  },
+  {
+    "id": "ACT-40193",
+    "contactId": "CON-2132",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-07-30T21:00:28Z"
+  },
+  {
+    "id": "ACT-40194",
+    "contactId": "CON-2074",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-07-31T12:54:25Z"
+  },
+  {
+    "id": "ACT-40195",
+    "contactId": "CON-2145",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-01T04:19:02Z"
+  },
+  {
+    "id": "ACT-40196",
+    "contactId": "CON-2198",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-02T06:28:41Z"
+  },
+  {
+    "id": "ACT-40197",
+    "contactId": "CON-2058",
+    "opportunityId": "OPP-3199",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-02T16:50:03Z"
+  },
+  {
+    "id": "ACT-40198",
+    "contactId": "CON-2140",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-02T21:53:44Z"
+  },
+  {
+    "id": "ACT-40199",
+    "contactId": "CON-2019",
+    "opportunityId": "OPP-3174",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-03T06:42:34Z"
+  },
+  {
+    "id": "ACT-40200",
+    "contactId": "CON-2140",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-08-03T16:13:26Z"
+  },
+  {
+    "id": "ACT-40201",
+    "contactId": "CON-2105",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-08-04T10:52:49Z"
+  },
+  {
+    "id": "ACT-40202",
+    "contactId": "CON-2208",
+    "opportunityId": "OPP-3045",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-08-05T08:17:29Z"
+  },
+  {
+    "id": "ACT-40203",
+    "contactId": "CON-2194",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-06T06:11:58Z"
+  },
+  {
+    "id": "ACT-40204",
+    "contactId": "CON-2215",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-07T00:31:29Z"
+  },
+  {
+    "id": "ACT-40205",
+    "contactId": "CON-2071",
+    "opportunityId": "OPP-3158",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-08-07T08:50:01Z"
+  },
+  {
+    "id": "ACT-40206",
+    "contactId": "CON-2154",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-08T12:23:24Z"
+  },
+  {
+    "id": "ACT-40207",
+    "contactId": "CON-2049",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-08T13:07:05Z"
+  },
+  {
+    "id": "ACT-40208",
+    "contactId": "CON-2094",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-09T05:28:07Z"
+  },
+  {
+    "id": "ACT-40209",
+    "contactId": "CON-2091",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-08-09T08:53:11Z"
+  },
+  {
+    "id": "ACT-40210",
+    "contactId": "CON-2114",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-08-09T12:34:07Z"
+  },
+  {
+    "id": "ACT-40211",
+    "contactId": "CON-2022",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-08-09T12:37:50Z"
+  },
+  {
+    "id": "ACT-40212",
+    "contactId": "CON-2227",
+    "opportunityId": "OPP-3198",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-12T08:07:17Z"
+  },
+  {
+    "id": "ACT-40213",
+    "contactId": "CON-2040",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-12T18:25:47Z"
+  },
+  {
+    "id": "ACT-40214",
+    "contactId": "CON-2072",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-13T06:47:13Z"
+  },
+  {
+    "id": "ACT-40215",
+    "contactId": "CON-2270",
+    "opportunityId": "OPP-3145",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-13T07:55:47Z"
+  },
+  {
+    "id": "ACT-40216",
+    "contactId": "CON-2004",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-08-13T22:59:30Z"
+  },
+  {
+    "id": "ACT-40217",
+    "contactId": "CON-2113",
+    "opportunityId": "OPP-3089",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-08-15T05:00:13Z"
+  },
+  {
+    "id": "ACT-40218",
+    "contactId": "CON-2058",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-08-15T13:52:34Z"
+  },
+  {
+    "id": "ACT-40219",
+    "contactId": "CON-2208",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-08-15T22:07:52Z"
+  },
+  {
+    "id": "ACT-40220",
+    "contactId": "CON-2185",
+    "opportunityId": "OPP-3066",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-16T15:58:12Z"
+  },
+  {
+    "id": "ACT-40221",
+    "contactId": "CON-2006",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-08-17T02:49:30Z"
+  },
+  {
+    "id": "ACT-40222",
+    "contactId": "CON-2033",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-08-17T06:51:32Z"
+  },
+  {
+    "id": "ACT-40223",
+    "contactId": "CON-2276",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-17T08:04:08Z"
+  },
+  {
+    "id": "ACT-40224",
+    "contactId": "CON-2117",
+    "opportunityId": "OPP-3024",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-08-17T14:07:19Z"
+  },
+  {
+    "id": "ACT-40225",
+    "contactId": "CON-2194",
+    "opportunityId": "OPP-3123",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-17T19:59:06Z"
+  },
+  {
+    "id": "ACT-40226",
+    "contactId": "CON-2247",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-08-19T10:20:00Z"
+  },
+  {
+    "id": "ACT-40227",
+    "contactId": "CON-2140",
+    "opportunityId": "OPP-3113",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-08-20T05:18:25Z"
+  },
+  {
+    "id": "ACT-40228",
+    "contactId": "CON-2218",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-08-20T20:50:09Z"
+  },
+  {
+    "id": "ACT-40229",
+    "contactId": "CON-2071",
+    "opportunityId": "OPP-3107",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-08-22T01:19:20Z"
+  },
+  {
+    "id": "ACT-40230",
+    "contactId": "CON-2023",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-08-22T04:15:36Z"
+  },
+  {
+    "id": "ACT-40231",
+    "contactId": "CON-2106",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-23 04:48"
+  },
+  {
+    "id": "ACT-40232",
+    "contactId": "CON-2181",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-23T14:37:40Z"
+  },
+  {
+    "id": "ACT-40233",
+    "contactId": "CON-2043",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-08-23T22:29:37Z"
+  },
+  {
+    "id": "ACT-40234",
+    "contactId": "CON-2186",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-08-23T22:52:51Z"
+  },
+  {
+    "id": "ACT-40235",
+    "contactId": "CON-2280",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-08-24T02:44:46Z"
+  },
+  {
+    "id": "ACT-40236",
+    "contactId": "CON-2114",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-08-24T04:57:11Z"
+  },
+  {
+    "id": "ACT-40237",
+    "contactId": "CON-2186",
+    "opportunityId": "OPP-3197",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-24T17:53:52Z"
+  },
+  {
+    "id": "ACT-40238",
+    "contactId": "CON-2074",
+    "opportunityId": "OPP-3146",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-08-25T12:36:20Z"
+  },
+  {
+    "id": "ACT-40239",
+    "contactId": "CON-2198",
+    "opportunityId": "OPP-3001",
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-08-25T21:09:59Z"
+  },
+  {
+    "id": "ACT-40240",
+    "contactId": "CON-2283",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-08-26T02:25:00Z"
+  },
+  {
+    "id": "ACT-40241",
+    "contactId": "CON-2022",
+    "opportunityId": "OPP-3181",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-08-26T07:12:55Z"
+  },
+  {
+    "id": "ACT-40242",
+    "contactId": "CON-2161",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-08-26T15:19:32Z"
+  },
+  {
+    "id": "ACT-40243",
+    "contactId": "CON-2204",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-08-26T22:46:13Z"
+  },
+  {
+    "id": "ACT-40244",
+    "contactId": "CON-2114",
+    "opportunityId": "OPP-3198",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-08-27T09:10:41Z"
+  },
+  {
+    "id": "ACT-40245",
+    "contactId": "CON-2016",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-28T05:01:51Z"
+  },
+  {
+    "id": "ACT-40246",
+    "contactId": "CON-2264",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-08-28T06:52:07Z"
+  },
+  {
+    "id": "ACT-40247",
+    "contactId": "CON-2198",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-28T16:32:20Z"
+  },
+  {
+    "id": "ACT-40248",
+    "contactId": "CON-2086",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-08-30T02:26:00Z"
+  },
+  {
+    "id": "ACT-40249",
+    "contactId": "CON-2052",
+    "opportunityId": "OPP-3022",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-08-30T07:26:25Z"
+  },
+  {
+    "id": "ACT-40250",
+    "contactId": "CON-2227",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-08-31 00:54"
+  },
+  {
+    "id": "ACT-40251",
+    "contactId": "CON-2060",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-08-31T07:22:58Z"
+  },
+  {
+    "id": "ACT-40252",
+    "contactId": "CON-2196",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-08-31T08:58:59Z"
+  },
+  {
+    "id": "ACT-40253",
+    "contactId": "CON-2061",
+    "opportunityId": "OPP-3039",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-08-31T09:48:56Z"
+  },
+  {
+    "id": "ACT-40254",
+    "contactId": "CON-2105",
+    "opportunityId": "OPP-3098",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-08-31T15:46:55Z"
+  },
+  {
+    "id": "ACT-40255",
+    "contactId": "CON-2169",
+    "opportunityId": "OPP-3187",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-08-31T18:28:08Z"
+  },
+  {
+    "id": "ACT-40256",
+    "contactId": "CON-2143",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-08-31T21:06:25Z"
+  },
+  {
+    "id": "ACT-40257",
+    "contactId": "CON-2037",
+    "opportunityId": "OPP-3169",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-01T05:46:06Z"
+  },
+  {
+    "id": "ACT-40258",
+    "contactId": "CON-2279",
+    "opportunityId": "OPP-3044",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-09-01T10:22:45Z"
+  },
+  {
+    "id": "ACT-40259",
+    "contactId": "CON-2009",
+    "opportunityId": "OPP-3022",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-02T03:09:05Z"
+  },
+  {
+    "id": "ACT-40260",
+    "contactId": "CON-2228",
+    "opportunityId": "OPP-3140",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-09-02T12:12:45Z"
+  },
+  {
+    "id": "ACT-40261",
+    "contactId": "CON-2261",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-04T06:55:15Z"
+  },
+  {
+    "id": "ACT-40262",
+    "contactId": "CON-2123",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-09-04T13:33:40Z"
+  },
+  {
+    "id": "ACT-40263",
+    "contactId": "CON-2257",
+    "opportunityId": "OPP-3017",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-09-05T21:08:12Z"
+  },
+  {
+    "id": "ACT-40264",
+    "contactId": "CON-2076",
+    "opportunityId": "OPP-3043",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-06T09:54:15Z"
+  },
+  {
+    "id": "ACT-40265",
+    "contactId": "CON-2159",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-09-06T21:08:29Z"
+  },
+  {
+    "id": "ACT-40266",
+    "contactId": "CON-2180",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-09-07T01:05:13Z"
+  },
+  {
+    "id": "ACT-40267",
+    "contactId": "CON-2202",
+    "opportunityId": "OPP-3015",
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-09-07T03:30:36Z"
+  },
+  {
+    "id": "ACT-40268",
+    "contactId": "CON-2239",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-07T09:32:13Z"
+  },
+  {
+    "id": "ACT-40269",
+    "contactId": "CON-2217",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-07T20:23:17Z"
+  },
+  {
+    "id": "ACT-40270",
+    "contactId": "CON-2158",
+    "opportunityId": "OPP-3135",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-07T20:49:01Z"
+  },
+  {
+    "id": "ACT-40271",
+    "contactId": "CON-2160",
+    "opportunityId": "OPP-3181",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-09-08T11:33:00Z"
+  },
+  {
+    "id": "ACT-40272",
+    "contactId": "CON-2235",
+    "opportunityId": "OPP-3110",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-09T07:00:21Z"
+  },
+  {
+    "id": "ACT-40273",
+    "contactId": "CON-2010",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-10T02:19:15Z"
+  },
+  {
+    "id": "ACT-40274",
+    "contactId": "CON-2121",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-11T12:14:34Z"
+  },
+  {
+    "id": "ACT-40275",
+    "contactId": "CON-2205",
+    "opportunityId": "OPP-3003",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-12T02:33:55Z"
+  },
+  {
+    "id": "ACT-40276",
+    "contactId": "CON-2059",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-09-12T06:24:21Z"
+  },
+  {
+    "id": "ACT-40277",
+    "contactId": "CON-2137",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-12T12:33:35Z"
+  },
+  {
+    "id": "ACT-40278",
+    "contactId": "CON-2219",
+    "opportunityId": "OPP-3092",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-09-12T18:30:22Z"
+  },
+  {
+    "id": "ACT-40279",
+    "contactId": "CON-2101",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-09-13T02:24:18Z"
+  },
+  {
+    "id": "ACT-40280",
+    "contactId": "CON-2215",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-09-14T07:54:53Z"
+  },
+  {
+    "id": "ACT-40281",
+    "contactId": "CON-2161",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-09-14T16:51:16Z"
+  },
+  {
+    "id": "ACT-40282",
+    "contactId": "CON-2232",
+    "opportunityId": "OPP-3018",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-09-14T21:47:36Z"
+  },
+  {
+    "id": "ACT-40283",
+    "contactId": "CON-2009",
+    "opportunityId": "OPP-3022",
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-09-15T03:23:50Z"
+  },
+  {
+    "id": "ACT-40284",
+    "contactId": "CON-2114",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-15T18:30:15Z"
+  },
+  {
+    "id": "ACT-40285",
+    "contactId": "CON-2092",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-16T12:48:55Z"
+  },
+  {
+    "id": "ACT-40286",
+    "contactId": "CON-2014",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-16T22:00:11Z"
+  },
+  {
+    "id": "ACT-40287",
+    "contactId": "CON-2009",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-17T13:32:03Z"
+  },
+  {
+    "id": "ACT-40288",
+    "contactId": "CON-2161",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-18T21:46:53Z"
+  },
+  {
+    "id": "ACT-40289",
+    "contactId": "CON-2123",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-19T09:53:09Z"
+  },
+  {
+    "id": "ACT-40290",
+    "contactId": "CON-2246",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-20T01:39:03Z"
+  },
+  {
+    "id": "ACT-40291",
+    "contactId": "CON-2035",
+    "opportunityId": "OPP-3106",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-09-20T01:58:37Z"
+  },
+  {
+    "id": "ACT-40292",
+    "contactId": "CON-2278",
+    "opportunityId": "OPP-3138",
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-09-20T02:30:50Z"
+  },
+  {
+    "id": "ACT-40293",
+    "contactId": "CON-2235",
+    "opportunityId": "OPP-3170",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-09-20T11:46:07Z"
+  },
+  {
+    "id": "ACT-40294",
+    "contactId": "CON-2007",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-21T00:32:40Z"
+  },
+  {
+    "id": "ACT-40295",
+    "contactId": "CON-2103",
+    "opportunityId": "OPP-3181",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-21T01:27:32Z"
+  },
+  {
+    "id": "ACT-40296",
+    "contactId": "CON-2013",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-09-21T22:27:30Z"
+  },
+  {
+    "id": "ACT-40297",
+    "contactId": "CON-2167",
+    "opportunityId": "OPP-3040",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-09-22T17:34:51Z"
+  },
+  {
+    "id": "ACT-40298",
+    "contactId": "CON-2234",
+    "opportunityId": "OPP-3113",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-09-22T20:19:01Z"
+  },
+  {
+    "id": "ACT-40299",
+    "contactId": "CON-2091",
+    "opportunityId": "OPP-3082",
+    "type": "meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-09-23T01:45:14Z"
+  },
+  {
+    "id": "ACT-40300",
+    "contactId": "CON-2130",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-23T02:22:01Z"
+  },
+  {
+    "id": "ACT-40301",
+    "contactId": "CON-2167",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-09-23T08:57:21Z"
+  },
+  {
+    "id": "ACT-40302",
+    "contactId": "CON-2177",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-09-26T10:43:15Z"
+  },
+  {
+    "id": "ACT-40303",
+    "contactId": "CON-2067",
+    "opportunityId": "OPP-3131",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-26T17:43:43Z"
+  },
+  {
+    "id": "ACT-40304",
+    "contactId": "CON-2250",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-09-27T09:55:24Z"
+  },
+  {
+    "id": "ACT-40305",
+    "contactId": "CON-2038",
+    "opportunityId": "OPP-3149",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-09-27T13:44:09Z"
+  },
+  {
+    "id": "ACT-40306",
+    "contactId": "CON-2123",
+    "opportunityId": "OPP-3011",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-09-27T16:18:50Z"
+  },
+  {
+    "id": "ACT-40307",
+    "contactId": "CON-2235",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-09-28T01:48:01Z"
+  },
+  {
+    "id": "ACT-40308",
+    "contactId": "CON-2001",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-09-28T09:05:43Z"
+  },
+  {
+    "id": "ACT-40309",
+    "contactId": "CON-2249",
+    "opportunityId": "OPP-3073",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-09-29T09:16:02Z"
+  },
+  {
+    "id": "ACT-40310",
+    "contactId": "CON-2264",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-09-29T15:11:27Z"
+  },
+  {
+    "id": "ACT-40311",
+    "contactId": "CON-2268",
+    "opportunityId": "OPP-3004",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-09-29T19:19:40Z"
+  },
+  {
+    "id": "ACT-40312",
+    "contactId": "CON-2128",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-09-30T17:23:18Z"
+  },
+  {
+    "id": "ACT-40313",
+    "contactId": "CON-2247",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-01T00:54:45Z"
+  },
+  {
+    "id": "ACT-40314",
+    "contactId": "CON-2159",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-10-01T02:21:18Z"
+  },
+  {
+    "id": "ACT-40315",
+    "contactId": "CON-2250",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-02T02:26:02Z"
+  },
+  {
+    "id": "ACT-40316",
+    "contactId": "CON-2098",
+    "opportunityId": "OPP-3175",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-02T19:53:00Z"
+  },
+  {
+    "id": "ACT-40317",
+    "contactId": "CON-2256",
+    "opportunityId": "OPP-3150",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-02T19:56:27Z"
+  },
+  {
+    "id": "ACT-40318",
+    "contactId": "CON-2162",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-03T21:16:51Z"
+  },
+  {
+    "id": "ACT-40319",
+    "contactId": "CON-2099",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-04T02:16:16Z"
+  },
+  {
+    "id": "ACT-40320",
+    "contactId": "CON-2111",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-04T03:34:09Z"
+  },
+  {
+    "id": "ACT-40321",
+    "contactId": "CON-2133",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-04T04:26:19Z"
+  },
+  {
+    "id": "ACT-40322",
+    "contactId": "CON-2038",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-10-04T17:54:03Z"
+  },
+  {
+    "id": "ACT-40323",
+    "contactId": "CON-2184",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-10-05T02:55:03Z"
+  },
+  {
+    "id": "ACT-40324",
+    "contactId": "CON-2018",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-05T19:08:59Z"
+  },
+  {
+    "id": "ACT-40325",
+    "contactId": "CON-2253",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-10-06T04:09:11Z"
+  },
+  {
+    "id": "ACT-40326",
+    "contactId": "CON-2104",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-06T11:04:56Z"
+  },
+  {
+    "id": "ACT-40327",
+    "contactId": "CON-2220",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-06T21:41:32Z"
+  },
+  {
+    "id": "ACT-40328",
+    "contactId": "CON-2173",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-07T09:17:52Z"
+  },
+  {
+    "id": "ACT-40329",
+    "contactId": "CON-2043",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-10-07T23:48:42Z"
+  },
+  {
+    "id": "ACT-40330",
+    "contactId": "CON-2074",
+    "opportunityId": "OPP-3146",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-08T04:22:26Z"
+  },
+  {
+    "id": "ACT-40331",
+    "contactId": "CON-2143",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-08T08:16:33Z"
+  },
+  {
+    "id": "ACT-40332",
+    "contactId": "CON-2090",
+    "opportunityId": "OPP-3152",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-08T13:46:41Z"
+  },
+  {
+    "id": "ACT-40333",
+    "contactId": "CON-2158",
+    "opportunityId": "OPP-3135",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-10-08 23:17"
+  },
+  {
+    "id": "ACT-40334",
+    "contactId": "CON-2273",
+    "opportunityId": "OPP-3001",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-08T23:23:48Z"
+  },
+  {
+    "id": "ACT-40335",
+    "contactId": "CON-2044",
+    "opportunityId": "OPP-3050",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-10-09T05:34:14Z"
+  },
+  {
+    "id": "ACT-40336",
+    "contactId": "CON-2284",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-10-09T14:30:15Z"
+  },
+  {
+    "id": "ACT-40337",
+    "contactId": "CON-2057",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-10-10T08:39:18Z"
+  },
+  {
+    "id": "ACT-40338",
+    "contactId": "CON-2246",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-10-10T14:13:49Z"
+  },
+  {
+    "id": "ACT-40339",
+    "contactId": "CON-2038",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-10-10T17:35:46Z"
+  },
+  {
+    "id": "ACT-40340",
+    "contactId": "CON-2048",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-10-11T05:06:27Z"
+  },
+  {
+    "id": "ACT-40341",
+    "contactId": "CON-2229",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-11T13:50:37Z"
+  },
+  {
+    "id": "ACT-40342",
+    "contactId": "CON-2265",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-10-11T20:43:24Z"
+  },
+  {
+    "id": "ACT-40343",
+    "contactId": "CON-2088",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-10-13T05:14:42Z"
+  },
+  {
+    "id": "ACT-40344",
+    "contactId": "CON-2201",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-10-14T00:25:10Z"
+  },
+  {
+    "id": "ACT-40345",
+    "contactId": "CON-2214",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-14T02:06:24Z"
+  },
+  {
+    "id": "ACT-40346",
+    "contactId": "CON-2225",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-14T13:23:53Z"
+  },
+  {
+    "id": "ACT-40347",
+    "contactId": "CON-2173",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-14T16:51:06Z"
+  },
+  {
+    "id": "ACT-40348",
+    "contactId": "CON-2110",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-10-14T22:43:17Z"
+  },
+  {
+    "id": "ACT-40349",
+    "contactId": "CON-2278",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-10-15T03:33:22Z"
+  },
+  {
+    "id": "ACT-40350",
+    "contactId": "CON-2159",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-10-15T12:21:52Z"
+  },
+  {
+    "id": "ACT-40351",
+    "contactId": "CON-2208",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-15T14:56:34Z"
+  },
+  {
+    "id": "ACT-40352",
+    "contactId": "CON-2250",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-16T15:50:11Z"
+  },
+  {
+    "id": "ACT-40353",
+    "contactId": "CON-2277",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-16T20:06:50Z"
+  },
+  {
+    "id": "ACT-40354",
+    "contactId": "CON-2147",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-10-16T21:21:33Z"
+  },
+  {
+    "id": "ACT-40355",
+    "contactId": "CON-2235",
+    "opportunityId": "OPP-3170",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-17T11:51:48Z"
+  },
+  {
+    "id": "ACT-40356",
+    "contactId": "CON-2175",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-17T12:42:45Z"
+  },
+  {
+    "id": "ACT-40357",
+    "contactId": "CON-2040",
+    "opportunityId": "OPP-3024",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-17T13:57:28Z"
+  },
+  {
+    "id": "ACT-40358",
+    "contactId": "CON-2015",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-18T05:22:47Z"
+  },
+  {
+    "id": "ACT-40359",
+    "contactId": "CON-2135",
+    "opportunityId": "OPP-3071",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-10-18T11:25:10Z"
+  },
+  {
+    "id": "ACT-40360",
+    "contactId": "CON-2005",
+    "opportunityId": "OPP-3173",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-18T13:19:21Z"
+  },
+  {
+    "id": "ACT-40361",
+    "contactId": "CON-2074",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-10-18T13:31:30Z"
+  },
+  {
+    "id": "ACT-40362",
+    "contactId": "CON-2271",
+    "opportunityId": "OPP-3147",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-19T06:33:34Z"
+  },
+  {
+    "id": "ACT-40363",
+    "contactId": "CON-2048",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-20T12:35:27Z"
+  },
+  {
+    "id": "ACT-40364",
+    "contactId": "CON-2252",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-21T20:19:25Z"
+  },
+  {
+    "id": "ACT-40365",
+    "contactId": "CON-2095",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-10-21T21:43:39Z"
+  },
+  {
+    "id": "ACT-40366",
+    "contactId": "CON-2149",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-10-22T08:24:34Z"
+  },
+  {
+    "id": "ACT-40367",
+    "contactId": "CON-2270",
+    "opportunityId": "OPP-3145",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-10-22T15:09:21Z"
+  },
+  {
+    "id": "ACT-40368",
+    "contactId": "CON-2042",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-10-23T07:44:17Z"
+  },
+  {
+    "id": "ACT-40369",
+    "contactId": "CON-2177",
+    "opportunityId": "OPP-3066",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-10-23T17:14:59Z"
+  },
+  {
+    "id": "ACT-40370",
+    "contactId": "CON-2165",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-10-23T21:19:11Z"
+  },
+  {
+    "id": "ACT-40371",
+    "contactId": "CON-2219",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-10-24T10:38:01Z"
+  },
+  {
+    "id": "ACT-40372",
+    "contactId": "CON-2121",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-10-24T22:30:25Z"
+  },
+  {
+    "id": "ACT-40373",
+    "contactId": "CON-2276",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-10-25T23:16:43Z"
+  },
+  {
+    "id": "ACT-40374",
+    "contactId": "CON-2200",
+    "opportunityId": "OPP-3120",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-10-26T09:27:53Z"
+  },
+  {
+    "id": "ACT-40375",
+    "contactId": "CON-2129",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-26T14:20:07Z"
+  },
+  {
+    "id": "ACT-40376",
+    "contactId": "CON-2127",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-10-27T02:03:45Z"
+  },
+  {
+    "id": "ACT-40377",
+    "contactId": "CON-2269",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-10-27T04:57:39Z"
+  },
+  {
+    "id": "ACT-40378",
+    "contactId": "CON-2261",
+    "opportunityId": "OPP-3199",
+    "type": "Meeting",
+    "subject": "Onsite demo",
+    "occurredAt": "2026-10-27T11:04:58Z"
+  },
+  {
+    "id": "ACT-40379",
+    "contactId": "CON-2280",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-27T16:42:09Z"
+  },
+  {
+    "id": "ACT-40380",
+    "contactId": "CON-2095",
+    "opportunityId": "OPP-3119",
+    "type": "Call",
+    "subject": "Discovery call",
+    "occurredAt": "2026-10-28T11:43:06Z"
+  },
+  {
+    "id": "ACT-40381",
+    "contactId": "CON-2233",
+    "opportunityId": "OPP-3044",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-10-28T16:05:39Z"
+  },
+  {
+    "id": "ACT-40382",
+    "contactId": "CON-2208",
+    "opportunityId": "OPP-3083",
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-10-30T03:12:52Z"
+  },
+  {
+    "id": "ACT-40383",
+    "contactId": "CON-2179",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-10-31T02:48:39Z"
+  },
+  {
+    "id": "ACT-40384",
+    "contactId": "CON-2045",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-31T04:11:23Z"
+  },
+  {
+    "id": "ACT-40385",
+    "contactId": "CON-2136",
+    "opportunityId": "OPP-3019",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-10-31T18:56:13Z"
+  },
+  {
+    "id": "ACT-40386",
+    "contactId": "CON-2179",
+    "opportunityId": "OPP-3076",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-10-31T20:10:12Z"
+  },
+  {
+    "id": "ACT-40387",
+    "contactId": "CON-2014",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-10-31T23:17:09Z"
+  },
+  {
+    "id": "ACT-40388",
+    "contactId": "CON-2241",
+    "opportunityId": "OPP-3025",
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-11-01T07:14:41Z"
+  },
+  {
+    "id": "ACT-40389",
+    "contactId": "CON-2037",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-11-01T18:14:50Z"
+  },
+  {
+    "id": "ACT-40390",
+    "contactId": "CON-2175",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-11-02T03:11:08Z"
+  },
+  {
+    "id": "ACT-40391",
+    "contactId": "CON-2163",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-11-02T12:25:04Z"
+  },
+  {
+    "id": "ACT-40392",
+    "contactId": "CON-2255",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-11-02T16:23:08Z"
+  },
+  {
+    "id": "ACT-40393",
+    "contactId": "CON-2047",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-11-03T05:07:56Z"
+  },
+  {
+    "id": "ACT-40394",
+    "contactId": "CON-2100",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-11-03T23:41:01Z"
+  },
+  {
+    "id": "ACT-40395",
+    "contactId": "CON-2194",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-11-05T01:31:56Z"
+  },
+  {
+    "id": "ACT-40396",
+    "contactId": "CON-2017",
+    "opportunityId": "OPP-3011",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-11-05T07:42:18Z"
+  },
+  {
+    "id": "ACT-40397",
+    "contactId": "CON-2191",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Implementation kickoff",
+    "occurredAt": "2026-11-05T11:49:20Z"
+  },
+  {
+    "id": "ACT-40398",
+    "contactId": "CON-2216",
+    "opportunityId": "OPP-3150",
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-11-05T20:49:19Z"
+  },
+  {
+    "id": "ACT-40399",
+    "contactId": "CON-2053",
+    "opportunityId": "OPP-3083",
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-11-06T07:43:58Z"
+  },
+  {
+    "id": "ACT-40400",
+    "contactId": "CON-2083",
+    "opportunityId": "OPP-3197",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-11-06T19:33:13Z"
+  },
+  {
+    "id": "ACT-40401",
+    "contactId": "CON-2251",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-11-07T16:43:25Z"
+  },
+  {
+    "id": "ACT-40402",
+    "contactId": "CON-2041",
+    "opportunityId": "OPP-3187",
+    "type": "Email",
+    "subject": "Shared case study",
+    "occurredAt": "2026-11-08T15:57:02Z"
+  },
+  {
+    "id": "ACT-40403",
+    "contactId": "CON-2078",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-11-10T12:04:31Z"
+  },
+  {
+    "id": "ACT-40404",
+    "contactId": "CON-2206",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-11-10T20:36:26Z"
+  },
+  {
+    "id": "ACT-40405",
+    "contactId": "CON-2154",
+    "opportunityId": "OPP-3044",
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-11-11T13:25:51Z"
+  },
+  {
+    "id": "ACT-40406",
+    "contactId": "CON-2141",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Security review",
+    "occurredAt": "2026-11-12T06:08:09Z"
+  },
+  {
+    "id": "ACT-40407",
+    "contactId": "CON-2104",
+    "opportunityId": "OPP-3172",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-11-12T17:00:28Z"
+  },
+  {
+    "id": "ACT-40408",
+    "contactId": "CON-2057",
+    "opportunityId": null,
+    "type": "Meeting",
+    "subject": "Quarterly business review",
+    "occurredAt": "2026-11-13T20:31:39Z"
+  },
+  {
+    "id": "ACT-40409",
+    "contactId": "CON-2236",
+    "opportunityId": "OPP-3050",
+    "type": "Email",
+    "subject": "Scheduling follow-up",
+    "occurredAt": "2026-11-13T22:12:51Z"
+  },
+  {
+    "id": "ACT-40410",
+    "contactId": "CON-2159",
+    "opportunityId": "OPP-3195",
+    "type": "Meeting",
+    "subject": "Executive briefing",
+    "occurredAt": "2026-11-14T23:12:09Z"
+  },
+  {
+    "id": "ACT-40411",
+    "contactId": "CON-2168",
+    "opportunityId": "OPP-3156",
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-11-15T16:53:23Z"
+  },
+  {
+    "id": "ACT-40412",
+    "contactId": "CON-2226",
+    "opportunityId": "OPP-3178",
+    "type": "Call",
+    "subject": "Renewal check-in",
+    "occurredAt": "2026-11-16T21:35:10Z"
+  },
+  {
+    "id": "ACT-40413",
+    "contactId": "CON-2134",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent pricing sheet",
+    "occurredAt": "2026-11-17T10:13:48Z"
+  },
+  {
+    "id": "ACT-40414",
+    "contactId": "CON-2200",
+    "opportunityId": "OPP-3185",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-11-17T13:18:58Z"
+  },
+  {
+    "id": "ACT-40415",
+    "contactId": "CON-2039",
+    "opportunityId": "OPP-3186",
+    "type": "Call",
+    "subject": "Reference call",
+    "occurredAt": "2026-11-17T23:00:43Z"
+  },
+  {
+    "id": "ACT-40416",
+    "contactId": "CON-2186",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-11-18T12:07:01Z"
+  },
+  {
+    "id": "ACT-40417",
+    "contactId": "CON-2139",
+    "opportunityId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-11-19T02:53:37Z"
+  },
+  {
+    "id": "ACT-40418",
+    "contactId": "CON-2162",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Pricing follow-up",
+    "occurredAt": "2026-11-19T17:02:50Z"
+  },
+  {
+    "id": "ACT-40419",
+    "contactId": "CON-2011",
+    "opportunityId": "OPP-3130",
+    "type": "Email",
+    "subject": "Sent contract redlines",
+    "occurredAt": "2026-11-20T09:51:26Z"
+  },
+  {
+    "id": "ACT-40420",
+    "contactId": "CON-2045",
+    "opportunityId": null,
+    "type": "Call",
+    "subject": "Escalation call",
+    "occurredAt": "2026-11-20T13:43:24Z"
+  }
+]

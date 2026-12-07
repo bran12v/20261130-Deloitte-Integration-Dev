@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "APP-3001",
+    "funderId": "FND-1061",
+    "programOfficerId": "PGO-2197",
+    "name": "Ostergaard - Job Training Pilot (New Request)",
+    "status": "Declined",
+    "requestedAmount": 36000,
+    "decisionDate": "2026-11-13"
+  },
+  {
+    "id": "APP-3002",
+    "funderId": "FND-1045",
+    "programOfficerId": "PGO-2169",
+    "name": "Vandermeer - Job Training Pilot (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": 181000,
+    "decisionDate": "2027-05-19"
+  },
+  {
+    "id": "APP-3003",
+    "funderId": "FND-1032",
+    "programOfficerId": "PGO-2056",
+    "name": "Calder - General Operating Support (New Request)",
+    "status": "Draft",
+    "requestedAmount": 71000,
+    "decisionDate": "2026-12-05"
+  },
+  {
+    "id": "APP-3004",
+    "funderId": "FND-1018",
+    "programOfficerId": null,
+    "name": "Jessamine - General Operating Support (Renewal)",
+    "status": "Declined",
+    "decisionDate": "2026-02-06"
+  },
+  {
+    "id": "APP-3005",
+    "funderId": "FND-1064",
+    "programOfficerId": "PGO-2052",
+    "name": "Marlowe - After-School STEM Program (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 212000,
+    "decisionDate": "2027-05-09"
+  },
+  {
+    "id": "APP-3006",
+    "funderId": "FND-1053",
+    "programOfficerId": "PGO-2272",
+    "name": "Thornton - Community Health Workers (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 128000,
+    "decisionDate": "2026-05-09"
+  },
+  {
+    "id": "APP-3007",
+    "funderId": "FND-1017",
+    "programOfficerId": "PGO-2196",
+    "name": "Fairweather - Food Pantry Expansion (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 43000,
+    "decisionDate": "2027-06-03"
+  },
+  {
+    "id": "APP-3008",
+    "funderId": "FND-1003",
+    "programOfficerId": "PGO-2225",
+    "name": "Quimby - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 51000,
+    "decisionDate": "2027-02-05"
+  },
+  {
+    "id": "APP-3009",
+    "funderId": "FND-1046",
+    "programOfficerId": "PGO-2029",
+    "name": "Griswold - Food Pantry Expansion (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 72000,
+    "decisionDate": "2026-02-08"
+  },
+  {
+    "id": "APP-3010",
+    "funderId": "FND-1017",
+    "programOfficerId": "PGO-2230",
+    "name": "Fairweather - General Operating Support (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 96000,
+    "decisionDate": "2026-12-24"
+  },
+  {
+    "id": "APP-3011",
+    "funderId": "FND-1047",
+    "programOfficerId": "PGO-2229",
+    "name": "Bellweather - Community Health Workers (New Request)",
+    "status": "Due Diligence",
+    "requestedAmount": 156000,
+    "decisionDate": "2027-05-03"
+  },
+  {
+    "id": "APP-3012",
+    "funderId": "FND-1047",
+    "programOfficerId": null,
+    "name": "Bellweather - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 175000,
+    "decisionDate": "2025-08-21"
+  },
+  {
+    "id": "APP-3013",
+    "funderId": "FND-1006",
+    "programOfficerId": "PGO-2032",
+    "name": "Ashcroft - Community Health Workers (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 234000,
+    "decisionDate": "2026-10-11"
+  },
+  {
+    "id": "APP-3014",
+    "funderId": "FND-1032",
+    "programOfficerId": "PGO-2147",
+    "name": "Calder - Job Training Pilot (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": "$50,000.00",
+    "decisionDate": "2026-12-22"
+  },
+  {
+    "id": "APP-3015",
+    "funderId": "FND-1050",
+    "programOfficerId": "PGO-2131",
+    "name": "Abernathy - Capital Campaign (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 484000,
+    "decisionDate": "2025-10-13"
+  },
+  {
+    "id": "APP-3016",
+    "funderId": "FND-1013",
+    "programOfficerId": "PGO-2101",
+    "name": "Blakemore - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": "135000",
+    "decisionDate": "2025-08-30"
+  },
+  {
+    "id": "APP-3017",
+    "funderId": "FND-1033",
+    "programOfficerId": "PGO-2104",
+    "name": "Goodwin - General Operating Support (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 61000,
+    "decisionDate": "2025-07-06"
+  },
+  {
+    "id": "APP-3018",
+    "funderId": "FND-1033",
+    "programOfficerId": "PGO-2104",
+    "name": "Goodwin - Job Training Pilot (New Request) ",
+    "status": "Submitted",
+    "requestedAmount": 94000,
+    "decisionDate": "2027-05-30"
+  },
+  {
+    "id": "APP-3019",
+    "funderId": "FND-1052",
+    "programOfficerId": "PGO-2187",
+    "name": "Lancaster - Food Pantry Expansion (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 57000,
+    "decisionDate": "2027-04-21"
+  },
+  {
+    "id": "APP-3020",
+    "funderId": "FND-1005",
+    "programOfficerId": "PGO-2141",
+    "name": "Lockwood - After-School STEM Program (Renewal)",
+    "status": "Awarded",
+    "requestedAmount": 161000,
+    "decisionDate": "2026-01-21"
+  },
+  {
+    "id": "APP-3021",
+    "funderId": "FND-1029",
+    "programOfficerId": null,
+    "name": "Jamison - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 73000,
+    "decisionDate": "2027-05-23"
+  },
+  {
+    "id": "APP-3022",
+    "funderId": "FND-1059",
+    "programOfficerId": null,
+    "name": "Sayers - Food Pantry Expansion (New Request)",
+    "status": "Draft",
+    "requestedAmount": 12000,
+    "decisionDate": "2027-01-03"
+  },
+  {
+    "id": "APP-3023",
+    "funderId": "FND-1060",
+    "programOfficerId": "PGO-2025",
+    "name": "Whitmore - General Operating Support (New Request)",
+    "status": "Draft",
+    "requestedAmount": 19000,
+    "decisionDate": "2026-12-14"
+  },
+  {
+    "id": "APP-3024",
+    "funderId": "FND-1030",
+    "programOfficerId": "PGO-2139",
+    "name": "Cullen - Capital Campaign (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 487000,
+    "decisionDate": "2027-04-02"
+  },
+  {
+    "id": "APP-3025",
+    "funderId": "FND-1035",
+    "programOfficerId": "PGO-2214",
+    "name": "Hadley - Job Training Pilot (New Request)",
+    "status": "Due-Diligence",
+    "requestedAmount": 136000,
+    "decisionDate": "2027-03-31"
+  },
+  {
+    "id": "APP-3026",
+    "funderId": "FND-1029",
+    "programOfficerId": "PGO-2093",
+    "name": "Jamison - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 243000,
+    "decisionDate": "2026-01-19"
+  },
+  {
+    "id": "APP-3027",
+    "funderId": "FND-1060",
+    "programOfficerId": "PGO-2166",
+    "name": "Whitmore - After-School STEM Program (Renewal)",
+    "status": "Due Diligence",
+    "requestedAmount": 56000,
+    "decisionDate": "2027-05-23"
+  },
+  {
+    "id": "APP-3028",
+    "funderId": "FND-1017",
+    "programOfficerId": "PGO-2007",
+    "name": "Fairweather - Job Training Pilot (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 197000,
+    "decisionDate": "08/06/2025"
+  },
+  {
+    "id": "APP-3029",
+    "funderId": "FND-1005",
+    "programOfficerId": "PGO-2244",
+    "name": "Lockwood - General Operating Support (New Request)",
+    "status": "under_review",
+    "requestedAmount": 50000,
+    "decisionDate": "2027-01-07"
+  },
+  {
+    "id": "APP-3030",
+    "funderId": "FND-1026",
+    "programOfficerId": "PGO-2263",
+    "name": "Osgood - Capital Campaign (Renewal)",
+    "status": "due diligence",
+    "requestedAmount": 490000,
+    "decisionDate": "2027-04-10"
+  },
+  {
+    "id": "APP-3031",
+    "funderId": "FND-1018",
+    "programOfficerId": "PGO-2097",
+    "name": "Jessamine - Community Health Workers (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 172000,
+    "decisionDate": "2026-03-16"
+  },
+  {
+    "id": "APP-3032",
+    "funderId": "FND-1022",
+    "programOfficerId": "PGO-2017",
+    "name": "Jessop - Community Health Workers (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": 199000,
+    "decisionDate": "2027-01-16"
+  },
+  {
+    "id": "APP-3033",
+    "funderId": "FND-1062",
+    "programOfficerId": "PGO-2110",
+    "name": "Ivanhoe - After-School STEM Program (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 147000,
+    "decisionDate": "2027-01-31"
+  },
+  {
+    "id": "APP-3034",
+    "funderId": "FND-1048",
+    "programOfficerId": "PGO-2066",
+    "name": "Delaney - Food Pantry Expansion (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 12000
+  },
+  {
+    "id": "APP-3035",
+    "funderId": "FND-1006",
+    "programOfficerId": "PGO-2032",
+    "name": "Ashcroft - Job Training Pilot (New Request)",
+    "status": "Declined",
+    "requestedAmount": -158000,
+    "decisionDate": "2026-06-29"
+  },
+  {
+    "id": "APP-3036",
+    "funderId": "FND-1007",
+    "programOfficerId": null,
+    "name": "Eastmoor - Job Training Pilot (Renewal)",
+    "status": "Awarded",
+    "requestedAmount": 36000,
+    "decisionDate": "2026-04-22"
+  },
+  {
+    "id": "APP-3037",
+    "funderId": "FND-1041",
+    "programOfficerId": null,
+    "name": "Wadsworth - General Operating Support (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 96000,
+    "decisionDate": "2027-05-06"
+  },
+  {
+    "id": "APP-3038",
+    "funderId": "FND-1001",
+    "programOfficerId": "PGO-2156",
+    "name": "Dorsey - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 185000,
+    "decisionDate": "2026-02-09"
+  },
+  {
+    "id": "APP-3039",
+    "funderId": "FND-1042",
+    "programOfficerId": "PGO-2284",
+    "name": "Vickers - Capital Campaign (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 394000,
+    "decisionDate": "2027-02-22"
+  },
+  {
+    "id": "APP-3040",
+    "funderId": "FND-1016",
+    "programOfficerId": "PGO-2254",
+    "name": "Tolliver - Capital Campaign (New Request)",
+    "status": "Awarded",
+    "requestedAmount": "278000",
+    "decisionDate": "2025-09-07"
+  },
+  {
+    "id": "APP-3041",
+    "funderId": "FND-1051",
+    "programOfficerId": "PGO-2014",
+    "name": "Dunleavy - Food Pantry Expansion (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 57000,
+    "decisionDate": "2025-12-10"
+  },
+  {
+    "id": "APP-3042",
+    "funderId": "FND-1035",
+    "programOfficerId": "PGO-2165",
+    "name": "Hadley - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 68000,
+    "decisionDate": "12/22/2026"
+  },
+  {
+    "id": "APP-3043",
+    "funderId": "FND-1010",
+    "programOfficerId": null,
+    "name": "Ingram - Capital Campaign (Renewal)",
+    "status": "Draft",
+    "requestedAmount": 340000,
+    "decisionDate": "2027-05-09"
+  },
+  {
+    "id": "APP-3044",
+    "funderId": "FND-1039",
+    "programOfficerId": "PGO-2157",
+    "name": "Halloran - After-School STEM Program (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 152000,
+    "decisionDate": "2027-01-14"
+  },
+  {
+    "id": "APP-3045",
+    "funderId": "FND-1059",
+    "programOfficerId": "PGO-2054",
+    "name": "Sayers - Food Pantry Expansion (Renewal)",
+    "status": "Draft",
+    "requestedAmount": 61000,
+    "decisionDate": "2026-12-21"
+  },
+  {
+    "id": "APP-3046",
+    "funderId": "FND-1011",
+    "programOfficerId": null,
+    "name": "Merriweather - General Operating Support (New Request)",
+    "status": "Declined",
+    "requestedAmount": 79000,
+    "decisionDate": "2025-11-12"
+  },
+  {
+    "id": "APP-3047",
+    "funderId": "FND-1055",
+    "programOfficerId": "PGO-2243",
+    "name": "Isherwood - Job Training Pilot (Renewal)",
+    "status": "submitted",
+    "requestedAmount": 30000,
+    "decisionDate": "2027-02-14"
+  },
+  {
+    "id": "APP-3048",
+    "funderId": "FND-1059",
+    "programOfficerId": "PGO-2182",
+    "name": "Sayers - Community Health Workers (New Request)",
+    "status": "Draft",
+    "requestedAmount": 68000,
+    "decisionDate": "2027-02-04"
+  },
+  {
+    "id": "APP-3049",
+    "funderId": "FND-1032",
+    "programOfficerId": "PGO-2023",
+    "name": "Calder - Job Training Pilot (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 63000,
+    "decisionDate": "2026-10-23"
+  },
+  {
+    "id": "APP-3050",
+    "funderId": "FND-1018",
+    "programOfficerId": "PGO-2198",
+    "name": "Jessamine - After-School STEM Program (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 117000,
+    "decisionDate": "2026-05-21"
+  },
+  {
+    "id": "APP-3051",
+    "funderId": "FND-1042",
+    "programOfficerId": null,
+    "name": "Vickers - Job Training Pilot (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 147000,
+    "decisionDate": "2026-09-21"
+  },
+  {
+    "id": "APP-3052",
+    "funderId": "FND-1013",
+    "programOfficerId": null,
+    "name": "Blakemore - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 245000,
+    "decisionDate": "2026-01-15"
+  },
+  {
+    "id": "APP-3053",
+    "funderId": "FND-1040",
+    "programOfficerId": "PGO-2142",
+    "name": "Carrington - General Operating Support (Renewal)",
+    "status": "Due Diligence",
+    "requestedAmount": 96000,
+    "decisionDate": "2027-04-20"
+  },
+  {
+    "id": "APP-3054",
+    "funderId": "FND-1034",
+    "programOfficerId": "PGO-2126",
+    "name": "Rutherford - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 142000,
+    "decisionDate": "2026-09-15"
+  },
+  {
+    "id": "APP-3055",
+    "funderId": "FND-1007",
+    "programOfficerId": "PGO-2248",
+    "name": "Eastmoor - Capital Campaign (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 263000,
+    "decisionDate": "2025-12-10"
+  },
+  {
+    "id": "APP-3056",
+    "funderId": "FND-1056",
+    "programOfficerId": null,
+    "name": "Kingsley - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 61000,
+    "decisionDate": "2025-10-07"
+  },
+  {
+    "id": "APP-3057",
+    "funderId": "FND-1026",
+    "programOfficerId": null,
+    "name": "Osgood - General Operating Support (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": "$28,000.00",
+    "decisionDate": "2027-06-13"
+  },
+  {
+    "id": "APP-3058",
+    "funderId": "FND-1060",
+    "programOfficerId": "PGO-2025",
+    "name": "Whitmore - Community Health Workers (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": "$127,000.00",
+    "decisionDate": "2026-05-08"
+  },
+  {
+    "id": "APP-3059",
+    "funderId": "FND-1099",
+    "programOfficerId": "PGO-2024",
+    "name": "Vandermeer - Job Training Pilot (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 103000,
+    "decisionDate": "2026-06-26"
+  },
+  {
+    "id": "APP-3060",
+    "funderId": "FND-1007",
+    "programOfficerId": "PGO-2273",
+    "name": "Eastmoor - Job Training Pilot (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 33000,
+    "decisionDate": "2027-05-04"
+  },
+  {
+    "id": "APP-3061",
+    "funderId": "FND-1039",
+    "programOfficerId": "PGO-2154",
+    "name": "Halloran - Capital Campaign (New Request)",
+    "status": "Due Diligence",
+    "requestedAmount": 269000,
+    "decisionDate": "05/30/2027"
+  },
+  {
+    "id": "APP-3062",
+    "funderId": "FND-1026",
+    "programOfficerId": "PGO-2233",
+    "name": "Osgood - Food Pantry Expansion (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": 63000,
+    "decisionDate": "2026-12-22"
+  },
+  {
+    "id": "APP-3063",
+    "funderId": "FND-1019",
+    "programOfficerId": "PGO-2018",
+    "name": "Ellington - After-School STEM Program (New Request)",
+    "status": "Draft",
+    "requestedAmount": 0,
+    "decisionDate": "2027-04-03"
+  },
+  {
+    "id": "APP-3064",
+    "funderId": "FND-1018",
+    "programOfficerId": "PGO-2097",
+    "name": "Jessamine - General Operating Support (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 55000,
+    "decisionDate": "2027-06-25"
+  },
+  {
+    "id": "APP-3065",
+    "funderId": "FND-1049",
+    "programOfficerId": "PGO-2050",
+    "name": "Sheffield - Job Training Pilot (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 116000,
+    "decisionDate": "2026-12-29"
+  },
+  {
+    "id": "APP-3066",
+    "funderId": "FND-1019",
+    "programOfficerId": "PGO-2096",
+    "name": "Ellington - General Operating Support (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 119000,
+    "decisionDate": "2026-11-08"
+  },
+  {
+    "id": "APP-3067",
+    "funderId": "FND-1038",
+    "programOfficerId": null,
+    "name": "Northcutt - Job Training Pilot (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 120000,
+    "decisionDate": "2026-12-16"
+  },
+  {
+    "id": "APP-3068",
+    "funderId": "FND-1017",
+    "programOfficerId": "PGO-2128",
+    "name": "Fairweather - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 37000,
+    "decisionDate": "2027-04-09"
+  },
+  {
+    "id": "APP-3069",
+    "funderId": "FND-1033",
+    "programOfficerId": "PGO-2023",
+    "name": "Goodwin - Job Training Pilot (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 196000,
+    "decisionDate": "2026-01-24"
+  },
+  {
+    "id": "APP-3070",
+    "funderId": "FND-1037",
+    "programOfficerId": null,
+    "name": "Kellerman - Food Pantry Expansion (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": 69000,
+    "decisionDate": "2026-12-27"
+  },
+  {
+    "id": "APP-3071",
+    "funderId": "FND-1054",
+    "programOfficerId": null,
+    "name": "Pemberly - General Operating Support (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 59000,
+    "decisionDate": "2027-01-24"
+  },
+  {
+    "id": "APP-3072",
+    "funderId": "FND-1045",
+    "programOfficerId": "PGO-2169",
+    "name": "Vandermeer - Community Health Workers (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 227000,
+    "decisionDate": "2027-02-28"
+  },
+  {
+    "id": "APP-3073",
+    "funderId": "FND-1010",
+    "programOfficerId": null,
+    "name": "Ingram - General Operating Support (New Request)",
+    "status": "Declined",
+    "requestedAmount": 34000,
+    "decisionDate": "2025-10-28"
+  },
+  {
+    "id": "APP-3074",
+    "funderId": "FND-1003",
+    "programOfficerId": "PGO-2183",
+    "name": "Quimby - Food Pantry Expansion (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 71000,
+    "decisionDate": "2026-10-27"
+  },
+  {
+    "id": "APP-3075",
+    "funderId": "FND-1033",
+    "programOfficerId": "PGO-2206",
+    "name": "Goodwin - Capital Campaign (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 295000,
+    "decisionDate": "2026-02-02"
+  },
+  {
+    "id": "APP-3076",
+    "funderId": "FND-1049",
+    "programOfficerId": "PGO-2058",
+    "name": "Sheffield - Community Health Workers (Renewal)",
+    "status": "Due Diligence",
+    "requestedAmount": 144000,
+    "decisionDate": "2027-06-19"
+  },
+  {
+    "id": "APP-3077",
+    "funderId": "FND-1005",
+    "programOfficerId": "PGO-2028",
+    "name": "Lockwood - Capital Campaign (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 454000,
+    "decisionDate": "2026-10-31"
+  },
+  {
+    "id": "APP-3078",
+    "funderId": "FND-1049",
+    "programOfficerId": null,
+    "name": "Sheffield - Capital Campaign (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 246000,
+    "decisionDate": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "APP-3079",
+    "funderId": "FND-1046",
+    "programOfficerId": "PGO-2247",
+    "name": "Griswold - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 66000,
+    "decisionDate": "2026-01-29"
+  },
+  {
+    "id": "APP-3080",
+    "funderId": "FND-1047",
+    "programOfficerId": "PGO-2002",
+    "name": "Bellweather - Job Training Pilot (New Request)",
+    "status": "Declined",
+    "requestedAmount": 127000,
+    "decisionDate": "2026-01-30"
+  },
+  {
+    "id": "APP-3081",
+    "funderId": "FND-1033",
+    "programOfficerId": "PGO-2238",
+    "name": "Goodwin - Job Training Pilot (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 184000,
+    "decisionDate": "2026-09-16"
+  },
+  {
+    "id": "APP-3082",
+    "funderId": "FND-1017",
+    "programOfficerId": "PGO-2999",
+    "name": "Fairweather - Job Training Pilot (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 152000,
+    "decisionDate": "2026-07-30"
+  },
+  {
+    "id": "APP-3083",
+    "funderId": "FND-1046",
+    "programOfficerId": null,
+    "name": "Griswold - After-School STEM Program (Renewal)",
+    "status": "Awarded",
+    "requestedAmount": 111000,
+    "decisionDate": "2026-02-09"
+  },
+  {
+    "id": "APP-3084",
+    "funderId": "FND-1077",
+    "programOfficerId": null,
+    "name": "Pemberly - Job Training Pilot (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 50000,
+    "decisionDate": "2026-12-03"
+  },
+  {
+    "id": "APP-3085",
+    "funderId": "FND-1008",
+    "programOfficerId": "PGO-2228",
+    "name": "Zeller - General Operating Support (New Request)",
+    "status": "due_diligence",
+    "requestedAmount": 29000,
+    "decisionDate": "2027-01-19T00:00:00.000Z"
+  },
+  {
+    "id": "APP-3086",
+    "funderId": "FND-1011",
+    "programOfficerId": "PGO-2034",
+    "name": "Merriweather - Capital Campaign (New Request)",
+    "status": "Declined",
+    "requestedAmount": 124000,
+    "decisionDate": "2025-11-06"
+  },
+  {
+    "id": "APP-3087",
+    "funderId": "FND-1025",
+    "programOfficerId": "PGO-2276",
+    "name": "Everett - Job Training Pilot (New Request)",
+    "status": "Draft",
+    "requestedAmount": 60000,
+    "decisionDate": "2027-05-11"
+  },
+  {
+    "id": "APP-3088",
+    "funderId": "FND-1010",
+    "programOfficerId": null,
+    "name": "Ingram - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 53000,
+    "decisionDate": "02/13/2026"
+  },
+  {
+    "id": "APP-3089",
+    "funderId": "FND-1008",
+    "programOfficerId": "PGO-2004",
+    "name": "Zeller - Job Training Pilot (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 110000,
+    "decisionDate": "2027-06-26"
+  },
+  {
+    "id": "APP-3090",
+    "funderId": "FND-1045",
+    "programOfficerId": "PGO-2045",
+    "name": "Vandermeer - After-School STEM Program (New Request)",
+    "status": "Declined",
+    "requestedAmount": 203000,
+    "decisionDate": "2026-03-05"
+  },
+  {
+    "id": "APP-3091",
+    "funderId": "FND-1020",
+    "programOfficerId": "PGO-2246",
+    "name": "Quarles - Community Health Workers (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 247000,
+    "decisionDate": "2026-12-27"
+  },
+  {
+    "id": "APP-3092",
+    "funderId": "FND-1039",
+    "programOfficerId": "PGO-2041",
+    "name": "Halloran - After-School STEM Program (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 179000,
+    "decisionDate": "2027-05-29"
+  },
+  {
+    "id": "APP-3093",
+    "funderId": "FND-1014",
+    "programOfficerId": "PGO-2159",
+    "name": "Ravensworth - Job Training Pilot (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 75000,
+    "decisionDate": "2025-09-30"
+  },
+  {
+    "id": "APP-3094",
+    "funderId": "FND-1019",
+    "programOfficerId": "PGO-2096",
+    "name": "Ellington - Job Training Pilot (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 39000,
+    "decisionDate": "2026-02-15"
+  },
+  {
+    "id": "APP-3095",
+    "funderId": "FND-1024",
+    "programOfficerId": null,
+    "name": "Upshaw - Capital Campaign (New Request)",
+    "status": "Declined",
+    "requestedAmount": 386000,
+    "decisionDate": "2026-10-01"
+  },
+  {
+    "id": "APP-3096",
+    "funderId": "FND-1048",
+    "programOfficerId": "PGO-2162",
+    "name": "Delaney - Job Training Pilot (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 159000,
+    "decisionDate": "2027-06-02"
+  },
+  {
+    "id": "APP-3097",
+    "funderId": "FND-1026",
+    "programOfficerId": "PGO-2015",
+    "name": "Osgood - Community Health Workers (New Request)",
+    "status": "Due Diligence",
+    "requestedAmount": 243000,
+    "decisionDate": "2026-12-05"
+  },
+  {
+    "id": "APP-3098",
+    "funderId": "FND-1007",
+    "programOfficerId": "PGO-2118",
+    "name": "Eastmoor - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 272000,
+    "decisionDate": "2025-11-11"
+  },
+  {
+    "id": "APP-3099",
+    "funderId": "FND-1013",
+    "programOfficerId": "PGO-2101",
+    "name": "Blakemore - Job Training Pilot (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 111000,
+    "decisionDate": "2027-05-13"
+  },
+  {
+    "id": "APP-3100",
+    "funderId": "FND-1016",
+    "programOfficerId": "PGO-2254",
+    "name": "Tolliver - After-School STEM Program (New Request)",
+    "status": "Draft",
+    "requestedAmount": 73000,
+    "decisionDate": "2027-04-12"
+  },
+  {
+    "id": "APP-3101",
+    "funderId": "FND-1029",
+    "programOfficerId": "PGO-2093",
+    "name": "Jamison - Community Health Workers (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 82000,
+    "decisionDate": "2026-12-18"
+  },
+  {
+    "id": "APP-3102",
+    "funderId": "FND-1028",
+    "programOfficerId": "PGO-2179",
+    "name": "Greenleaf - Community Health Workers (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 199000,
+    "decisionDate": "2025-08-27"
+  },
+  {
+    "id": "APP-3103",
+    "funderId": "FND-1041",
+    "programOfficerId": "PGO-2262",
+    "name": "Wadsworth - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 91000,
+    "decisionDate": "2027-03-29"
+  },
+  {
+    "id": "APP-3104",
+    "funderId": "FND-1027",
+    "programOfficerId": null,
+    "name": "Fitzgerald - General Operating Support (Capacity Building)",
+    "status": "Under-Review",
+    "requestedAmount": 33000,
+    "decisionDate": "2027-06-25"
+  },
+  {
+    "id": "APP-3105",
+    "funderId": "FND-1056",
+    "programOfficerId": "PGO-2098",
+    "name": "Kingsley - Job Training Pilot (New Request)",
+    "status": "Declined",
+    "requestedAmount": 90000,
+    "decisionDate": "2025-08-10"
+  },
+  {
+    "id": "APP-3106",
+    "funderId": "FND-1014",
+    "programOfficerId": null,
+    "name": "Ravensworth - Community Health Workers (New Request)",
+    "status": "Draft",
+    "requestedAmount": 132000,
+    "decisionDate": "2027-02-12"
+  },
+  {
+    "id": "APP-3107",
+    "funderId": "FND-1046",
+    "programOfficerId": null,
+    "name": "Griswold - After-School STEM Program (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": 63000,
+    "decisionDate": "2027-05-03"
+  },
+  {
+    "id": "APP-3108",
+    "funderId": "FND-1055",
+    "programOfficerId": null,
+    "name": "Isherwood - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 224000,
+    "decisionDate": "2026-09-12"
+  },
+  {
+    "id": "APP-3109",
+    "funderId": "FND-1040",
+    "programOfficerId": "PGO-2201",
+    "name": "Carrington - Capital Campaign (Renewal)",
+    "status": "DRAFT",
+    "requestedAmount": 372000,
+    "decisionDate": "2027-04-16"
+  },
+  {
+    "id": "APP-3110",
+    "funderId": "FND-1005",
+    "programOfficerId": "PGO-2103",
+    "name": "Lockwood - General Operating Support (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 58000,
+    "decisionDate": "2027-02-03"
+  },
+  {
+    "id": "APP-3111",
+    "funderId": "FND-1038",
+    "programOfficerId": "PGO-2011",
+    "name": "Northcutt - After-School STEM Program (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 91000,
+    "decisionDate": "2026-04-12"
+  },
+  {
+    "id": "APP-3112",
+    "funderId": "FND-1019",
+    "programOfficerId": "PGO-2096",
+    "name": "Ellington - Food Pantry Expansion (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": "$48,000.00",
+    "decisionDate": "2027-01-17"
+  },
+  {
+    "id": "APP-3113",
+    "funderId": "FND-1009",
+    "programOfficerId": "PGO-2127",
+    "name": "Marlowe - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 213000,
+    "decisionDate": "07/11/2025"
+  },
+  {
+    "id": "APP-3114",
+    "funderId": "FND-1063",
+    "programOfficerId": "PGO-2078",
+    "name": "Nolan - Capital Campaign (New Request)",
+    "status": "Due Diligence",
+    "requestedAmount": 181000,
+    "decisionDate": "2027-03-19"
+  },
+  {
+    "id": "APP-3115",
+    "funderId": "FND-1053",
+    "programOfficerId": "PGO-2268",
+    "name": "Thornton - Capital Campaign (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 432000,
+    "decisionDate": "2026-11-08"
+  },
+  {
+    "id": "APP-3116",
+    "funderId": "FND-1037",
+    "programOfficerId": null,
+    "name": "Kellerman - Community Health Workers (New Request)",
+    "status": "Draft",
+    "requestedAmount": 193000,
+    "decisionDate": "2026-12-12"
+  },
+  {
+    "id": "APP-3117",
+    "funderId": "FND-1028",
+    "programOfficerId": "PGO-2179",
+    "name": "Greenleaf - Community Health Workers (New Request)",
+    "status": "Declined",
+    "requestedAmount": 269000,
+    "decisionDate": "2026-06-05"
+  },
+  {
+    "id": "APP-3118",
+    "funderId": "FND-1044",
+    "programOfficerId": null,
+    "name": "Farrow - After-School STEM Program (New Request)",
+    "status": "Declined",
+    "requestedAmount": 29000,
+    "decisionDate": "2026-03-24"
+  },
+  {
+    "id": "APP-3119",
+    "funderId": "FND-1021",
+    "programOfficerId": null,
+    "name": "Kerrigan - Food Pantry Expansion (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 14000,
+    "decisionDate": "2025-10-19"
+  },
+  {
+    "id": "APP-3120",
+    "funderId": "FND-1007",
+    "programOfficerId": "PGO-2273",
+    "name": "Eastmoor - Food Pantry Expansion (New Request)",
+    "status": "Withdrawn",
+    "requestedAmount": 39000,
+    "decisionDate": "2026-02-23"
+  },
+  {
+    "id": "APP-3121",
+    "funderId": "FND-1049",
+    "programOfficerId": "PGO-2070",
+    "name": "Sheffield - General Operating Support (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": 89000,
+    "decisionDate": "2027-01-25"
+  },
+  {
+    "id": "APP-3122",
+    "funderId": "FND-1010",
+    "programOfficerId": "PGO-2108",
+    "name": "Ingram - After-School STEM Program (New Request)",
+    "status": "Declined",
+    "requestedAmount": 160000,
+    "decisionDate": "2025-10-12"
+  },
+  {
+    "id": "APP-3123",
+    "funderId": "FND-1050",
+    "programOfficerId": "PGO-2115",
+    "name": "Abernathy - Food Pantry Expansion (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 0,
+    "decisionDate": "2027-03-01"
+  },
+  {
+    "id": "APP-3124",
+    "funderId": "FND-1032",
+    "programOfficerId": "PGO-2147",
+    "name": "Calder - Food Pantry Expansion (Renewal)",
+    "status": "Awarded",
+    "requestedAmount": -22000,
+    "decisionDate": "2026-11-04"
+  },
+  {
+    "id": "APP-3125",
+    "funderId": "FND-1043",
+    "programOfficerId": "PGO-2227",
+    "name": "Ostergaard - Job Training Pilot (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 30000,
+    "decisionDate": "2026-09-03"
+  },
+  {
+    "id": "APP-3126",
+    "funderId": "FND-1061",
+    "programOfficerId": null,
+    "name": "Ostergaard - General Operating Support (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 85000,
+    "decisionDate": "2026-12-05"
+  },
+  {
+    "id": "APP-3127",
+    "funderId": "FND-1047",
+    "programOfficerId": null,
+    "name": "Bellweather - Capital Campaign (Renewal)",
+    "status": " Awarded",
+    "requestedAmount": 465000,
+    "decisionDate": "2026-02-08"
+  },
+  {
+    "id": "APP-3128",
+    "funderId": "FND-1011",
+    "programOfficerId": null,
+    "name": "Merriweather - Food Pantry Expansion (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 41000,
+    "decisionDate": "2027-04-24"
+  },
+  {
+    "id": "APP-3129",
+    "funderId": "FND-1057",
+    "programOfficerId": "PGO-2188",
+    "name": "Brennan - Job Training Pilot (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 155000,
+    "decisionDate": "2026-01-26"
+  },
+  {
+    "id": "APP-3130",
+    "funderId": "FND-1055",
+    "programOfficerId": "PGO-2125",
+    "name": "Isherwood - General Operating Support (Renewal)",
+    "status": "Draft",
+    "requestedAmount": 24000,
+    "decisionDate": "2027-06-10"
+  },
+  {
+    "id": "APP-3131",
+    "funderId": "FND-1047",
+    "programOfficerId": "PGO-2270",
+    "name": "Bellweather - Job Training Pilot (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 199000,
+    "decisionDate": "2027-01-31"
+  },
+  {
+    "id": "APP-3132",
+    "funderId": "FND-1048",
+    "programOfficerId": "PGO-2241",
+    "name": "Delaney - Job Training Pilot (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 97000,
+    "decisionDate": "2025-07-23"
+  },
+  {
+    "id": "APP-3133",
+    "funderId": "FND-1015",
+    "programOfficerId": null,
+    "name": "Prentiss - Community Health Workers (New Request)",
+    "status": "DECLINED",
+    "requestedAmount": 221000,
+    "decisionDate": "2026-10-10"
+  },
+  {
+    "id": "APP-3134",
+    "funderId": "FND-1026",
+    "programOfficerId": null,
+    "name": "Osgood - General Operating Support (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 118000,
+    "decisionDate": "2027-01-30"
+  },
+  {
+    "id": "APP-3135",
+    "funderId": "FND-1038",
+    "programOfficerId": "PGO-2178",
+    "name": "Northcutt - Job Training Pilot (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 186000,
+    "decisionDate": "2027-02-25"
+  },
+  {
+    "id": "APP-3136",
+    "funderId": "FND-1042",
+    "programOfficerId": "PGO-2073",
+    "name": "Vickers - After-School STEM Program (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": 169000,
+    "decisionDate": "2027-03-14"
+  },
+  {
+    "id": "APP-3137",
+    "funderId": "FND-0042",
+    "programOfficerId": "PGO-2058",
+    "name": "Sheffield - Community Health Workers (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": 60000,
+    "decisionDate": "2027-06-15"
+  },
+  {
+    "id": "APP-3138",
+    "funderId": "FND-1001",
+    "programOfficerId": "PGO-2252",
+    "name": "Dorsey - After-School STEM Program (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 64000,
+    "decisionDate": "2027-04-16"
+  },
+  {
+    "id": "APP-3139",
+    "funderId": "FND-1064",
+    "programOfficerId": "PGO-2221",
+    "name": "Marlowe - Job Training Pilot (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 81000,
+    "decisionDate": "2027-04-28"
+  },
+  {
+    "id": "APP-3140",
+    "funderId": "FND-1038",
+    "programOfficerId": null,
+    "name": "Northcutt - Food Pantry Expansion (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 65000,
+    "decisionDate": "2026-12-08"
+  },
+  {
+    "id": "APP-3141",
+    "funderId": "FND-1017",
+    "programOfficerId": null,
+    "name": "Fairweather - General Operating Support (Capacity Building) ",
+    "status": "Awarded",
+    "requestedAmount": 99000,
+    "decisionDate": "2026-08-31"
+  },
+  {
+    "id": "APP-3142",
+    "funderId": "FND-1030",
+    "programOfficerId": "PGO-2267",
+    "name": "Cullen - Community Health Workers (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 214000,
+    "decisionDate": "2025-12-30"
+  },
+  {
+    "id": "APP-3143",
+    "funderId": "FND-1012",
+    "programOfficerId": "PGO-2168",
+    "name": "Yates - Community Health Workers (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 271000,
+    "decisionDate": "2027-05-10"
+  },
+  {
+    "id": "APP-3144",
+    "funderId": "FND-1004",
+    "programOfficerId": "PGO-2077",
+    "name": "Hathaway - Community Health Workers (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 261000,
+    "decisionDate": "2026-01-03"
+  },
+  {
+    "id": "APP-3145",
+    "funderId": "FND-1016",
+    "programOfficerId": "PGO-2254",
+    "name": "Tolliver - Food Pantry Expansion (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 36000,
+    "decisionDate": "2027-01-06"
+  },
+  {
+    "id": "APP-3146",
+    "funderId": "FND-1020",
+    "programOfficerId": null,
+    "name": "Quarles - After-School STEM Program (New Request)",
+    "status": "Draft",
+    "requestedAmount": null,
+    "decisionDate": "2027-06-25"
+  },
+  {
+    "id": "APP-3147",
+    "funderId": "FND-1003",
+    "programOfficerId": "PGO-2069",
+    "name": "Quimby - After-School STEM Program (Capacity Building)",
+    "status": "Due Diligence",
+    "requestedAmount": 131000,
+    "decisionDate": "2027-06-25"
+  },
+  {
+    "id": "APP-3148",
+    "funderId": "FND-1030",
+    "programOfficerId": null,
+    "name": "Cullen - General Operating Support (New Request)",
+    "status": "under review",
+    "requestedAmount": 78000,
+    "decisionDate": "2027-06-28"
+  },
+  {
+    "id": "APP-3149",
+    "funderId": "FND-1021",
+    "programOfficerId": "PGO-2124",
+    "name": "Kerrigan - Capital Campaign (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 240000,
+    "decisionDate": "10/22/2025"
+  },
+  {
+    "id": "APP-3150",
+    "funderId": "FND-1041",
+    "programOfficerId": null,
+    "name": "Wadsworth - Food Pantry Expansion (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 80000,
+    "decisionDate": "2026-03-03"
+  },
+  {
+    "id": "APP-3151",
+    "funderId": "FND-1058",
+    "programOfficerId": "PGO-2072",
+    "name": "Underhill - Food Pantry Expansion (New Request)",
+    "status": "Draft",
+    "requestedAmount": 63000,
+    "decisionDate": "2026-12-14"
+  },
+  {
+    "id": "APP-3152",
+    "funderId": "FND-1025",
+    "programOfficerId": "PGO-2276",
+    "name": "Everett - Job Training Pilot (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 135000,
+    "decisionDate": "2027-05-17"
+  },
+  {
+    "id": "APP-3153",
+    "funderId": "FND-1023",
+    "programOfficerId": "PGO-2239",
+    "name": "Ainsworth - Community Health Workers (Renewal)",
+    "status": "Draft",
+    "requestedAmount": 53000,
+    "decisionDate": "2027-06-11"
+  },
+  {
+    "id": "APP-3154",
+    "funderId": "FND-1060",
+    "programOfficerId": null,
+    "name": "Whitmore - After-School STEM Program (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 161000,
+    "decisionDate": "2026-05-27"
+  },
+  {
+    "id": "APP-3155",
+    "funderId": "FND-1026",
+    "programOfficerId": "PGO-2015",
+    "name": "Osgood - Capital Campaign (New Request)",
+    "status": "Draft",
+    "requestedAmount": 442000,
+    "decisionDate": "05/17/2027"
+  },
+  {
+    "id": "APP-3156",
+    "funderId": "FND-1060",
+    "programOfficerId": "PGO-2025",
+    "name": "Whitmore - Capital Campaign (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 136000,
+    "decisionDate": "2025-09-05"
+  },
+  {
+    "id": "APP-3157",
+    "funderId": "FND-1020",
+    "programOfficerId": "PGO-2246",
+    "name": "Quarles - Food Pantry Expansion (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 34000,
+    "decisionDate": "2027-05-16"
+  },
+  {
+    "id": "APP-3158",
+    "funderId": "FND-1062",
+    "programOfficerId": "PGO-2110",
+    "name": "Ivanhoe - Capital Campaign (Renewal)",
+    "status": "Submitted",
+    "requestedAmount": 425000,
+    "decisionDate": "2027-05-13"
+  },
+  {
+    "id": "APP-3159",
+    "funderId": "FND-1038",
+    "programOfficerId": "PGO-2008",
+    "name": "Northcutt - Food Pantry Expansion (Capacity Building)",
+    "status": "Submitted",
+    "requestedAmount": 53000,
+    "decisionDate": "2027-06-08"
+  },
+  {
+    "id": "APP-3160",
+    "funderId": "FND-1058",
+    "programOfficerId": "PGO-2067",
+    "name": "Underhill - General Operating Support (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 87000,
+    "decisionDate": "2026-08-17"
+  },
+  {
+    "id": "APP-3161",
+    "funderId": "FND-1059",
+    "programOfficerId": "PGO-2119",
+    "name": "Sayers - Food Pantry Expansion (Renewal)",
+    "status": "awarded",
+    "requestedAmount": 54000,
+    "decisionDate": "2026-01-18"
+  },
+  {
+    "id": "APP-3162",
+    "funderId": "FND-1054",
+    "programOfficerId": null,
+    "name": "Pemberly - General Operating Support (New Request)",
+    "status": "Declined",
+    "requestedAmount": 20000,
+    "decisionDate": "2025-08-08"
+  },
+  {
+    "id": "APP-3163",
+    "funderId": "FND-1001",
+    "programOfficerId": "PGO-2134",
+    "name": "Dorsey - Community Health Workers (New Request)",
+    "status": "Due Diligence",
+    "requestedAmount": 94000,
+    "decisionDate": "2027-03-09"
+  },
+  {
+    "id": "APP-3164",
+    "funderId": "FND-1027",
+    "programOfficerId": "PGO-2053",
+    "name": "Fitzgerald - Community Health Workers (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 70000,
+    "decisionDate": "2027-01-16"
+  },
+  {
+    "id": "APP-3165",
+    "funderId": "FND-1042",
+    "programOfficerId": "PGO-2073",
+    "name": "Vickers - General Operating Support (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 72000,
+    "decisionDate": "2026-12-22"
+  },
+  {
+    "id": "APP-3166",
+    "funderId": "FND-1003",
+    "programOfficerId": "PGO-2069",
+    "name": "Quimby - General Operating Support (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 53000,
+    "decisionDate": "2026-08-07"
+  },
+  {
+    "id": "APP-3167",
+    "funderId": "FND-1055",
+    "programOfficerId": "PGO-2016",
+    "name": "Isherwood - General Operating Support (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 105000,
+    "decisionDate": "2027-06-07"
+  },
+  {
+    "id": "APP-3168",
+    "funderId": "FND-1027",
+    "programOfficerId": null,
+    "name": "Fitzgerald - Food Pantry Expansion (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 76000,
+    "decisionDate": "2026-12-02"
+  },
+  {
+    "id": "APP-3169",
+    "funderId": "FND-1021",
+    "programOfficerId": "PGO-2236",
+    "name": "Kerrigan - Food Pantry Expansion (Capacity Building)",
+    "status": "draft ",
+    "requestedAmount": 31000,
+    "decisionDate": "2027-05-23"
+  },
+  {
+    "id": "APP-3170",
+    "funderId": "FND-1005",
+    "programOfficerId": null,
+    "name": "Lockwood - Community Health Workers (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 267000,
+    "decisionDate": "2027-03-10"
+  },
+  {
+    "id": "APP-3171",
+    "funderId": "FND-1032",
+    "programOfficerId": "PGO-2174",
+    "name": "Calder - Job Training Pilot (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 123000,
+    "decisionDate": "2027-04-01"
+  },
+  {
+    "id": "APP-3172",
+    "funderId": "FND-1015",
+    "programOfficerId": null,
+    "name": "  ",
+    "status": "Awarded",
+    "requestedAmount": 243000,
+    "decisionDate": "2026-08-03"
+  },
+  {
+    "id": "APP-3173",
+    "funderId": "FND-1021",
+    "programOfficerId": "PGO-2236",
+    "name": "Kerrigan - Capital Campaign (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 285000,
+    "decisionDate": "2026-08-04"
+  },
+  {
+    "id": "APP-3174",
+    "funderId": "FND-1025",
+    "programOfficerId": null,
+    "name": "Everett - Capital Campaign (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 415000,
+    "decisionDate": "2027-04-23"
+  },
+  {
+    "id": "APP-3175",
+    "funderId": "FND-1014",
+    "programOfficerId": "PGO-2269",
+    "name": "Ravensworth - Food Pantry Expansion (New Request)",
+    "status": "Declined",
+    "requestedAmount": 76000,
+    "decisionDate": "07/19/2026"
+  },
+  {
+    "id": "APP-3176",
+    "funderId": "FND-1045",
+    "programOfficerId": "PGO-2169",
+    "name": "Vandermeer - After-School STEM Program (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 101000,
+    "decisionDate": "2025-12-14"
+  },
+  {
+    "id": "APP-3177",
+    "funderId": "FND-1047",
+    "programOfficerId": "PGO-2270",
+    "name": "Bellweather - Capital Campaign (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 231000,
+    "decisionDate": "2025-07-26"
+  },
+  {
+    "id": "APP-3178",
+    "funderId": "FND-1048",
+    "programOfficerId": null,
+    "name": "Delaney - Food Pantry Expansion (Renewal)",
+    "status": "Under Review",
+    "requestedAmount": 41000,
+    "decisionDate": "2027-03-12"
+  },
+  {
+    "id": "APP-3179",
+    "funderId": "FND-1008",
+    "programOfficerId": "PGO-2228",
+    "name": "Zeller - Food Pantry Expansion (New Request)",
+    "status": "Draft",
+    "requestedAmount": 42000,
+    "decisionDate": "2027-01-30"
+  },
+  {
+    "id": "APP-3180",
+    "funderId": "FND-1042",
+    "programOfficerId": "PGO-2284",
+    "name": "Vickers - General Operating Support (New Request)",
+    "status": "DUE DILIGENCE",
+    "requestedAmount": 59000,
+    "decisionDate": "2027-04-12"
+  },
+  {
+    "id": "APP-3181",
+    "funderId": "FND-1040",
+    "programOfficerId": "PGO-2199",
+    "name": "Carrington - After-School STEM Program (New Request)",
+    "status": "Declined",
+    "requestedAmount": 200000,
+    "decisionDate": "2026-04-24"
+  },
+  {
+    "id": "APP-3182",
+    "funderId": "FND-1021",
+    "programOfficerId": "PGO-2236",
+    "name": "Kerrigan - Food Pantry Expansion (Capacity Building)",
+    "status": "Draft",
+    "requestedAmount": 60000,
+    "decisionDate": "2027-01-09"
+  },
+  {
+    "id": "APP-3183",
+    "funderId": "FND-1050",
+    "programOfficerId": "PGO-2131",
+    "name": "Abernathy - Capital Campaign (Renewal)",
+    "status": "Draft",
+    "requestedAmount": 232000,
+    "decisionDate": "2027-01-13"
+  },
+  {
+    "id": "APP-3184",
+    "funderId": "FND-1018",
+    "programOfficerId": "PGO-2250",
+    "name": "Jessamine - Job Training Pilot (Capacity Building)",
+    "status": "Awarded",
+    "requestedAmount": 126000,
+    "decisionDate": "2026-01-13"
+  },
+  {
+    "id": "APP-3185",
+    "funderId": "FND-1023",
+    "programOfficerId": "PGO-2042",
+    "name": "Ainsworth - Community Health Workers (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 193000,
+    "decisionDate": "2026-07-04"
+  },
+  {
+    "id": "APP-3186",
+    "funderId": "FND-1050",
+    "programOfficerId": "PGO-2115",
+    "name": "Abernathy - Community Health Workers (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 147000,
+    "decisionDate": "2026-05-07"
+  },
+  {
+    "id": "APP-3187",
+    "funderId": "FND-1015",
+    "programOfficerId": null,
+    "name": "Prentiss - After-School STEM Program (New Request)",
+    "status": "Draft",
+    "requestedAmount": -247000,
+    "decisionDate": "2027-06-15"
+  },
+  {
+    "id": "APP-3188",
+    "funderId": "FND-1044",
+    "programOfficerId": "PGO-2164",
+    "name": "Farrow - General Operating Support (New Request)",
+    "status": "Under Review",
+    "requestedAmount": 65000,
+    "decisionDate": "2027-03-30T00:00:00.000Z"
+  },
+  {
+    "id": "APP-3189",
+    "funderId": "FND-1018",
+    "programOfficerId": "PGO-2097",
+    "name": "Jessamine - Community Health Workers (Capacity Building)",
+    "status": "Declined",
+    "requestedAmount": 211000,
+    "decisionDate": "2026-01-19"
+  },
+  {
+    "id": "APP-3190",
+    "funderId": "FND-1050",
+    "programOfficerId": null,
+    "name": "Abernathy - Job Training Pilot (Renewal)",
+    "status": "Due Diligence",
+    "requestedAmount": 87000,
+    "decisionDate": "2027-02-22"
+  },
+  {
+    "id": "APP-3191",
+    "funderId": "FND-1002",
+    "programOfficerId": "PGO-2036",
+    "name": "Yardley - Job Training Pilot (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 134000,
+    "decisionDate": "2027-04-23"
+  },
+  {
+    "id": "APP-3192",
+    "funderId": "FND-1019",
+    "programOfficerId": "PGO-2094",
+    "name": "Ellington - Community Health Workers (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 54000,
+    "decisionDate": "2026-07-13"
+  },
+  {
+    "id": "APP-3193",
+    "funderId": "FND-1007",
+    "programOfficerId": "PGO-2049",
+    "name": "Eastmoor - Capital Campaign (Capacity Building)",
+    "status": "On Hold",
+    "requestedAmount": 300000,
+    "decisionDate": "2026-12-15"
+  },
+  {
+    "id": "APP-3194",
+    "funderId": "FND-1003",
+    "programOfficerId": null,
+    "name": "Quimby - General Operating Support (New Request)",
+    "status": "Submitted",
+    "requestedAmount": 82000,
+    "decisionDate": "2027-06-29"
+  },
+  {
+    "id": "APP-3195",
+    "funderId": "FND-1006",
+    "programOfficerId": null,
+    "name": "Ashcroft - After-School STEM Program (Renewal)",
+    "status": "Declined",
+    "requestedAmount": 65000,
+    "decisionDate": "2025-09-18T00:00:00.000Z"
+  },
+  {
+    "id": "APP-3196",
+    "funderId": "FND-1055",
+    "programOfficerId": "PGO-2016",
+    "name": "Isherwood - Capital Campaign (Capacity Building)",
+    "status": "Under Review",
+    "requestedAmount": 254000,
+    "decisionDate": "2027-05-28"
+  },
+  {
+    "id": "APP-3197",
+    "funderId": "FND-1036",
+    "programOfficerId": "PGO-2176",
+    "name": "Ivanhoe - After-School STEM Program (Renewal) ",
+    "status": "Declined",
+    "requestedAmount": "99000",
+    "decisionDate": "2025-07-29"
+  },
+  {
+    "id": "APP-3198",
+    "funderId": "FND-1040",
+    "programOfficerId": "PGO-2142",
+    "name": "Carrington - Job Training Pilot (New Request)",
+    "status": "Awarded",
+    "requestedAmount": 80000,
+    "decisionDate": "2025-09-18"
+  }
+]

@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "OPP-3001",
+    "accountId": "ACC-1057",
+    "primaryContactId": null,
+    "name": "Yarrowfield - Analytics Add-on (New Business)",
+    "stage": "Proposal",
+    "amount": 10500,
+    "closeDate": "02/24/2027"
+  },
+  {
+    "id": "OPP-3002",
+    "accountId": "ACC-1039",
+    "primaryContactId": "CON-2056",
+    "name": "Duskfield - Premium Support (Expansion)",
+    "stage": "closed lost",
+    "amount": 29500,
+    "closeDate": "2025-08-07"
+  },
+  {
+    "id": "OPP-3003",
+    "accountId": "ACC-1047",
+    "primaryContactId": "CON-2122",
+    "name": "Mistral - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 47000,
+    "closeDate": "2026-03-30"
+  },
+  {
+    "id": "OPP-3004",
+    "accountId": "ACC-1061",
+    "primaryContactId": "CON-2268",
+    "name": "Caldera - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 112500,
+    "closeDate": "2026-10-16"
+  },
+  {
+    "id": "OPP-3005",
+    "accountId": "ACC-1054",
+    "primaryContactId": "CON-2253",
+    "name": "Emberly - Mobile Workforce (Renewal)",
+    "stage": "CLOSED WON",
+    "amount": 43500,
+    "closeDate": "2026-07-30"
+  },
+  {
+    "id": "OPP-3006",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2048",
+    "name": "Northwold - Mobile Workforce (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 71500,
+    "closeDate": "2025-08-26"
+  },
+  {
+    "id": "OPP-3007",
+    "accountId": "ACC-1030",
+    "primaryContactId": null,
+    "name": "Bluefern - Scheduling Platform (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 248500,
+    "closeDate": "2026-02-22"
+  },
+  {
+    "id": "OPP-3008",
+    "accountId": "ACC-1013",
+    "primaryContactId": null,
+    "name": "Larkspur - Implementation Services (New Business)",
+    "stage": "Closed Won",
+    "amount": 107000,
+    "closeDate": "2025-11-16"
+  },
+  {
+    "id": "OPP-3009",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2152",
+    "name": "Galeston - Mobile Workforce (Expansion)",
+    "stage": "Proposal",
+    "amount": 79500,
+    "closeDate": "2027-04-14"
+  },
+  {
+    "id": "OPP-3010",
+    "accountId": "ACC-1036",
+    "primaryContactId": "CON-2004",
+    "name": "Newhollow - API Access (New Business)",
+    "stage": "Proposal",
+    "amount": 28000,
+    "closeDate": "2027-01-30"
+  },
+  {
+    "id": "OPP-3011",
+    "accountId": "ACC-1006",
+    "primaryContactId": "CON-2123",
+    "name": "Kilnworth - Analytics Add-on (New Business)",
+    "stage": "Proposal",
+    "amount": 21000,
+    "closeDate": "2027-04-28"
+  },
+  {
+    "id": "OPP-3012",
+    "accountId": "ACC-1044",
+    "primaryContactId": "CON-2251",
+    "name": "Ravenmoor - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 176500,
+    "closeDate": "2026-01-12"
+  },
+  {
+    "id": "OPP-3013",
+    "accountId": "ACC-1039",
+    "primaryContactId": "CON-2014",
+    "name": "Duskfield - API Access (Renewal)",
+    "stage": "prospecting ",
+    "amount": 27000,
+    "closeDate": "2026-12-31"
+  },
+  {
+    "id": "OPP-3014",
+    "accountId": "ACC-1036",
+    "primaryContactId": "CON-2215",
+    "name": "Newhollow - API Access (Renewal)",
+    "stage": "Proposal",
+    "amount": 10500,
+    "closeDate": "2027-06-13"
+  },
+  {
+    "id": "OPP-3015",
+    "accountId": "ACC-1037",
+    "primaryContactId": "CON-2095",
+    "name": "Elmstead - Premium Support (Renewal)",
+    "stage": "Closed Won",
+    "amount": 28000,
+    "closeDate": "04/16/2026"
+  },
+  {
+    "id": "OPP-3016",
+    "accountId": "ACC-1029",
+    "primaryContactId": "CON-2050",
+    "name": "Marrowgate - Implementation Services (New Business)",
+    "stage": "Closed Won",
+    "amount": 51000,
+    "closeDate": "2025-10-22"
+  },
+  {
+    "id": "OPP-3017",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2171",
+    "name": "Foxhollow - Scheduling Platform (Expansion)",
+    "stage": "Qualification",
+    "amount": 50000,
+    "closeDate": "2027-03-08"
+  },
+  {
+    "id": "OPP-3018",
+    "accountId": "ACC-1046",
+    "primaryContactId": null,
+    "name": "Hollins - Analytics Add-on (New Business)",
+    "stage": "Qualification",
+    "amount": 37500,
+    "closeDate": "2027-04-15"
+  },
+  {
+    "id": "OPP-3019",
+    "accountId": "ACC-1059",
+    "primaryContactId": "CON-2151",
+    "name": "Ivybridge - Implementation Services (New Business)",
+    "stage": "Qualification",
+    "amount": 92000,
+    "closeDate": "2027-06-09"
+  },
+  {
+    "id": "OPP-3020",
+    "accountId": "ACC-1033",
+    "primaryContactId": null,
+    "name": "Highmoor - Mobile Workforce (New Business)",
+    "stage": "On Hold",
+    "amount": 31000,
+    "closeDate": "2027-03-18"
+  },
+  {
+    "id": "OPP-3021",
+    "accountId": "ACC-1043",
+    "primaryContactId": "CON-2139",
+    "name": "Driftwood - Implementation Services (Renewal)",
+    "stage": "Qualification",
+    "amount": 139000,
+    "closeDate": "2026-12-17"
+  },
+  {
+    "id": "OPP-3022",
+    "accountId": "ACC-1021",
+    "primaryContactId": "CON-2009",
+    "name": "Stillwater - API Access (New Business)",
+    "stage": "Negotiation",
+    "amount": 28000,
+    "closeDate": "2027-04-02"
+  },
+  {
+    "id": "OPP-3023",
+    "accountId": "ACC-1030",
+    "primaryContactId": "CON-2135",
+    "name": "Bluefern - Implementation Services (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 54500,
+    "closeDate": "2025-08-08"
+  },
+  {
+    "id": "OPP-3024",
+    "accountId": "ACC-1049",
+    "primaryContactId": null,
+    "name": "Ambervale - Scheduling Platform (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 204000,
+    "closeDate": "2026-01-06"
+  },
+  {
+    "id": "OPP-3025",
+    "accountId": "ACC-1063",
+    "primaryContactId": "CON-2234",
+    "name": "Harborline - Analytics Add-on (Renewal)",
+    "stage": "Negotiation",
+    "amount": 17500,
+    "closeDate": "2027-03-23"
+  },
+  {
+    "id": "OPP-3026",
+    "accountId": "ACC-1023",
+    "primaryContactId": null,
+    "name": "Tessaly - Implementation Services (New Business)",
+    "stage": "Qualification",
+    "amount": 134500,
+    "closeDate": "2027-05-10"
+  },
+  {
+    "id": "OPP-3027",
+    "accountId": "ACC-1030",
+    "primaryContactId": null,
+    "name": "Bluefern - Mobile Workforce (New Business)",
+    "stage": "Prospecting",
+    "amount": 29000,
+    "closeDate": "2027-04-26"
+  },
+  {
+    "id": "OPP-3028",
+    "accountId": "ACC-1045",
+    "primaryContactId": "CON-2238",
+    "name": "Thornbury - Analytics Add-on (Renewal)",
+    "stage": "Qualification",
+    "amount": 59000,
+    "closeDate": "12/17/2026"
+  },
+  {
+    "id": "OPP-3029",
+    "accountId": "ACC-1015",
+    "primaryContactId": "CON-2277",
+    "name": "Moorcroft - Implementation Services (Expansion)",
+    "stage": "Prospecting",
+    "amount": 0,
+    "closeDate": "2027-01-22"
+  },
+  {
+    "id": "OPP-3030",
+    "accountId": "ACC-1006",
+    "primaryContactId": "CON-2123",
+    "name": "Kilnworth - Mobile Workforce (Expansion)",
+    "stage": "Proposal",
+    "amount": 48000,
+    "closeDate": "2027-03-12"
+  },
+  {
+    "id": "OPP-3031",
+    "accountId": "ACC-1036",
+    "primaryContactId": null,
+    "name": "Newhollow - Mobile Workforce (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 38500,
+    "closeDate": "2026-05-26"
+  },
+  {
+    "id": "OPP-3032",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2048",
+    "name": "Northwold - Premium Support (New Business)",
+    "stage": "Prospecting",
+    "amount": 27500,
+    "closeDate": "2027-05-30"
+  },
+  {
+    "id": "OPP-3033",
+    "accountId": "ACC-1052",
+    "primaryContactId": "CON-2187",
+    "name": "Islay - Scheduling Platform (Renewal)",
+    "stage": "Prospecting",
+    "amount": 97500,
+    "closeDate": "2026-12-07"
+  },
+  {
+    "id": "OPP-3034",
+    "accountId": "ACC-1015",
+    "primaryContactId": null,
+    "name": "Moorcroft - Premium Support (Expansion)",
+    "stage": "Closed Won",
+    "amount": 39000,
+    "closeDate": "2026-07-29"
+  },
+  {
+    "id": "OPP-3035",
+    "accountId": "ACC-1042",
+    "primaryContactId": "CON-2061",
+    "name": "Oakhurst - Analytics Add-on (Renewal)",
+    "stage": "Proposal",
+    "amount": 47500,
+    "closeDate": "2027-05-09"
+  },
+  {
+    "id": "OPP-3036",
+    "accountId": "ACC-1028",
+    "primaryContactId": "CON-2101",
+    "name": "Pinehollow - API Access (Expansion)",
+    "stage": "Negotiation",
+    "amount": 13000,
+    "closeDate": "2026-12-12"
+  },
+  {
+    "id": "OPP-3037",
+    "accountId": "ACC-1033",
+    "primaryContactId": "CON-2006",
+    "name": "Highmoor - Mobile Workforce (New Business)",
+    "stage": "Closed Lost",
+    "amount": 22000,
+    "closeDate": "2026-01-17"
+  },
+  {
+    "id": "OPP-3038",
+    "accountId": "ACC-1042",
+    "primaryContactId": "CON-2130",
+    "name": "Oakhurst - API Access (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 7500,
+    "closeDate": "2026-05-18"
+  },
+  {
+    "id": "OPP-3039",
+    "accountId": "ACC-1042",
+    "primaryContactId": null,
+    "name": "Oakhurst - Mobile Workforce (Expansion)",
+    "stage": "Qualification",
+    "amount": 64000,
+    "closeDate": "2027-05-15"
+  },
+  {
+    "id": "OPP-3040",
+    "accountId": "ACC-1002",
+    "primaryContactId": null,
+    "name": "Rookwood - Premium Support (Renewal)",
+    "stage": "Proposal",
+    "amount": 27500,
+    "closeDate": "2027-04-30"
+  },
+  {
+    "id": "OPP-3041",
+    "accountId": "ACC-1012",
+    "primaryContactId": "CON-2250",
+    "name": "Briarcliff - API Access (New Business)",
+    "stage": "Closed-Lost",
+    "amount": 22500,
+    "closeDate": "2025-08-24"
+  },
+  {
+    "id": "OPP-3042",
+    "accountId": "ACC-1028",
+    "primaryContactId": "CON-2101",
+    "name": "Pinehollow - Implementation Services (Expansion)",
+    "stage": "Prospecting",
+    "amount": 25000,
+    "closeDate": "2027-02-25"
+  },
+  {
+    "id": "OPP-3043",
+    "accountId": "ACC-1021",
+    "primaryContactId": "CON-2009",
+    "name": "Stillwater - API Access (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 19500,
+    "closeDate": "2026-09-03"
+  },
+  {
+    "id": "OPP-3044",
+    "accountId": "ACC-1040",
+    "primaryContactId": "CON-2154",
+    "name": "Vantmoor - Analytics Add-on (New Business)",
+    "stage": "Closed Lost",
+    "amount": 41000,
+    "closeDate": "2025-12-29"
+  },
+  {
+    "id": "OPP-3045",
+    "accountId": "ACC-1019",
+    "primaryContactId": "CON-2053",
+    "name": "Pellmar - Analytics Add-on (New Business)",
+    "stage": "Closed Won",
+    "amount": 26000,
+    "closeDate": "2026-10-07"
+  },
+  {
+    "id": "OPP-3046",
+    "accountId": "ACC-1055",
+    "primaryContactId": "CON-2156",
+    "name": "Ironvale - Mobile Workforce (New Business)",
+    "stage": "Qualification",
+    "amount": 48000,
+    "closeDate": "2027-03-16"
+  },
+  {
+    "id": "OPP-3047",
+    "accountId": "ACC-1029",
+    "primaryContactId": null,
+    "name": "Marrowgate - Premium Support (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 38500,
+    "closeDate": "2025-12-24"
+  },
+  {
+    "id": "OPP-3048",
+    "accountId": "ACC-1052",
+    "primaryContactId": "CON-2211",
+    "name": "Islay - Implementation Services (Renewal)",
+    "stage": "Qualification",
+    "amount": 105500,
+    "closeDate": "2026-12-30"
+  },
+  {
+    "id": "OPP-3049",
+    "accountId": "ACC-1051",
+    "primaryContactId": null,
+    "name": "Lanterne - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 26500,
+    "closeDate": "2026-09-05"
+  },
+  {
+    "id": "OPP-3050",
+    "accountId": "ACC-1048",
+    "primaryContactId": "CON-2236",
+    "name": "Ashcombe - Mobile Workforce (Expansion)",
+    "stage": "Closed Won",
+    "amount": 74500,
+    "closeDate": "2026-06-19"
+  },
+  {
+    "id": "OPP-3051",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2235",
+    "name": "Foxhollow - API Access (New Business)",
+    "stage": "NEGOTIATION",
+    "amount": 11500,
+    "closeDate": "2027-02-21"
+  },
+  {
+    "id": "OPP-3052",
+    "accountId": "ACC-1043",
+    "primaryContactId": "CON-2139",
+    "name": "Driftwood - Scheduling Platform (Renewal)",
+    "stage": "Stalled",
+    "amount": 162500,
+    "closeDate": "2027-05-04"
+  },
+  {
+    "id": "OPP-3053",
+    "accountId": "ACC-1048",
+    "primaryContactId": "CON-2042",
+    "name": "Ashcombe - Scheduling Platform (Renewal)",
+    "stage": "Negotiation",
+    "amount": 165500,
+    "closeDate": "04/29/2027"
+  },
+  {
+    "id": "OPP-3054",
+    "accountId": "ACC-1010",
+    "primaryContactId": "CON-2039",
+    "name": "Wrenfield - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 189500,
+    "closeDate": "2025-12-10"
+  },
+  {
+    "id": "OPP-3055",
+    "accountId": "ACC-1031",
+    "primaryContactId": "CON-2027",
+    "name": "Upland - Analytics Add-on (Expansion)",
+    "stage": "Proposal",
+    "amount": 29000,
+    "closeDate": "2027-01-10"
+  },
+  {
+    "id": "OPP-3056",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2248",
+    "name": "Northwold - Implementation Services (Expansion)",
+    "stage": "Qualification",
+    "amount": -54000,
+    "closeDate": "2027-06-23"
+  },
+  {
+    "id": "OPP-3057",
+    "accountId": "ACC-1024",
+    "primaryContactId": "CON-2045",
+    "name": "Halvorsen - Scheduling Platform (New Business)",
+    "stage": "Negotiation",
+    "amount": 217500,
+    "closeDate": "2027-04-24"
+  },
+  {
+    "id": "OPP-3058",
+    "accountId": "ACC-1034",
+    "primaryContactId": null,
+    "name": "Juniper Row - API Access (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 28500,
+    "closeDate": "2025-08-25"
+  },
+  {
+    "id": "OPP-3059",
+    "accountId": "ACC-1042",
+    "primaryContactId": "CON-2124",
+    "name": "Oakhurst - API Access (Expansion)",
+    "stage": "Prospecting",
+    "amount": 7500,
+    "closeDate": "2027-06-18"
+  },
+  {
+    "id": "OPP-3060",
+    "accountId": "ACC-1048",
+    "primaryContactId": "CON-2236",
+    "name": "Ashcombe - API Access (Expansion)",
+    "stage": "Closed-Won",
+    "amount": 20000,
+    "closeDate": "2025-08-03T00:00:00.000Z"
+  },
+  {
+    "id": "OPP-3061",
+    "accountId": "ACC-1018",
+    "primaryContactId": "CON-2110",
+    "name": "Quillstone - Analytics Add-on (Expansion)",
+    "stage": "Proposal",
+    "amount": 32000,
+    "closeDate": "2027-06-26"
+  },
+  {
+    "id": "OPP-3062",
+    "accountId": "ACC-1035",
+    "primaryContactId": "CON-2097",
+    "name": "Westerly - Premium Support (New Business)",
+    "stage": "Prospecting",
+    "amount": 0,
+    "closeDate": "2027-06-17"
+  },
+  {
+    "id": "OPP-3063",
+    "accountId": "ACC-1050",
+    "primaryContactId": "CON-2013",
+    "name": "Jadeport - Mobile Workforce (Renewal)",
+    "stage": "Closed Lost",
+    "amount": "$72,500.00",
+    "closeDate": "2026-03-08"
+  },
+  {
+    "id": "OPP-3064",
+    "accountId": "ACC-1011",
+    "primaryContactId": "CON-2184",
+    "name": "Graywick - Scheduling Platform (New Business)",
+    "stage": "Negotiation",
+    "amount": 244000,
+    "closeDate": "2027-01-16"
+  },
+  {
+    "id": "OPP-3065",
+    "accountId": "ACC-1006",
+    "primaryContactId": "CON-2123",
+    "name": "Kilnworth - Premium Support (New Business)",
+    "stage": "Closed Won",
+    "amount": 31500,
+    "closeDate": "2025-07-15"
+  },
+  {
+    "id": "OPP-3066",
+    "accountId": "ACC-1058",
+    "primaryContactId": "CON-2051",
+    "name": "Deepwell - Scheduling Platform (New Business)",
+    "stage": "Closed Lost",
+    "amount": 205500,
+    "closeDate": "2025-08-19"
+  },
+  {
+    "id": "OPP-3067",
+    "accountId": "ACC-1035",
+    "primaryContactId": "CON-2097",
+    "name": "Westerly - Mobile Workforce (New Business)",
+    "stage": "Negotiation",
+    "amount": 74000,
+    "closeDate": "2026-12-24"
+  },
+  {
+    "id": "OPP-3068",
+    "accountId": "ACC-1019",
+    "primaryContactId": "CON-2053",
+    "name": "Pellmar - API Access (New Business)",
+    "stage": "Closed Lost",
+    "amount": 13000,
+    "closeDate": "08/11/2025"
+  },
+  {
+    "id": "OPP-3069",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2235",
+    "name": "Foxhollow - Mobile Workforce (Expansion)",
+    "stage": "Closed Won",
+    "amount": 33000,
+    "closeDate": "2026-08-28"
+  },
+  {
+    "id": "OPP-3070",
+    "accountId": "ACC-1002",
+    "primaryContactId": "CON-2169",
+    "name": "Rookwood - Mobile Workforce (Renewal)",
+    "stage": "Qualification",
+    "amount": 24000,
+    "closeDate": "2027-04-16"
+  },
+  {
+    "id": "OPP-3071",
+    "accountId": "ACC-1030",
+    "primaryContactId": "CON-2134",
+    "name": "Bluefern - API Access (New Business)",
+    "stage": "Qualification",
+    "amount": 27500,
+    "closeDate": "2027-06-22"
+  },
+  {
+    "id": "OPP-3072",
+    "accountId": "ACC-1045",
+    "primaryContactId": null,
+    "name": "Thornbury - Scheduling Platform (Renewal)",
+    "stage": "Closed Won",
+    "amount": 121000,
+    "closeDate": "2026-09-03"
+  },
+  {
+    "id": "OPP-3073",
+    "accountId": "ACC-1024",
+    "primaryContactId": "CON-2030",
+    "name": "Halvorsen - Mobile Workforce (New Business)",
+    "stage": "Closed Lost",
+    "amount": 79500,
+    "closeDate": "2025-09-17"
+  },
+  {
+    "id": "OPP-3074",
+    "accountId": "ACC-1039",
+    "primaryContactId": "CON-2043",
+    "name": "Duskfield - Premium Support (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 10500,
+    "closeDate": "2026-03-13"
+  },
+  {
+    "id": "OPP-3075",
+    "accountId": "ACC-1019",
+    "primaryContactId": null,
+    "name": "Pellmar - Premium Support (New Business)",
+    "stage": "Proposal",
+    "amount": 30500,
+    "closeDate": "02/02/2027"
+  },
+  {
+    "id": "OPP-3076",
+    "accountId": "ACC-1004",
+    "primaryContactId": "CON-2010",
+    "name": "Corvane - API Access (Renewal)",
+    "stage": "Qualification",
+    "amount": 8500,
+    "closeDate": "2027-03-03"
+  },
+  {
+    "id": "OPP-3077",
+    "accountId": "ACC-1039",
+    "primaryContactId": "CON-2043",
+    "name": "Duskfield - Implementation Services (Expansion)",
+    "stage": "Proposal",
+    "amount": -50000,
+    "closeDate": "2027-03-09"
+  },
+  {
+    "id": "OPP-3078",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2059",
+    "name": "Northwold - Mobile Workforce (Expansion)",
+    "stage": "Qualification",
+    "amount": 39000,
+    "closeDate": "2027-02-10"
+  },
+  {
+    "id": "OPP-3079",
+    "accountId": "ACC-1042",
+    "primaryContactId": "CON-2095",
+    "name": "Oakhurst - Implementation Services (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 74000,
+    "closeDate": "2025-07-20"
+  },
+  {
+    "id": "OPP-3080",
+    "accountId": "ACC-1031",
+    "primaryContactId": "CON-2087",
+    "name": "Upland - Mobile Workforce (Expansion) ",
+    "stage": "Negotiation",
+    "amount": 28500,
+    "closeDate": "2027-06-23"
+  },
+  {
+    "id": "OPP-3081",
+    "accountId": "ACC-1008",
+    "primaryContactId": "CON-2204",
+    "name": "Frostwick - Premium Support (Renewal) ",
+    "stage": "Qualification",
+    "amount": 34000,
+    "closeDate": "2027-06-21"
+  },
+  {
+    "id": "OPP-3082",
+    "accountId": "ACC-1060",
+    "primaryContactId": "CON-2174",
+    "name": "Birchmont - Implementation Services (New Business)",
+    "stage": "Closed Won",
+    "amount": 101000,
+    "closeDate": "2026-03-01"
+  },
+  {
+    "id": "OPP-3083",
+    "accountId": "ACC-1019",
+    "primaryContactId": "CON-2223",
+    "name": "Pellmar - Mobile Workforce (New Business)",
+    "stage": "Qualification",
+    "amount": 73000,
+    "closeDate": "2026-12-01"
+  },
+  {
+    "id": "OPP-3084",
+    "accountId": "ACC-1054",
+    "primaryContactId": "CON-2109",
+    "name": "Emberly - Analytics Add-on (Expansion)",
+    "stage": "Closed Won",
+    "amount": 32500,
+    "closeDate": "2026-06-12"
+  },
+  {
+    "id": "OPP-3085",
+    "accountId": "ACC-1044",
+    "primaryContactId": "CON-2166",
+    "name": "Ravenmoor - Scheduling Platform (New Business)",
+    "stage": "PROSPECTING",
+    "amount": 41500,
+    "closeDate": "2027-01-21"
+  },
+  {
+    "id": "OPP-3086",
+    "accountId": "ACC-1031",
+    "primaryContactId": "CON-2027",
+    "name": "Upland - Analytics Add-on (New Business)",
+    "stage": "Closed Lost",
+    "amount": 13000,
+    "closeDate": "2026-04-04"
+  },
+  {
+    "id": "OPP-3087",
+    "accountId": "ACC-1035",
+    "primaryContactId": "CON-2097",
+    "name": "Westerly - Implementation Services (New Business)",
+    "stage": "Qualification",
+    "amount": 50000,
+    "closeDate": "2026-12-04"
+  },
+  {
+    "id": "OPP-3088",
+    "accountId": "ACC-1039",
+    "primaryContactId": null,
+    "name": "Duskfield - Analytics Add-on (New Business)",
+    "stage": "Qualification",
+    "amount": 36500,
+    "closeDate": "2027-02-27"
+  },
+  {
+    "id": "OPP-3089",
+    "accountId": "ACC-1023",
+    "primaryContactId": "CON-2219",
+    "name": "Tessaly - Mobile Workforce (Expansion)",
+    "stage": "Prospecting",
+    "amount": 52000,
+    "closeDate": "2026-12-14"
+  },
+  {
+    "id": "OPP-3090",
+    "accountId": "ACC-1037",
+    "primaryContactId": "CON-2095",
+    "name": "Elmstead - Analytics Add-on (Renewal)",
+    "stage": "Closed Won",
+    "amount": 59500,
+    "closeDate": "2026-10-03"
+  },
+  {
+    "id": "OPP-3091",
+    "accountId": "ACC-1006",
+    "primaryContactId": "CON-2189",
+    "name": "Kilnworth - Implementation Services (New Business)",
+    "stage": "Prospecting",
+    "amount": 31000,
+    "closeDate": "2027-03-28"
+  },
+  {
+    "id": "OPP-3092",
+    "accountId": "ACC-1023",
+    "primaryContactId": "CON-2113",
+    "name": "Tessaly - Mobile Workforce (New Business)",
+    "stage": "Prospecting",
+    "amount": 62000,
+    "closeDate": "2027-04-21"
+  },
+  {
+    "id": "OPP-3093",
+    "accountId": "ACC-1020",
+    "primaryContactId": "CON-2242",
+    "name": "Cobalt Run - Premium Support (New Business)",
+    "stage": "Qualification",
+    "amount": 22000,
+    "closeDate": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "id": "OPP-3094",
+    "accountId": "ACC-1031",
+    "primaryContactId": "CON-2133",
+    "name": "Upland - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 96000,
+    "closeDate": "2026-07-02"
+  },
+  {
+    "id": "OPP-3095",
+    "accountId": "ACC-1027",
+    "primaryContactId": null,
+    "name": "Orrin - Implementation Services (New Business)",
+    "stage": "Prospecting",
+    "amount": 114000,
+    "closeDate": "2027-02-27"
+  },
+  {
+    "id": "OPP-3096",
+    "accountId": "ACC-1026",
+    "primaryContactId": "CON-2237",
+    "name": "Tamberly - Mobile Workforce (Expansion)",
+    "stage": "Qualification",
+    "amount": 87000,
+    "closeDate": "2027-03-09"
+  },
+  {
+    "id": "OPP-3097",
+    "accountId": "ACC-1026",
+    "primaryContactId": "CON-2146",
+    "name": "Tamberly - Premium Support (Expansion)",
+    "stage": "Prospecting",
+    "amount": 14000,
+    "closeDate": "2027-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "OPP-3098",
+    "accountId": "ACC-1008",
+    "primaryContactId": "CON-2105",
+    "name": "Frostwick - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 133500,
+    "closeDate": "2025-12-10"
+  },
+  {
+    "id": "OPP-3099",
+    "accountId": "ACC-1036",
+    "primaryContactId": "CON-2228",
+    "name": "Newhollow - Analytics Add-on (Renewal)",
+    "stage": "Closed Won",
+    "amount": 28000,
+    "closeDate": "2025-11-02"
+  },
+  {
+    "id": "OPP-3100",
+    "accountId": "ACC-1032",
+    "primaryContactId": "CON-2199",
+    "name": "Verity - API Access (Expansion)",
+    "stage": "Proposal",
+    "amount": 11000,
+    "closeDate": "2027-04-21"
+  },
+  {
+    "id": "OPP-3101",
+    "accountId": "ACC-1040",
+    "primaryContactId": "CON-2154",
+    "name": "Vantmoor - Implementation Services (New Business)",
+    "stage": "Prospecting",
+    "amount": 96000,
+    "closeDate": "2026-12-31"
+  },
+  {
+    "id": "OPP-3102",
+    "accountId": "ACC-1015",
+    "primaryContactId": "CON-2217",
+    "name": "Moorcroft - API Access (New Business)",
+    "stage": "Closed Won",
+    "amount": 19000,
+    "closeDate": "2026-05-18"
+  },
+  {
+    "id": "OPP-3103",
+    "accountId": "ACC-1077",
+    "primaryContactId": "CON-2073",
+    "name": "Juniper Row - API Access (New Business)",
+    "stage": "Qualification",
+    "amount": 7000,
+    "closeDate": "2026-12-02"
+  },
+  {
+    "id": "OPP-3104",
+    "accountId": "ACC-1034",
+    "primaryContactId": "CON-2089",
+    "name": "Juniper Row - Analytics Add-on (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 17500,
+    "closeDate": "2026-06-14"
+  },
+  {
+    "id": "OPP-3105",
+    "accountId": "ACC-1047",
+    "primaryContactId": null,
+    "name": "Mistral - Mobile Workforce (New Business)",
+    "stage": "Prospecting",
+    "amount": 89000,
+    "closeDate": "03/21/2027"
+  },
+  {
+    "id": "OPP-3106",
+    "accountId": "ACC-1015",
+    "primaryContactId": "CON-2035",
+    "name": "Moorcroft - Analytics Add-on (Expansion)",
+    "stage": "Negotiation",
+    "amount": 56000,
+    "closeDate": "2027-04-09"
+  },
+  {
+    "id": "OPP-3107",
+    "accountId": "ACC-1011",
+    "primaryContactId": "CON-2071",
+    "name": "Graywick - Analytics Add-on (New Business)",
+    "stage": "closed won",
+    "amount": 37500,
+    "closeDate": "2026-09-05"
+  },
+  {
+    "id": "OPP-3108",
+    "accountId": "ACC-1015",
+    "primaryContactId": null,
+    "name": "Moorcroft - Implementation Services (New Business)",
+    "stage": "Prospecting",
+    "amount": 39500,
+    "closeDate": "2026-12-13"
+  },
+  {
+    "id": "OPP-3109",
+    "accountId": "ACC-1099",
+    "primaryContactId": "CON-2079",
+    "name": "Marrowgate - Scheduling Platform (New Business)",
+    "stage": "Proposal",
+    "amount": 215500,
+    "closeDate": "2027-01-21"
+  },
+  {
+    "id": "OPP-3110",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2171",
+    "name": "Foxhollow - API Access (Expansion)",
+    "stage": "Negotiation",
+    "amount": 6000,
+    "closeDate": "2027-06-18"
+  },
+  {
+    "id": "OPP-3111",
+    "accountId": "ACC-1057",
+    "primaryContactId": "CON-2020",
+    "name": "Yarrowfield - Scheduling Platform (Renewal)",
+    "stage": "Qualification",
+    "amount": 223000,
+    "closeDate": "2027-03-18"
+  },
+  {
+    "id": "OPP-3112",
+    "accountId": "ACC-1005",
+    "primaryContactId": null,
+    "name": "Saltmarsh - Mobile Workforce (New Business)",
+    "stage": "Closed Lost",
+    "amount": 50500,
+    "closeDate": "2026-02-25"
+  },
+  {
+    "id": "OPP-3113",
+    "accountId": "ACC-1014",
+    "primaryContactId": "CON-2241",
+    "name": "Harborline - Mobile Workforce (Renewal)",
+    "stage": "Closed Won",
+    "amount": 83500,
+    "closeDate": "2026-03-28"
+  },
+  {
+    "id": "OPP-3114",
+    "accountId": "ACC-1027",
+    "primaryContactId": "CON-2194",
+    "name": "Orrin - Premium Support (New Business)",
+    "stage": "Closed Lost",
+    "amount": 33000,
+    "closeDate": "2026-01-23"
+  },
+  {
+    "id": "OPP-3115",
+    "accountId": "ACC-1051",
+    "primaryContactId": "CON-2197",
+    "name": "Lanterne - Mobile Workforce (New Business)",
+    "stage": "Closed Won",
+    "amount": 18500,
+    "closeDate": "2025-08-14"
+  },
+  {
+    "id": "OPP-3116",
+    "accountId": "ACC-1041",
+    "primaryContactId": "CON-2210",
+    "name": "Brackwater - Implementation Services (New Business)",
+    "stage": "closed_lost",
+    "amount": 20500,
+    "closeDate": "2026-05-27"
+  },
+  {
+    "id": "OPP-3117",
+    "accountId": "ACC-1024",
+    "primaryContactId": "CON-2045",
+    "name": "Halvorsen - Scheduling Platform (New Business)",
+    "stage": "Closed Lost",
+    "amount": 124000,
+    "closeDate": "2026-07-17"
+  },
+  {
+    "id": "OPP-3118",
+    "accountId": "ACC-1051",
+    "primaryContactId": "CON-2085",
+    "name": "Lanterne - API Access (New Business)",
+    "stage": "Closed Won",
+    "amount": 13500,
+    "closeDate": "2025-12-28"
+  },
+  {
+    "id": "OPP-3119",
+    "accountId": "ACC-1037",
+    "primaryContactId": "CON-2999",
+    "name": "Elmstead - Analytics Add-on (New Business)",
+    "stage": "Closed Won",
+    "amount": 30000,
+    "closeDate": "2025-08-19"
+  },
+  {
+    "id": "OPP-3120",
+    "accountId": "ACC-1005",
+    "primaryContactId": "CON-2153",
+    "name": "Saltmarsh - Scheduling Platform (Expansion)",
+    "stage": "Prospecting",
+    "amount": 141000,
+    "closeDate": "2027-03-30"
+  },
+  {
+    "id": "OPP-3121",
+    "accountId": "ACC-1013",
+    "primaryContactId": "CON-2178",
+    "name": "Larkspur - Premium Support (New Business)",
+    "stage": "Proposal",
+    "amount": 14500,
+    "closeDate": "2026-12-07"
+  },
+  {
+    "id": "OPP-3122",
+    "accountId": "ACC-1039",
+    "primaryContactId": null,
+    "name": "Duskfield - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 98500,
+    "closeDate": "2026-02-17"
+  },
+  {
+    "id": "OPP-3123",
+    "accountId": "ACC-1027",
+    "primaryContactId": "CON-2015",
+    "name": "Orrin - Implementation Services (Expansion)",
+    "stage": "Qualification",
+    "amount": 73000,
+    "closeDate": "2027-06-10"
+  },
+  {
+    "id": "OPP-3124",
+    "accountId": "ACC-1050",
+    "primaryContactId": "CON-2162",
+    "name": "Jadeport - Mobile Workforce (New Business)",
+    "stage": "proposal",
+    "amount": 37500,
+    "closeDate": "2027-01-13"
+  },
+  {
+    "id": "OPP-3125",
+    "accountId": "ACC-1002",
+    "primaryContactId": "CON-2168",
+    "name": "Rookwood - Premium Support (Expansion)",
+    "stage": "Closed Won",
+    "amount": 10000,
+    "closeDate": "2026-09-27"
+  },
+  {
+    "id": "OPP-3126",
+    "accountId": "ACC-1028",
+    "primaryContactId": "CON-2046",
+    "name": "Pinehollow - API Access (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 6500,
+    "closeDate": "2025-12-18"
+  },
+  {
+    "id": "OPP-3127",
+    "accountId": "ACC-1030",
+    "primaryContactId": null,
+    "name": "Bluefern - Implementation Services (New Business)",
+    "stage": " Proposal",
+    "amount": 117500,
+    "closeDate": "2027-06-17"
+  },
+  {
+    "id": "OPP-3128",
+    "accountId": "ACC-1040",
+    "primaryContactId": "CON-2233",
+    "name": "Vantmoor - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 111500,
+    "closeDate": "2025-08-25"
+  },
+  {
+    "id": "OPP-3129",
+    "accountId": "ACC-1014",
+    "primaryContactId": "CON-2034",
+    "name": "Harborline - Premium Support (Expansion)",
+    "stage": "Qualification",
+    "amount": 31000,
+    "closeDate": "2027-03-03"
+  },
+  {
+    "id": "OPP-3130",
+    "accountId": "ACC-1044",
+    "primaryContactId": "CON-2055",
+    "name": "Ravenmoor - Implementation Services (New Business)",
+    "stage": "Closed Won",
+    "amount": 93500,
+    "closeDate": "2025-07-05"
+  },
+  {
+    "id": "OPP-3131",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2047",
+    "name": "Galeston - Mobile Workforce (Expansion)",
+    "stage": "Negotiation",
+    "amount": 62000,
+    "closeDate": "2027-05-30"
+  },
+  {
+    "id": "OPP-3132",
+    "accountId": "ACC-1034",
+    "primaryContactId": null,
+    "name": "Juniper Row - Analytics Add-on (Expansion)",
+    "stage": "closed_won",
+    "amount": 51000,
+    "closeDate": "2026-05-22"
+  },
+  {
+    "id": "OPP-3133",
+    "accountId": "ACC-1057",
+    "primaryContactId": "CON-2020",
+    "name": "Yarrowfield - Mobile Workforce (New Business)",
+    "stage": "Qualification",
+    "amount": 32500,
+    "closeDate": "2027-02-06"
+  },
+  {
+    "id": "OPP-3134",
+    "accountId": "ACC-1010",
+    "primaryContactId": null,
+    "name": "Wrenfield - Scheduling Platform (Expansion)",
+    "stage": "Proposal",
+    "amount": "207500",
+    "closeDate": "2027-04-04"
+  },
+  {
+    "id": "OPP-3135",
+    "accountId": "ACC-1064",
+    "primaryContactId": "CON-2211",
+    "name": "Islay - Analytics Add-on (New Business)",
+    "stage": "Closed Won",
+    "amount": 22000,
+    "closeDate": "2026-10-01"
+  },
+  {
+    "id": "OPP-3136",
+    "accountId": "ACC-1052",
+    "primaryContactId": "CON-2164",
+    "name": "Islay - Premium Support (Renewal)",
+    "stage": "Prospecting",
+    "amount": 10000,
+    "closeDate": "2026-12-03"
+  },
+  {
+    "id": "OPP-3137",
+    "accountId": "ACC-1007",
+    "primaryContactId": "CON-2054",
+    "name": "Kingsmere - Scheduling Platform (New Business)",
+    "stage": "Closed Won",
+    "amount": 116000,
+    "closeDate": "2026-11-13"
+  },
+  {
+    "id": "OPP-3138",
+    "accountId": "ACC-1020",
+    "primaryContactId": "CON-2278",
+    "name": "Cobalt Run - API Access (Expansion)",
+    "stage": "Negotiation",
+    "amount": 17500,
+    "closeDate": "2027-01-15"
+  },
+  {
+    "id": "OPP-3139",
+    "accountId": "ACC-1055",
+    "primaryContactId": "CON-2156",
+    "name": "Ironvale - Scheduling Platform (New Business)",
+    "stage": "Qualification",
+    "amount": 236500,
+    "closeDate": "2027-05-19"
+  },
+  {
+    "id": "OPP-3140",
+    "accountId": "ACC-1036",
+    "primaryContactId": "CON-2215",
+    "name": "Newhollow - API Access (Expansion)",
+    "stage": "Closed Won",
+    "amount": 13000,
+    "closeDate": "2025-12-14"
+  },
+  {
+    "id": "OPP-3141",
+    "accountId": "ACC-1034",
+    "primaryContactId": "CON-2089",
+    "name": "Juniper Row - Mobile Workforce (Expansion)",
+    "stage": "Qualification",
+    "amount": 74500,
+    "closeDate": "2027-03-25"
+  },
+  {
+    "id": "OPP-3142",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2248",
+    "name": "Northwold - Implementation Services (Expansion)",
+    "stage": "Closed Won",
+    "amount": 65500,
+    "closeDate": "2025-08-20"
+  },
+  {
+    "id": "OPP-3143",
+    "accountId": "ACC-1010",
+    "primaryContactId": "CON-2120",
+    "name": "Wrenfield - Implementation Services (Renewal)",
+    "stage": "Qualification",
+    "amount": 61500,
+    "closeDate": "2027-05-16"
+  },
+  {
+    "id": "OPP-3144",
+    "accountId": "ACC-1002",
+    "primaryContactId": null,
+    "name": "Rookwood - Implementation Services (New Business)",
+    "stage": "Proposal",
+    "amount": "$82,000.00",
+    "closeDate": "2027-05-07"
+  },
+  {
+    "id": "OPP-3145",
+    "accountId": "ACC-1001",
+    "primaryContactId": "CON-2016",
+    "name": "Quarrystone - API Access (Renewal)",
+    "stage": "Closed Lost",
+    "amount": 25000,
+    "closeDate": "2026-10-03"
+  },
+  {
+    "id": "OPP-3146",
+    "accountId": "ACC-1007",
+    "primaryContactId": "CON-2125",
+    "name": "Kingsmere - Premium Support (New Business)",
+    "stage": "Proposal",
+    "amount": 30000,
+    "closeDate": "2027-06-11"
+  },
+  {
+    "id": "OPP-3147",
+    "accountId": "ACC-1018",
+    "primaryContactId": "CON-2083",
+    "name": "Quillstone - Premium Support (Expansion)",
+    "stage": "Closed Won",
+    "amount": 17500,
+    "closeDate": "2025-08-06"
+  },
+  {
+    "id": "OPP-3148",
+    "accountId": "ACC-1023",
+    "primaryContactId": "CON-2283",
+    "name": "Tessaly - Premium Support (New Business)",
+    "stage": "Closed Won",
+    "amount": 15000,
+    "closeDate": "2026-05-03"
+  },
+  {
+    "id": "OPP-3149",
+    "accountId": "ACC-1023",
+    "primaryContactId": "CON-2142",
+    "name": "Tessaly - Scheduling Platform (Expansion)",
+    "stage": "Proposal",
+    "amount": 60500,
+    "closeDate": "2027-02-23"
+  },
+  {
+    "id": "OPP-3150",
+    "accountId": "ACC-1029",
+    "primaryContactId": null,
+    "name": "Marrowgate - API Access (New Business)",
+    "stage": "Closed Lost",
+    "amount": 26000,
+    "closeDate": "2026-04-19"
+  },
+  {
+    "id": "OPP-3151",
+    "accountId": "ACC-1012",
+    "primaryContactId": null,
+    "name": "Briarcliff - Analytics Add-on (New Business)",
+    "stage": "Prospecting",
+    "amount": 26000,
+    "closeDate": "2027-02-07"
+  },
+  {
+    "id": "OPP-3152",
+    "accountId": "ACC-1026",
+    "primaryContactId": "CON-2090",
+    "name": "Tamberly - Analytics Add-on (New Business)",
+    "stage": "Qualification",
+    "amount": "$42,500.00",
+    "closeDate": "2027-01-18"
+  },
+  {
+    "id": "OPP-3153",
+    "accountId": "ACC-1043",
+    "primaryContactId": "CON-2139",
+    "name": "  ",
+    "stage": "Closed Lost",
+    "amount": 19000,
+    "closeDate": "2026-07-23"
+  },
+  {
+    "id": "OPP-3154",
+    "accountId": "ACC-1034",
+    "primaryContactId": "CON-2239",
+    "name": "Juniper Row - API Access (New Business)",
+    "stage": "Qualification",
+    "amount": 25500,
+    "closeDate": "2027-02-06"
+  },
+  {
+    "id": "OPP-3155",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2113",
+    "name": "Galeston - Mobile Workforce (Renewal)",
+    "stage": "Qualification",
+    "amount": 72500,
+    "closeDate": "2027-05-26"
+  },
+  {
+    "id": "OPP-3156",
+    "accountId": "ACC-1002",
+    "primaryContactId": "CON-2167",
+    "name": "Rookwood - Analytics Add-on (Renewal)",
+    "stage": "Closed Lost",
+    "amount": null,
+    "closeDate": "2025-09-29"
+  },
+  {
+    "id": "OPP-3157",
+    "accountId": "ACC-1027",
+    "primaryContactId": "CON-2015",
+    "name": "Orrin - Analytics Add-on (Renewal)",
+    "stage": "Proposal",
+    "amount": "34000",
+    "closeDate": "2027-01-19"
+  },
+  {
+    "id": "OPP-3158",
+    "accountId": "ACC-1011",
+    "primaryContactId": "CON-2043",
+    "name": "Graywick - API Access (New Business)",
+    "stage": "Negotiation",
+    "amount": 9000,
+    "closeDate": "2027-04-18"
+  },
+  {
+    "id": "OPP-3159",
+    "accountId": "ACC-1013",
+    "primaryContactId": "CON-2106",
+    "name": "Larkspur - Mobile Workforce (New Business)",
+    "stage": "Qualification",
+    "amount": 33000
+  },
+  {
+    "id": "OPP-3160",
+    "accountId": "ACC-1004",
+    "primaryContactId": "CON-2010",
+    "name": "Corvane - Analytics Add-on (Renewal)",
+    "stage": "Negotiation",
+    "amount": -59500,
+    "closeDate": "2027-02-20"
+  },
+  {
+    "id": "OPP-3161",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2235",
+    "name": "Foxhollow - Mobile Workforce (Expansion)",
+    "stage": "Proposal",
+    "amount": 61500,
+    "closeDate": "2027-01-12"
+  },
+  {
+    "id": "OPP-3162",
+    "accountId": "ACC-1038",
+    "primaryContactId": null,
+    "name": "Glenmora - Premium Support (New Business)",
+    "stage": "Closed Lost",
+    "amount": 35500,
+    "closeDate": "2026-07-23"
+  },
+  {
+    "id": "OPP-3163",
+    "accountId": "ACC-1012",
+    "primaryContactId": "CON-2008",
+    "name": "Briarcliff - Mobile Workforce (New Business)",
+    "stage": "Qualification",
+    "amount": 58500,
+    "closeDate": "2027-02-21"
+  },
+  {
+    "id": "OPP-3164",
+    "accountId": "ACC-1025",
+    "primaryContactId": "CON-2059",
+    "name": "Northwold - Mobile Workforce (Expansion)",
+    "stage": "Negotiation",
+    "amount": 35000,
+    "closeDate": "2027-06-20"
+  },
+  {
+    "id": "OPP-3165",
+    "accountId": "ACC-0042",
+    "primaryContactId": "CON-2278",
+    "name": "Cobalt Run - API Access (Renewal)",
+    "stage": "Negotiation",
+    "amount": 15500,
+    "closeDate": "2027-01-09"
+  },
+  {
+    "id": "OPP-3166",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2007",
+    "name": "Galeston - Mobile Workforce (Expansion) ",
+    "stage": "Closed Lost",
+    "amount": 30500,
+    "closeDate": "2025-11-27"
+  },
+  {
+    "id": "OPP-3167",
+    "accountId": "ACC-1062",
+    "primaryContactId": "CON-2264",
+    "name": "Fallowmere - Mobile Workforce (New Business)",
+    "stage": "Closed Won",
+    "amount": 74500,
+    "closeDate": "2025-10-13"
+  },
+  {
+    "id": "OPP-3168",
+    "accountId": "ACC-1018",
+    "primaryContactId": "CON-2002",
+    "name": "Quillstone - Premium Support (Renewal)",
+    "stage": "Qualification",
+    "amount": 37500,
+    "closeDate": "2027-02-14"
+  },
+  {
+    "id": "OPP-3169",
+    "accountId": "ACC-1015",
+    "primaryContactId": "CON-2116",
+    "name": "Moorcroft - Premium Support (New Business)",
+    "stage": "Negotiation",
+    "amount": 28000,
+    "closeDate": "2027-05-21"
+  },
+  {
+    "id": "OPP-3170",
+    "accountId": "ACC-1003",
+    "primaryContactId": "CON-2171",
+    "name": "Foxhollow - Implementation Services (Renewal)",
+    "stage": "Qualification",
+    "amount": 24500,
+    "closeDate": "2027-05-17"
+  },
+  {
+    "id": "OPP-3171",
+    "accountId": "ACC-1031",
+    "primaryContactId": "CON-2176",
+    "name": "Upland - Scheduling Platform (Expansion)",
+    "stage": "Qualification",
+    "amount": "$47,000.00",
+    "closeDate": "2027-01-09"
+  },
+  {
+    "id": "OPP-3172",
+    "accountId": "ACC-1045",
+    "primaryContactId": "CON-2083",
+    "name": "Thornbury - Premium Support (Renewal)",
+    "stage": "Prospecting",
+    "amount": 28500,
+    "closeDate": "2027-02-17"
+  },
+  {
+    "id": "OPP-3173",
+    "accountId": "ACC-1033",
+    "primaryContactId": "CON-2096",
+    "name": "Highmoor - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 143500,
+    "closeDate": "2026-02-11"
+  },
+  {
+    "id": "OPP-3174",
+    "accountId": "ACC-1052",
+    "primaryContactId": "CON-2158",
+    "name": "Islay - Implementation Services (Renewal)",
+    "stage": "Proposal",
+    "amount": 100000,
+    "closeDate": "2027-06-07"
+  },
+  {
+    "id": "OPP-3175",
+    "accountId": "ACC-1058",
+    "primaryContactId": "CON-2098",
+    "name": "Deepwell - API Access (New Business)",
+    "stage": "Qualification",
+    "amount": 21000,
+    "closeDate": "2027-04-27"
+  },
+  {
+    "id": "OPP-3176",
+    "accountId": "ACC-1021",
+    "primaryContactId": null,
+    "name": "Stillwater - Premium Support (Renewal)",
+    "stage": "Closed Won",
+    "amount": 12000,
+    "closeDate": "2026-07-18"
+  },
+  {
+    "id": "OPP-3177",
+    "accountId": "ACC-1055",
+    "primaryContactId": "CON-2049",
+    "name": "Ironvale - Mobile Workforce (New Business)",
+    "stage": "Closed Lost",
+    "amount": 47000,
+    "closeDate": "2025-11-30"
+  },
+  {
+    "id": "OPP-3178",
+    "accountId": "ACC-1058",
+    "primaryContactId": "CON-2057",
+    "name": "Deepwell - Analytics Add-on (Expansion)",
+    "stage": "Negotiation",
+    "amount": 36000,
+    "closeDate": "2027-04-04"
+  },
+  {
+    "id": "OPP-3179",
+    "accountId": "ACC-1054",
+    "primaryContactId": "CON-2109",
+    "name": "Emberly - Scheduling Platform (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 125500,
+    "closeDate": "2026-10-08"
+  },
+  {
+    "id": "OPP-3180",
+    "accountId": "ACC-1049",
+    "primaryContactId": null,
+    "name": "Ambervale - Analytics Add-on (New Business)",
+    "stage": "Closed Won",
+    "amount": 57500,
+    "closeDate": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "OPP-3181",
+    "accountId": "ACC-1053",
+    "primaryContactId": null,
+    "name": "Zephyrine - Scheduling Platform (New Business)",
+    "stage": "Negotiation",
+    "amount": 217000,
+    "closeDate": "2027-05-26"
+  },
+  {
+    "id": "OPP-3182",
+    "accountId": "ACC-1026",
+    "primaryContactId": null,
+    "name": "Tamberly - Premium Support (Expansion)",
+    "stage": "Negotiation",
+    "amount": 18500,
+    "closeDate": "03/19/2027"
+  },
+  {
+    "id": "OPP-3183",
+    "accountId": "ACC-1062",
+    "primaryContactId": "CON-2259",
+    "name": "Fallowmere - Premium Support (New Business)",
+    "stage": "Closed Lost",
+    "amount": 8500,
+    "closeDate": "2026-09-07"
+  },
+  {
+    "id": "OPP-3184",
+    "accountId": "ACC-1017",
+    "primaryContactId": "CON-2213",
+    "name": "Umberline - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 106500,
+    "closeDate": "2026-01-02"
+  },
+  {
+    "id": "OPP-3185",
+    "accountId": "ACC-1005",
+    "primaryContactId": "CON-2200",
+    "name": "Saltmarsh - Analytics Add-on (New Business)",
+    "stage": "Qualification",
+    "amount": 58500,
+    "closeDate": "2027-06-25"
+  },
+  {
+    "id": "OPP-3186",
+    "accountId": "ACC-1010",
+    "primaryContactId": null,
+    "name": "Wrenfield - Analytics Add-on (New Business)",
+    "stage": "Proposal",
+    "amount": 17500,
+    "closeDate": "2027-05-03"
+  },
+  {
+    "id": "OPP-3187",
+    "accountId": "ACC-1002",
+    "primaryContactId": null,
+    "name": "Rookwood - Analytics Add-on (Renewal)",
+    "stage": "qualification",
+    "amount": 59500,
+    "closeDate": "2027-02-22"
+  },
+  {
+    "id": "OPP-3188",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2047",
+    "name": "Galeston - Scheduling Platform (Expansion)",
+    "stage": "Proposal",
+    "amount": 160500,
+    "closeDate": "2027-01-06"
+  },
+  {
+    "id": "OPP-3189",
+    "accountId": "ACC-1022",
+    "primaryContactId": "CON-2143",
+    "name": "Galeston - Implementation Services (Expansion)",
+    "stage": "Closed Won",
+    "closeDate": "2026-10-19"
+  },
+  {
+    "id": "OPP-3190",
+    "accountId": "ACC-1008",
+    "primaryContactId": null,
+    "name": "Frostwick - Mobile Workforce (New Business)",
+    "stage": "Closed Won",
+    "amount": 43500,
+    "closeDate": "2026-06-06"
+  },
+  {
+    "id": "OPP-3191",
+    "accountId": "ACC-1019",
+    "primaryContactId": null,
+    "name": "Pellmar - Mobile Workforce (Expansion)",
+    "stage": "Negotiation",
+    "amount": 64000,
+    "closeDate": "2026-12-09"
+  },
+  {
+    "id": "OPP-3192",
+    "accountId": "ACC-1005",
+    "primaryContactId": "CON-2267",
+    "name": "Saltmarsh - Mobile Workforce (Renewal)",
+    "stage": "Closed Won",
+    "amount": 29500,
+    "closeDate": "2025-11-22"
+  },
+  {
+    "id": "OPP-3193",
+    "accountId": "ACC-1020",
+    "primaryContactId": "CON-2242",
+    "name": "Cobalt Run - API Access (Expansion)",
+    "stage": "Closed Lost",
+    "amount": 14000,
+    "closeDate": "2025-10-12"
+  },
+  {
+    "id": "OPP-3194",
+    "accountId": "ACC-1046",
+    "primaryContactId": "CON-2032",
+    "name": "Hollins - Implementation Services (New Business)",
+    "stage": "Closed Lost",
+    "amount": 56000,
+    "closeDate": "2026-09-28"
+  },
+  {
+    "id": "OPP-3195",
+    "accountId": "ACC-1018",
+    "primaryContactId": "CON-2159",
+    "name": "Quillstone - Premium Support (Renewal)",
+    "stage": "Proposal",
+    "amount": 29000,
+    "closeDate": "2027-06-20"
+  },
+  {
+    "id": "OPP-3196",
+    "accountId": "ACC-1050",
+    "primaryContactId": "CON-2162",
+    "name": "Jadeport - Implementation Services (Renewal)",
+    "stage": "Closed Won",
+    "amount": 81500,
+    "closeDate": "2025-09-25"
+  },
+  {
+    "id": "OPP-3197",
+    "accountId": "ACC-1018",
+    "primaryContactId": "CON-2002",
+    "name": "Quillstone - Analytics Add-on (New Business)",
+    "stage": "Closed Won",
+    "amount": 55500,
+    "closeDate": "2026-06-12"
+  },
+  {
+    "id": "OPP-3198",
+    "accountId": "ACC-1030",
+    "primaryContactId": "CON-2134",
+    "name": "Bluefern - Analytics Add-on (Renewal)",
+    "stage": "Proposal",
+    "amount": 11000,
+    "closeDate": "2027-04-11"
+  },
+  {
+    "id": "OPP-3199",
+    "accountId": "ACC-1056",
+    "primaryContactId": "CON-2175",
+    "name": "Lowfield - Scheduling Platform (New Business)",
+    "stage": "Closed Lost",
+    "amount": 142000,
+    "closeDate": "2026-02-08"
+  }
+]

@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "TCH-40001",
+    "plannerId": "PLN-2045",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-05-01T23:33:36Z"
+  },
+  {
+    "id": "TCH-40002",
+    "plannerId": "PLN-2093",
+    "bookingId": "BKG-3046",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-02T02:49:52Z"
+  },
+  {
+    "id": "TCH-40003",
+    "plannerId": "PLN-2203",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-02T17:24:50Z"
+  },
+  {
+    "id": "TCH-40004",
+    "plannerId": "PLN-2154",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-05-03T03:10:41Z"
+  },
+  {
+    "id": "TCH-40005",
+    "plannerId": "PLN-2266",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-05-03T04:09:17Z"
+  },
+  {
+    "id": "TCH-40006",
+    "plannerId": "PLN-2129",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-03T23:11:17Z"
+  },
+  {
+    "id": "TCH-40007",
+    "plannerId": "PLN-2159",
+    "bookingId": "BKG-3131",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-05-04T03:25:49Z"
+  },
+  {
+    "id": "TCH-40008",
+    "plannerId": "PLN-2041",
+    "bookingId": "BKG-3049",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-05-04T16:58:55Z"
+  },
+  {
+    "id": "TCH-40009",
+    "plannerId": "PLN-2020",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-05-04T22:55:18Z"
+  },
+  {
+    "id": "TCH-40010",
+    "plannerId": "PLN-2005",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-05-05T16:41:24Z"
+  },
+  {
+    "id": "TCH-40011",
+    "plannerId": "PLN-2088",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-05-08T01:44:47Z"
+  },
+  {
+    "id": "TCH-40012",
+    "plannerId": "PLN-2009",
+    "bookingId": "BKG-3133",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-08T09:59:27Z"
+  },
+  {
+    "id": "TCH-40013",
+    "plannerId": "PLN-2279",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-09T14:56:12Z"
+  },
+  {
+    "id": "TCH-40014",
+    "plannerId": "PLN-2248",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-09T20:39:03Z"
+  },
+  {
+    "id": "TCH-40015",
+    "plannerId": "PLN-2146",
+    "bookingId": null,
+    "type": "CALL ",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-10T02:14:35Z"
+  },
+  {
+    "id": "TCH-40016",
+    "plannerId": "PLN-2090",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-05-10T17:09:13Z"
+  },
+  {
+    "id": "TCH-40017",
+    "plannerId": "PLN-2067",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-11T17:39:53Z"
+  },
+  {
+    "id": "TCH-40018",
+    "plannerId": "PLN-2139",
+    "bookingId": "BKG-3031",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-05-12T06:29:51Z"
+  },
+  {
+    "id": "TCH-40019",
+    "plannerId": "PLN-2214",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-05-12T12:21:13Z"
+  },
+  {
+    "id": "TCH-40020",
+    "plannerId": "PLN-2009",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-12T17:02:29Z"
+  },
+  {
+    "id": "TCH-40021",
+    "plannerId": "PLN-2111",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-13T14:00:14Z"
+  },
+  {
+    "id": "TCH-40022",
+    "plannerId": "PLN-2251",
+    "bookingId": "BKG-3154",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-13T17:03:16Z"
+  },
+  {
+    "id": "TCH-40023",
+    "plannerId": "PLN-2209",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-13T19:27:27Z"
+  },
+  {
+    "id": "TCH-40024",
+    "plannerId": "PLN-2199",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-14T02:15:41Z"
+  },
+  {
+    "id": "TCH-40025",
+    "plannerId": "PLN-2266",
+    "bookingId": "BKG-3034",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-14T13:10:15Z"
+  },
+  {
+    "id": "TCH-40026",
+    "plannerId": "PLN-2176",
+    "bookingId": "BKG-3181",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-05-14T16:32:37Z"
+  },
+  {
+    "id": "TCH-40027",
+    "plannerId": "PLN-2155",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-05-15T05:18:36Z"
+  },
+  {
+    "id": "TCH-40028",
+    "plannerId": "PLN-2280",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-15T12:17:48Z"
+  },
+  {
+    "id": "TCH-40029",
+    "plannerId": "PLN-2053",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-15T21:25:52Z"
+  },
+  {
+    "id": "TCH-40030",
+    "plannerId": "PLN-2044",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-05-16T04:50:37Z"
+  },
+  {
+    "id": "TCH-40031",
+    "plannerId": "PLN-2238",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-16T16:29:21Z"
+  },
+  {
+    "id": "TCH-40032",
+    "plannerId": "PLN-2269",
+    "bookingId": "BKG-3095",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-05-16T22:53:10Z"
+  },
+  {
+    "id": "TCH-40033",
+    "plannerId": "PLN-2245",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-17T17:46:27Z"
+  },
+  {
+    "id": "TCH-40034",
+    "plannerId": "PLN-2173",
+    "bookingId": "BKG-3095",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-05-18 04:07"
+  },
+  {
+    "id": "TCH-40035",
+    "plannerId": "PLN-2085",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-18T05:21:31Z"
+  },
+  {
+    "id": "TCH-40036",
+    "plannerId": "PLN-2236",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-05-18T07:10:59Z"
+  },
+  {
+    "id": "TCH-40037",
+    "plannerId": "PLN-2181",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-18 09:54"
+  },
+  {
+    "id": "TCH-40038",
+    "plannerId": "PLN-2255",
+    "bookingId": "BKG-3075",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-05-19T16:40:46Z"
+  },
+  {
+    "id": "TCH-40039",
+    "plannerId": "PLN-2213",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-05-20T00:02:56Z"
+  },
+  {
+    "id": "TCH-40040",
+    "plannerId": "PLN-2058",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-05-20T11:56:01Z"
+  },
+  {
+    "id": "TCH-40041",
+    "plannerId": "PLN-2085",
+    "bookingId": "BKG-3190",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-05-20T13:09:03Z"
+  },
+  {
+    "id": "TCH-40042",
+    "plannerId": "PLN-2096",
+    "bookingId": "BKG-3036",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-05-20T19:09:50Z"
+  },
+  {
+    "id": "TCH-40043",
+    "plannerId": "PLN-2259",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-05-21T21:07:54Z"
+  },
+  {
+    "id": "TCH-40044",
+    "plannerId": "PLN-2207",
+    "bookingId": "BKG-3111",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-05-22T05:16:54Z"
+  },
+  {
+    "id": "TCH-40045",
+    "plannerId": "PLN-2001",
+    "bookingId": "BKG-3127",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-05-23T06:51:55Z"
+  },
+  {
+    "id": "TCH-40046",
+    "plannerId": "PLN-2267",
+    "bookingId": "BKG-3177",
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-05-24T00:17:33Z"
+  },
+  {
+    "id": "TCH-40047",
+    "plannerId": "PLN-2173",
+    "bookingId": "BKG-3095",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-05-25T12:37:39Z"
+  },
+  {
+    "id": "TCH-40048",
+    "plannerId": "PLN-2217",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-05-25T13:50:22Z"
+  },
+  {
+    "id": "TCH-40049",
+    "plannerId": "PLN-2253",
+    "bookingId": "BKG-3009",
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-05-26T09:53:03Z"
+  },
+  {
+    "id": "TCH-40050",
+    "plannerId": "PLN-2218",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-27T12:46:29Z"
+  },
+  {
+    "id": "TCH-40051",
+    "plannerId": "PLN-2229",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-27T15:59:58Z"
+  },
+  {
+    "id": "TCH-40052",
+    "plannerId": "PLN-2100",
+    "bookingId": "BKG-3015",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-28T03:41:12Z"
+  },
+  {
+    "id": "TCH-40053",
+    "plannerId": "PLN-2182",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-05-28T10:20:17Z"
+  },
+  {
+    "id": "TCH-40054",
+    "plannerId": "PLN-2034",
+    "bookingId": "BKG-3173",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-28T12:25:16Z"
+  },
+  {
+    "id": "TCH-40055",
+    "plannerId": "PLN-2193",
+    "bookingId": "BKG-3195",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-05-28T21:56:14Z"
+  },
+  {
+    "id": "TCH-40056",
+    "plannerId": "PLN-2052",
+    "bookingId": "BKG-3107",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-29T14:14:17Z"
+  },
+  {
+    "id": "TCH-40057",
+    "plannerId": "PLN-2206",
+    "bookingId": "BKG-3030",
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-05-29T17:27:30Z"
+  },
+  {
+    "id": "TCH-40058",
+    "plannerId": "PLN-2013",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-05-29T17:34:43Z"
+  },
+  {
+    "id": "TCH-40059",
+    "plannerId": "PLN-2040",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-30T08:42:43Z"
+  },
+  {
+    "id": "TCH-40060",
+    "plannerId": "PLN-2002",
+    "bookingId": "BKG-3144",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-05-31T08:42:40Z"
+  },
+  {
+    "id": "TCH-40061",
+    "plannerId": "PLN-2117",
+    "bookingId": "BKG-3200",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-05-31T09:50:51Z"
+  },
+  {
+    "id": "TCH-40062",
+    "plannerId": "PLN-2029",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-01T06:00:14Z"
+  },
+  {
+    "id": "TCH-40063",
+    "plannerId": "PLN-2042",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-06-01T13:06:36Z"
+  },
+  {
+    "id": "TCH-40064",
+    "plannerId": "PLN-2228",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-06-01T15:09:21Z"
+  },
+  {
+    "id": "TCH-40065",
+    "plannerId": "PLN-2145",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-06-02T15:56:20Z"
+  },
+  {
+    "id": "TCH-40066",
+    "plannerId": "PLN-2252",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-06-03T01:22:13Z"
+  },
+  {
+    "id": "TCH-40067",
+    "plannerId": "PLN-2014",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-04T14:40:51Z"
+  },
+  {
+    "id": "TCH-40068",
+    "plannerId": "PLN-2141",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-04T22:08:10Z"
+  },
+  {
+    "id": "TCH-40069",
+    "plannerId": "PLN-2019",
+    "bookingId": "BKG-3148",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-05T23:51:07Z"
+  },
+  {
+    "id": "TCH-40070",
+    "plannerId": "PLN-2212",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-07T02:03:52Z"
+  },
+  {
+    "id": "TCH-40071",
+    "plannerId": "PLN-2028",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-06-07T03:11:28Z"
+  },
+  {
+    "id": "TCH-40072",
+    "plannerId": "PLN-2151",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-07T07:45:18Z"
+  },
+  {
+    "id": "TCH-40073",
+    "plannerId": "PLN-2042",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-06-07T13:59:58Z"
+  },
+  {
+    "id": "TCH-40074",
+    "plannerId": "PLN-2163",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-06-07T17:49:46Z"
+  },
+  {
+    "id": "TCH-40075",
+    "plannerId": "PLN-2278",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-06-08T00:27:49Z"
+  },
+  {
+    "id": "TCH-40076",
+    "plannerId": "PLN-2191",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-06-09T04:17:30Z"
+  },
+  {
+    "id": "TCH-40077",
+    "plannerId": "PLN-2124",
+    "bookingId": "BKG-3065",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-06-09T10:09:44Z"
+  },
+  {
+    "id": "TCH-40078",
+    "plannerId": "PLN-2097",
+    "bookingId": "BKG-3114",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-09T19:34:04Z"
+  },
+  {
+    "id": "TCH-40079",
+    "plannerId": "PLN-2197",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-09T20:32:41Z"
+  },
+  {
+    "id": "TCH-40080",
+    "plannerId": "PLN-2056",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-06-10T06:30:49Z"
+  },
+  {
+    "id": "TCH-40081",
+    "plannerId": "PLN-2247",
+    "bookingId": "BKG-3024",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-11T00:38:10Z"
+  },
+  {
+    "id": "TCH-40082",
+    "plannerId": "PLN-2063",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-06-11T01:57:17Z"
+  },
+  {
+    "id": "TCH-40083",
+    "plannerId": "PLN-2020",
+    "bookingId": "BKG-3096",
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-06-11T04:26:20Z"
+  },
+  {
+    "id": "TCH-40084",
+    "plannerId": "PLN-2035",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-12T13:54:56Z"
+  },
+  {
+    "id": "TCH-40085",
+    "plannerId": "PLN-2229",
+    "bookingId": "BKG-3146",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-06-12T22:53:37Z"
+  },
+  {
+    "id": "TCH-40086",
+    "plannerId": "PLN-2279",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-14T01:38:48Z"
+  },
+  {
+    "id": "TCH-40087",
+    "plannerId": "PLN-2251",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-06-14T04:51:59Z"
+  },
+  {
+    "id": "TCH-40088",
+    "plannerId": "PLN-2236",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-06-14T07:07:13Z"
+  },
+  {
+    "id": "TCH-40089",
+    "plannerId": "PLN-2161",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-06-14T12:37:55Z"
+  },
+  {
+    "id": "TCH-40090",
+    "plannerId": "PLN-2125",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-06-14T17:10:11Z"
+  },
+  {
+    "id": "TCH-40091",
+    "plannerId": "PLN-2128",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-15T03:03:19Z"
+  },
+  {
+    "id": "TCH-40092",
+    "plannerId": "PLN-2047",
+    "bookingId": "BKG-3129",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-15T06:03:35Z"
+  },
+  {
+    "id": "TCH-40093",
+    "plannerId": "PLN-2117",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-16T00:06:55Z"
+  },
+  {
+    "id": "TCH-40094",
+    "plannerId": "PLN-2080",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-06-16T07:20:57Z"
+  },
+  {
+    "id": "TCH-40095",
+    "plannerId": "PLN-2140",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-06-16T08:05:27Z"
+  },
+  {
+    "id": "TCH-40096",
+    "plannerId": "PLN-2234",
+    "bookingId": null,
+    "type": "CALL ",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-06-16T12:57:42Z"
+  },
+  {
+    "id": "TCH-40097",
+    "plannerId": "PLN-2260",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-17T21:20:11Z"
+  },
+  {
+    "id": "TCH-40098",
+    "plannerId": "PLN-2206",
+    "bookingId": "BKG-3192",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-18T02:43:14Z"
+  },
+  {
+    "id": "TCH-40099",
+    "plannerId": "PLN-2086",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-18T06:10:33Z"
+  },
+  {
+    "id": "TCH-40100",
+    "plannerId": "PLN-2085",
+    "bookingId": "BKG-3138",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-18T08:40:30Z"
+  },
+  {
+    "id": "TCH-40101",
+    "plannerId": "PLN-2017",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-06-18T15:03:20Z"
+  },
+  {
+    "id": "TCH-40102",
+    "plannerId": "PLN-2247",
+    "bookingId": "BKG-3024",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-06-18T18:15:16Z"
+  },
+  {
+    "id": "TCH-40103",
+    "plannerId": "PLN-2149",
+    "bookingId": "BKG-3095",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-06-19T05:51:19Z"
+  },
+  {
+    "id": "TCH-40104",
+    "plannerId": "PLN-2090",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-19T22:16:37Z"
+  },
+  {
+    "id": "TCH-40105",
+    "plannerId": "PLN-2217",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-06-20T05:35:25Z"
+  },
+  {
+    "id": "TCH-40106",
+    "plannerId": "PLN-2269",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-06-21T03:12:12Z"
+  },
+  {
+    "id": "TCH-40107",
+    "plannerId": "PLN-2217",
+    "bookingId": "BKG-3084",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-21T05:13:26Z"
+  },
+  {
+    "id": "TCH-40108",
+    "plannerId": "PLN-2262",
+    "bookingId": "BKG-3140",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-06-21T06:34:34Z"
+  },
+  {
+    "id": "TCH-40109",
+    "plannerId": "PLN-2168",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-21T13:01:38Z"
+  },
+  {
+    "id": "TCH-40110",
+    "plannerId": "PLN-2021",
+    "bookingId": "BKG-3183",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-23T14:07:11Z"
+  },
+  {
+    "id": "TCH-40111",
+    "plannerId": "PLN-2205",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-06-23T15:56:18Z"
+  },
+  {
+    "id": "TCH-40112",
+    "plannerId": "PLN-2108",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-06-23T21:29:03Z"
+  },
+  {
+    "id": "TCH-40113",
+    "plannerId": "PLN-2159",
+    "bookingId": "BKG-3159",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-24T06:15:00Z"
+  },
+  {
+    "id": "TCH-40114",
+    "plannerId": "PLN-2151",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-24T20:01:51Z"
+  },
+  {
+    "id": "TCH-40115",
+    "plannerId": "PLN-2179",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-25T08:38:45Z"
+  },
+  {
+    "id": "TCH-40116",
+    "plannerId": "PLN-2144",
+    "bookingId": "BKG-3092",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-26T13:38:42Z"
+  },
+  {
+    "id": "TCH-40117",
+    "plannerId": "PLN-2098",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-06-27T05:21:42Z"
+  },
+  {
+    "id": "TCH-40118",
+    "plannerId": "PLN-2089",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-06-27T19:10:20Z"
+  },
+  {
+    "id": "TCH-40119",
+    "plannerId": "PLN-2057",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-06-28T13:08:00Z"
+  },
+  {
+    "id": "TCH-40120",
+    "plannerId": "PLN-2189",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-06-29T00:22:47Z"
+  },
+  {
+    "id": "TCH-40121",
+    "plannerId": "PLN-2095",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-06-29T00:41:22Z"
+  },
+  {
+    "id": "TCH-40122",
+    "plannerId": "PLN-2272",
+    "bookingId": "BKG-3070",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-06-29T03:10:56Z"
+  },
+  {
+    "id": "TCH-40123",
+    "plannerId": "PLN-2049",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-06-29T04:28:59Z"
+  },
+  {
+    "id": "TCH-40124",
+    "plannerId": "PLN-2261",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-06-29T04:59:45Z"
+  },
+  {
+    "id": "TCH-40125",
+    "plannerId": "PLN-2168",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-06-29T15:55:52Z"
+  },
+  {
+    "id": "TCH-40126",
+    "plannerId": "PLN-2275",
+    "bookingId": "BKG-3105",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-02T02:53:08Z"
+  },
+  {
+    "id": "TCH-40127",
+    "plannerId": "PLN-2002",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-07-02T06:59:32Z"
+  },
+  {
+    "id": "TCH-40128",
+    "plannerId": "PLN-2127",
+    "bookingId": "BKG-3152",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-02T23:40:11Z"
+  },
+  {
+    "id": "TCH-40129",
+    "plannerId": "PLN-2177",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-03T00:53:16Z"
+  },
+  {
+    "id": "TCH-40130",
+    "plannerId": "PLN-2100",
+    "bookingId": "BKG-3138",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-07-03T15:54:27Z"
+  },
+  {
+    "id": "TCH-40131",
+    "plannerId": "PLN-2253",
+    "bookingId": "BKG-3069",
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-07-03T21:08:22Z"
+  },
+  {
+    "id": "TCH-40132",
+    "plannerId": "PLN-2043",
+    "bookingId": "BKG-3172",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-07-04T09:34:26Z"
+  },
+  {
+    "id": "TCH-40133",
+    "plannerId": "PLN-2267",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-07-04T15:25:17Z"
+  },
+  {
+    "id": "TCH-40134",
+    "plannerId": "PLN-2257",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-07-05T04:27:47Z"
+  },
+  {
+    "id": "TCH-40135",
+    "plannerId": "PLN-2138",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-05T15:17:50Z"
+  },
+  {
+    "id": "TCH-40136",
+    "plannerId": "PLN-2165",
+    "bookingId": "BKG-3070",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-07-05T20:29:02Z"
+  },
+  {
+    "id": "TCH-40137",
+    "plannerId": "PLN-2197",
+    "bookingId": "BKG-3017",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-06T00:10:56Z"
+  },
+  {
+    "id": "TCH-40138",
+    "plannerId": "PLN-2062",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-07-07T05:44:35Z"
+  },
+  {
+    "id": "TCH-40139",
+    "plannerId": "PLN-2151",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-07-07T08:15:28Z"
+  },
+  {
+    "id": "TCH-40140",
+    "plannerId": "PLN-2030",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-07-08T03:48:15Z"
+  },
+  {
+    "id": "TCH-40141",
+    "plannerId": "PLN-2004",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-07-10T00:51:11Z"
+  },
+  {
+    "id": "TCH-40142",
+    "plannerId": "PLN-2147",
+    "bookingId": "BKG-3157",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-07-10T11:18:24Z"
+  },
+  {
+    "id": "TCH-40143",
+    "plannerId": "PLN-2135",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-07-10T14:35:55Z"
+  },
+  {
+    "id": "TCH-40144",
+    "plannerId": "PLN-2198",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-07-11 04:22"
+  },
+  {
+    "id": "TCH-40145",
+    "plannerId": "PLN-2114",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-07-11T12:54:07Z"
+  },
+  {
+    "id": "TCH-40146",
+    "plannerId": "PLN-2154",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-07-11T16:08:17Z"
+  },
+  {
+    "id": "TCH-40147",
+    "plannerId": "PLN-2001",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-11T16:14:31Z"
+  },
+  {
+    "id": "TCH-40148",
+    "plannerId": "PLN-2090",
+    "bookingId": "BKG-3110",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-11 21:42"
+  },
+  {
+    "id": "TCH-40149",
+    "plannerId": "PLN-2247",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-07-13T09:44:33Z"
+  },
+  {
+    "id": "TCH-40150",
+    "plannerId": "PLN-2075",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-07-14T03:30:23Z"
+  },
+  {
+    "id": "TCH-40151",
+    "plannerId": "PLN-2023",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-07-14T10:33:53Z"
+  },
+  {
+    "id": "TCH-40152",
+    "plannerId": "PLN-2053",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-07-14T16:47:28Z"
+  },
+  {
+    "id": "TCH-40153",
+    "plannerId": "PLN-2199",
+    "bookingId": "BKG-3151",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-07-15T10:31:00Z"
+  },
+  {
+    "id": "TCH-40154",
+    "plannerId": "PLN-2178",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-07-15T14:14:44Z"
+  },
+  {
+    "id": "TCH-40155",
+    "plannerId": "PLN-2208",
+    "bookingId": "BKG-3010",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-15T19:42:18Z"
+  },
+  {
+    "id": "TCH-40156",
+    "plannerId": "PLN-2027",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-07-16T03:17:30Z"
+  },
+  {
+    "id": "TCH-40157",
+    "plannerId": "PLN-2269",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-07-16T12:09:23Z"
+  },
+  {
+    "id": "TCH-40158",
+    "plannerId": "PLN-2150",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-07-16T15:11:15Z"
+  },
+  {
+    "id": "TCH-40159",
+    "plannerId": "PLN-2282",
+    "bookingId": "BKG-3037",
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-07-17T04:23:04Z"
+  },
+  {
+    "id": "TCH-40160",
+    "plannerId": "PLN-2200",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-07-18T01:45:45Z"
+  },
+  {
+    "id": "TCH-40161",
+    "plannerId": "PLN-2267",
+    "bookingId": "BKG-3056",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-07-18T04:48:12Z"
+  },
+  {
+    "id": "TCH-40162",
+    "plannerId": "PLN-2220",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-07-18T06:50:42Z"
+  },
+  {
+    "id": "TCH-40163",
+    "plannerId": "PLN-2082",
+    "bookingId": "BKG-3173",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-07-19T00:37:18Z"
+  },
+  {
+    "id": "TCH-40164",
+    "plannerId": "PLN-2131",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-07-19T20:39:07Z"
+  },
+  {
+    "id": "TCH-40165",
+    "plannerId": "PLN-2127",
+    "bookingId": "BKG-3154",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-07-21T14:24:54Z"
+  },
+  {
+    "id": "TCH-40166",
+    "plannerId": "PLN-2240",
+    "bookingId": "BKG-3046",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-22T16:13:28Z"
+  },
+  {
+    "id": "TCH-40167",
+    "plannerId": "PLN-2210",
+    "bookingId": "BKG-3089",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-07-24T09:38:28Z"
+  },
+  {
+    "id": "TCH-40168",
+    "plannerId": "PLN-2276",
+    "bookingId": "BKG-3012",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-07-24T12:09:14Z"
+  },
+  {
+    "id": "TCH-40169",
+    "plannerId": "PLN-2162",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-25T06:24:39Z"
+  },
+  {
+    "id": "TCH-40170",
+    "plannerId": "PLN-2058",
+    "bookingId": "BKG-3171",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-07-26T04:21:47Z"
+  },
+  {
+    "id": "TCH-40171",
+    "plannerId": "PLN-2086",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-07-26T09:34:39Z"
+  },
+  {
+    "id": "TCH-40172",
+    "plannerId": "PLN-2092",
+    "bookingId": "BKG-3109",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-07-28T07:27:54Z"
+  },
+  {
+    "id": "TCH-40173",
+    "plannerId": "PLN-2158",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-07-29T03:13:16Z"
+  },
+  {
+    "id": "TCH-40174",
+    "plannerId": "PLN-2090",
+    "bookingId": "BKG-3110",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-07-29T11:42:45Z"
+  },
+  {
+    "id": "TCH-40175",
+    "plannerId": "PLN-2142",
+    "bookingId": "BKG-3100",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-07-30T21:53:30Z"
+  },
+  {
+    "id": "TCH-40176",
+    "plannerId": "PLN-2138",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-07-30T22:02:59Z"
+  },
+  {
+    "id": "TCH-40177",
+    "plannerId": "PLN-2109",
+    "bookingId": "BKG-3019",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-07-31T02:57:22Z"
+  },
+  {
+    "id": "TCH-40178",
+    "plannerId": "PLN-2103",
+    "bookingId": "BKG-3200",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-07-31T06:49:52Z"
+  },
+  {
+    "id": "TCH-40179",
+    "plannerId": "PLN-2070",
+    "bookingId": "BKG-3101",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-08-01T05:40:43Z"
+  },
+  {
+    "id": "TCH-40180",
+    "plannerId": "PLN-2076",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-02T02:41:22Z"
+  },
+  {
+    "id": "TCH-40181",
+    "plannerId": "PLN-2197",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-02T10:51:28Z"
+  },
+  {
+    "id": "TCH-40182",
+    "plannerId": "PLN-2067",
+    "bookingId": "BKG-3200",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-08-03T01:31:05Z"
+  },
+  {
+    "id": "TCH-40183",
+    "plannerId": "PLN-2107",
+    "bookingId": "BKG-3146",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-03T07:00:47Z"
+  },
+  {
+    "id": "TCH-40184",
+    "plannerId": "PLN-2222",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-08-03T11:32:04Z"
+  },
+  {
+    "id": "TCH-40185",
+    "plannerId": "PLN-2167",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-03T12:05:48Z"
+  },
+  {
+    "id": "TCH-40186",
+    "plannerId": "PLN-2058",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-03T15:35:50Z"
+  },
+  {
+    "id": "TCH-40187",
+    "plannerId": "PLN-2262",
+    "bookingId": "BKG-3055",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-03T19:12:30Z"
+  },
+  {
+    "id": "TCH-40188",
+    "plannerId": "PLN-2127",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-08-04T21:14:16Z"
+  },
+  {
+    "id": "TCH-40189",
+    "plannerId": "PLN-2101",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-08-05T02:09:54Z"
+  },
+  {
+    "id": "TCH-40190",
+    "plannerId": "PLN-2283",
+    "bookingId": "BKG-3165",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-05T05:05:19Z"
+  },
+  {
+    "id": "TCH-40191",
+    "plannerId": "PLN-2252",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-06T09:33:26Z"
+  },
+  {
+    "id": "TCH-40192",
+    "plannerId": "PLN-2274",
+    "bookingId": "BKG-3017",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-06T15:27:38Z"
+  },
+  {
+    "id": "TCH-40193",
+    "plannerId": "PLN-2230",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-07T01:14:55Z"
+  },
+  {
+    "id": "TCH-40194",
+    "plannerId": "PLN-2130",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-08-08T10:57:03Z"
+  },
+  {
+    "id": "TCH-40195",
+    "plannerId": "PLN-2164",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-08-09T04:12:23Z"
+  },
+  {
+    "id": "TCH-40196",
+    "plannerId": "PLN-2196",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-09T12:52:14Z"
+  },
+  {
+    "id": "TCH-40197",
+    "plannerId": "PLN-2151",
+    "bookingId": "BKG-3123",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-08-10T15:30:08Z"
+  },
+  {
+    "id": "TCH-40198",
+    "plannerId": "PLN-2238",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-10T17:53:37Z"
+  },
+  {
+    "id": "TCH-40199",
+    "plannerId": "PLN-2229",
+    "bookingId": "BKG-3202",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-11T02:57:24Z"
+  },
+  {
+    "id": "TCH-40200",
+    "plannerId": "PLN-2183",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-11T07:15:43Z"
+  },
+  {
+    "id": "TCH-40201",
+    "plannerId": "PLN-2158",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-11T19:34:52Z"
+  },
+  {
+    "id": "TCH-40202",
+    "plannerId": "PLN-2016",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-11T22:28:51Z"
+  },
+  {
+    "id": "TCH-40203",
+    "plannerId": "PLN-2104",
+    "bookingId": "BKG-3107",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-08-11T22:29:20Z"
+  },
+  {
+    "id": "TCH-40204",
+    "plannerId": "PLN-2257",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-12T04:49:26Z"
+  },
+  {
+    "id": "TCH-40205",
+    "plannerId": "PLN-2176",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-12T10:19:17Z"
+  },
+  {
+    "id": "TCH-40206",
+    "plannerId": "PLN-2047",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-12T15:28:09Z"
+  },
+  {
+    "id": "TCH-40207",
+    "plannerId": "PLN-2234",
+    "bookingId": "BKG-3092",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-13T05:18:16Z"
+  },
+  {
+    "id": "TCH-40208",
+    "plannerId": "PLN-2153",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-08-13T11:57:16Z"
+  },
+  {
+    "id": "TCH-40209",
+    "plannerId": "PLN-2112",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-13T12:04:01Z"
+  },
+  {
+    "id": "TCH-40210",
+    "plannerId": "PLN-2200",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-15T01:33:00Z"
+  },
+  {
+    "id": "TCH-40211",
+    "plannerId": "PLN-2136",
+    "bookingId": null,
+    "type": "call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-15T12:39:41Z"
+  },
+  {
+    "id": "TCH-40212",
+    "plannerId": "PLN-2175",
+    "bookingId": null,
+    "type": "EMAIL ",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-15T12:40:31Z"
+  },
+  {
+    "id": "TCH-40213",
+    "plannerId": "PLN-2168",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-15T19:52:47Z"
+  },
+  {
+    "id": "TCH-40214",
+    "plannerId": "PLN-2103",
+    "bookingId": "BKG-3185",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-15T21:29:46Z"
+  },
+  {
+    "id": "TCH-40215",
+    "plannerId": "PLN-2226",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-16T08:13:35Z"
+  },
+  {
+    "id": "TCH-40216",
+    "plannerId": "PLN-2039",
+    "bookingId": "BKG-3145",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-08-16T09:34:35Z"
+  },
+  {
+    "id": "TCH-40217",
+    "plannerId": "PLN-2074",
+    "bookingId": "BKG-3048",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-16T10:57:23Z"
+  },
+  {
+    "id": "TCH-40218",
+    "plannerId": "PLN-2161",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-16T12:57:04Z"
+  },
+  {
+    "id": "TCH-40219",
+    "plannerId": "PLN-2174",
+    "bookingId": "BKG-3193",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-08-16T21:52:17Z"
+  },
+  {
+    "id": "TCH-40220",
+    "plannerId": "PLN-2283",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-17T12:58:28Z"
+  },
+  {
+    "id": "TCH-40221",
+    "plannerId": "PLN-2130",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-08-19T08:38:36Z"
+  },
+  {
+    "id": "TCH-40222",
+    "plannerId": "PLN-2163",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-20T12:47:12Z"
+  },
+  {
+    "id": "TCH-40223",
+    "plannerId": "PLN-2158",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-08-20T23:03:33Z"
+  },
+  {
+    "id": "TCH-40224",
+    "plannerId": "PLN-2237",
+    "bookingId": "BKG-3071",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-20T23:17:05Z"
+  },
+  {
+    "id": "TCH-40225",
+    "plannerId": "PLN-2090",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-21T03:37:11Z"
+  },
+  {
+    "id": "TCH-40226",
+    "plannerId": "PLN-2061",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-21T11:02:30Z"
+  },
+  {
+    "id": "TCH-40227",
+    "plannerId": "PLN-2185",
+    "bookingId": "BKG-3052",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-08-21T12:09:29Z"
+  },
+  {
+    "id": "TCH-40228",
+    "plannerId": "PLN-2256",
+    "bookingId": "BKG-3128",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-22T07:54:13Z"
+  },
+  {
+    "id": "TCH-40229",
+    "plannerId": "PLN-2042",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-23T10:35:54Z"
+  },
+  {
+    "id": "TCH-40230",
+    "plannerId": "PLN-2216",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-08-23T13:33:46Z"
+  },
+  {
+    "id": "TCH-40231",
+    "plannerId": "PLN-2107",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-23T15:39:28Z"
+  },
+  {
+    "id": "TCH-40232",
+    "plannerId": "PLN-2028",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-23T22:01:13Z"
+  },
+  {
+    "id": "TCH-40233",
+    "plannerId": "PLN-2160",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-24T13:09:00Z"
+  },
+  {
+    "id": "TCH-40234",
+    "plannerId": "PLN-2177",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-26T14:51:58Z"
+  },
+  {
+    "id": "TCH-40235",
+    "plannerId": "PLN-2178",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-26T23:33:41Z"
+  },
+  {
+    "id": "TCH-40236",
+    "plannerId": "PLN-2178",
+    "bookingId": "BKG-3204",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-27T06:10:54Z"
+  },
+  {
+    "id": "TCH-40237",
+    "plannerId": "PLN-2037",
+    "bookingId": "BKG-3159",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-08-27T07:28:36Z"
+  },
+  {
+    "id": "TCH-40238",
+    "plannerId": "PLN-2260",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-27T14:36:43Z"
+  },
+  {
+    "id": "TCH-40239",
+    "plannerId": "PLN-2168",
+    "bookingId": "BKG-3150",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-08-27T16:16:37Z"
+  },
+  {
+    "id": "TCH-40240",
+    "plannerId": "PLN-2112",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-08-27T17:15:06Z"
+  },
+  {
+    "id": "TCH-40241",
+    "plannerId": "PLN-2004",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-27T23:41:32Z"
+  },
+  {
+    "id": "TCH-40242",
+    "plannerId": "PLN-2100",
+    "bookingId": "BKG-3138",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-28T00:34:20Z"
+  },
+  {
+    "id": "TCH-40243",
+    "plannerId": "PLN-2201",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-08-28T09:15:03Z"
+  },
+  {
+    "id": "TCH-40244",
+    "plannerId": "PLN-2180",
+    "bookingId": "BKG-3197",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-08-28T12:32:30Z"
+  },
+  {
+    "id": "TCH-40245",
+    "plannerId": "PLN-2032",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-28T12:59:16Z"
+  },
+  {
+    "id": "TCH-40246",
+    "plannerId": "PLN-2095",
+    "bookingId": "BKG-3095",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-08-28T13:27:52Z"
+  },
+  {
+    "id": "TCH-40247",
+    "plannerId": "PLN-2059",
+    "bookingId": "BKG-3009",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-08-28T21:42:24Z"
+  },
+  {
+    "id": "TCH-40248",
+    "plannerId": "PLN-2145",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-08-28T23:05:46Z"
+  },
+  {
+    "id": "TCH-40249",
+    "plannerId": "PLN-2040",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-28T23:30:43Z"
+  },
+  {
+    "id": "TCH-40250",
+    "plannerId": "PLN-2148",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-29T14:54:39Z"
+  },
+  {
+    "id": "TCH-40251",
+    "plannerId": "PLN-2230",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-08-29T17:05:57Z"
+  },
+  {
+    "id": "TCH-40252",
+    "plannerId": "PLN-2262",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-08-30T14:59:42Z"
+  },
+  {
+    "id": "TCH-40253",
+    "plannerId": "PLN-2069",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-08-31T05:02:27Z"
+  },
+  {
+    "id": "TCH-40254",
+    "plannerId": "PLN-2013",
+    "bookingId": "BKG-3118",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-08-31T09:52:22Z"
+  },
+  {
+    "id": "TCH-40255",
+    "plannerId": "PLN-2111",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-09-01T05:23:05Z"
+  },
+  {
+    "id": "TCH-40256",
+    "plannerId": "PLN-2054",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-09-01T06:58:13Z"
+  },
+  {
+    "id": "TCH-40257",
+    "plannerId": "PLN-2228",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-09-01T17:33:00Z"
+  },
+  {
+    "id": "TCH-40258",
+    "plannerId": "PLN-2184",
+    "bookingId": null,
+    "type": "call",
+    "subject": "Date availability",
+    "occurredAt": "2026-09-01T21:07:37Z"
+  },
+  {
+    "id": "TCH-40259",
+    "plannerId": "PLN-2197",
+    "bookingId": "BKG-3025",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-09-02T00:26:27Z"
+  },
+  {
+    "id": "TCH-40260",
+    "plannerId": "PLN-2141",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-09-02T08:14:52Z"
+  },
+  {
+    "id": "TCH-40261",
+    "plannerId": "PLN-2148",
+    "bookingId": "BKG-3072",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-09-02T14:11:46Z"
+  },
+  {
+    "id": "TCH-40262",
+    "plannerId": "PLN-2109",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-03T13:43:05Z"
+  },
+  {
+    "id": "TCH-40263",
+    "plannerId": "PLN-2108",
+    "bookingId": "BKG-3158",
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-09-04T04:03:36Z"
+  },
+  {
+    "id": "TCH-40264",
+    "plannerId": "PLN-2024",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-04T20:17:28Z"
+  },
+  {
+    "id": "TCH-40265",
+    "plannerId": "PLN-2005",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-09-05T10:00:16Z"
+  },
+  {
+    "id": "TCH-40266",
+    "plannerId": "PLN-2073",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-09-05T18:06:27Z"
+  },
+  {
+    "id": "TCH-40267",
+    "plannerId": "PLN-2280",
+    "bookingId": "BKG-3172",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-09-06T14:11:07Z"
+  },
+  {
+    "id": "TCH-40268",
+    "plannerId": "PLN-2248",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-07T09:26:08Z"
+  },
+  {
+    "id": "TCH-40269",
+    "plannerId": "PLN-2088",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-08T12:32:14Z"
+  },
+  {
+    "id": "TCH-40270",
+    "plannerId": "PLN-2184",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-08T12:40:51Z"
+  },
+  {
+    "id": "TCH-40271",
+    "plannerId": "PLN-2263",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-09-08 13:01"
+  },
+  {
+    "id": "TCH-40272",
+    "plannerId": "PLN-2268",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-08T13:33:43Z"
+  },
+  {
+    "id": "TCH-40273",
+    "plannerId": "PLN-2001",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-08T14:32:28Z"
+  },
+  {
+    "id": "TCH-40274",
+    "plannerId": "PLN-2092",
+    "bookingId": "BKG-3033",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-08T20:38:45Z"
+  },
+  {
+    "id": "TCH-40275",
+    "plannerId": "PLN-2051",
+    "bookingId": "BKG-3163",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-09T12:05:10Z"
+  },
+  {
+    "id": "TCH-40276",
+    "plannerId": "PLN-2233",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-09-09T19:41:47Z"
+  },
+  {
+    "id": "TCH-40277",
+    "plannerId": "PLN-2027",
+    "bookingId": "BKG-3099",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-10T23:02:10Z"
+  },
+  {
+    "id": "TCH-40278",
+    "plannerId": "PLN-2184",
+    "bookingId": "BKG-3035",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-09-11T03:38:54Z"
+  },
+  {
+    "id": "TCH-40279",
+    "plannerId": "PLN-2113",
+    "bookingId": "BKG-3098",
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-09-11T14:43:06Z"
+  },
+  {
+    "id": "TCH-40280",
+    "plannerId": "PLN-2105",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-11T15:17:27Z"
+  },
+  {
+    "id": "TCH-40281",
+    "plannerId": "PLN-2091",
+    "bookingId": "BKG-3130",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-09-12T08:07:36Z"
+  },
+  {
+    "id": "TCH-40282",
+    "plannerId": "PLN-2082",
+    "bookingId": "BKG-3184",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-12T17:28:43Z"
+  },
+  {
+    "id": "TCH-40283",
+    "plannerId": "PLN-2062",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-12T17:53:57Z"
+  },
+  {
+    "id": "TCH-40284",
+    "plannerId": "PLN-2224",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-12T23:20:21Z"
+  },
+  {
+    "id": "TCH-40285",
+    "plannerId": "PLN-2150",
+    "bookingId": "BKG-3165",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-09-13T03:23:35Z"
+  },
+  {
+    "id": "TCH-40286",
+    "plannerId": "PLN-2207",
+    "bookingId": "BKG-3043",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-09-13T23:16:17Z"
+  },
+  {
+    "id": "TCH-40287",
+    "plannerId": "PLN-2226",
+    "bookingId": "BKG-3192",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-13T23:49:53Z"
+  },
+  {
+    "id": "TCH-40288",
+    "plannerId": "PLN-2208",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-14T13:19:21Z"
+  },
+  {
+    "id": "TCH-40289",
+    "plannerId": "PLN-2040",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-09-14T21:11:37Z"
+  },
+  {
+    "id": "TCH-40290",
+    "plannerId": "PLN-2102",
+    "bookingId": "BKG-3171",
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-09-15T02:17:17Z"
+  },
+  {
+    "id": "TCH-40291",
+    "plannerId": "PLN-2275",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-09-15T21:16:04Z"
+  },
+  {
+    "id": "TCH-40292",
+    "plannerId": "PLN-2232",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-16T03:16:02Z"
+  },
+  {
+    "id": "TCH-40293",
+    "plannerId": "PLN-2202",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-16T11:47:34Z"
+  },
+  {
+    "id": "TCH-40294",
+    "plannerId": "PLN-2030",
+    "bookingId": "BKG-3004",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-16T21:01:06Z"
+  },
+  {
+    "id": "TCH-40295",
+    "plannerId": "PLN-2072",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-16T23:32:15Z"
+  },
+  {
+    "id": "TCH-40296",
+    "plannerId": "PLN-2029",
+    "bookingId": "BKG-3080",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-09-17T06:53:58Z"
+  },
+  {
+    "id": "TCH-40297",
+    "plannerId": "PLN-2145",
+    "bookingId": "BKG-3182",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-09-17T20:58:41Z"
+  },
+  {
+    "id": "TCH-40298",
+    "plannerId": "PLN-2102",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-18T00:32:48Z"
+  },
+  {
+    "id": "TCH-40299",
+    "plannerId": "PLN-2248",
+    "bookingId": "BKG-3015",
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-09-18T12:02:29Z"
+  },
+  {
+    "id": "TCH-40300",
+    "plannerId": "PLN-2040",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-09-18T13:56:32Z"
+  },
+  {
+    "id": "TCH-40301",
+    "plannerId": "PLN-2197",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Breakout room tour",
+    "occurredAt": "2026-09-18T22:15:38Z"
+  },
+  {
+    "id": "TCH-40302",
+    "plannerId": "PLN-2058",
+    "bookingId": "BKG-3171",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-19T13:52:56Z"
+  },
+  {
+    "id": "TCH-40303",
+    "plannerId": "PLN-2017",
+    "bookingId": "BKG-3045",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-09-19T23:40:24Z"
+  },
+  {
+    "id": "TCH-40304",
+    "plannerId": "PLN-2165",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-09-20T18:21:44Z"
+  },
+  {
+    "id": "TCH-40305",
+    "plannerId": "PLN-2071",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-22T01:30:51Z"
+  },
+  {
+    "id": "TCH-40306",
+    "plannerId": "PLN-2157",
+    "bookingId": null,
+    "type": "site tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-09-22T12:27:54Z"
+  },
+  {
+    "id": "TCH-40307",
+    "plannerId": "PLN-2246",
+    "bookingId": "BKG-3055",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-23T05:00:32Z"
+  },
+  {
+    "id": "TCH-40308",
+    "plannerId": "PLN-2079",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-23T16:50:23Z"
+  },
+  {
+    "id": "TCH-40309",
+    "plannerId": "PLN-2130",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-23T21:00:30Z"
+  },
+  {
+    "id": "TCH-40310",
+    "plannerId": "PLN-2218",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-09-24T01:21:54Z"
+  },
+  {
+    "id": "TCH-40311",
+    "plannerId": "PLN-2142",
+    "bookingId": "BKG-3100",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-09-24T01:46:52Z"
+  },
+  {
+    "id": "TCH-40312",
+    "plannerId": "PLN-2133",
+    "bookingId": "BKG-3030",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-24T02:43:26Z"
+  },
+  {
+    "id": "TCH-40313",
+    "plannerId": "PLN-2090",
+    "bookingId": "BKG-3110",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-24T10:41:05Z"
+  },
+  {
+    "id": "TCH-40314",
+    "plannerId": "PLN-2034",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-09-24T11:19:08Z"
+  },
+  {
+    "id": "TCH-40315",
+    "plannerId": "PLN-2133",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-09-25T12:55:10Z"
+  },
+  {
+    "id": "TCH-40316",
+    "plannerId": "PLN-2156",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-09-27T01:39:21Z"
+  },
+  {
+    "id": "TCH-40317",
+    "plannerId": "PLN-2194",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-09-27T02:28:51Z"
+  },
+  {
+    "id": "TCH-40318",
+    "plannerId": "PLN-2204",
+    "bookingId": "BKG-3167",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-09-27T07:31:08Z"
+  },
+  {
+    "id": "TCH-40319",
+    "plannerId": "PLN-2255",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-09-27 18:16"
+  },
+  {
+    "id": "TCH-40320",
+    "plannerId": "PLN-2152",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-09-29 04:31"
+  },
+  {
+    "id": "TCH-40321",
+    "plannerId": "PLN-2081",
+    "bookingId": "BKG-3170",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-29T11:01:23Z"
+  },
+  {
+    "id": "TCH-40322",
+    "plannerId": "PLN-2248",
+    "bookingId": "BKG-3138",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-09-29T17:49:16Z"
+  },
+  {
+    "id": "TCH-40323",
+    "plannerId": "PLN-2086",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-09-29T22:21:42Z"
+  },
+  {
+    "id": "TCH-40324",
+    "plannerId": "PLN-2239",
+    "bookingId": "BKG-3068",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-09-30T07:57:29Z"
+  },
+  {
+    "id": "TCH-40325",
+    "plannerId": "PLN-2118",
+    "bookingId": "BKG-3028",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-09-30T16:47:49Z"
+  },
+  {
+    "id": "TCH-40326",
+    "plannerId": "PLN-2202",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-02T13:02:10Z"
+  },
+  {
+    "id": "TCH-40327",
+    "plannerId": "PLN-2067",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-02T15:33:58Z"
+  },
+  {
+    "id": "TCH-40328",
+    "plannerId": "PLN-2073",
+    "bookingId": "BKG-3203",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-10-02T21:59:25Z"
+  },
+  {
+    "id": "TCH-40329",
+    "plannerId": "PLN-2210",
+    "bookingId": "BKG-3089",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-10-03T21:14:01Z"
+  },
+  {
+    "id": "TCH-40330",
+    "plannerId": "PLN-2200",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-10-03T23:33:08Z"
+  },
+  {
+    "id": "TCH-40331",
+    "plannerId": "PLN-2030",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-10-04T11:40:14Z"
+  },
+  {
+    "id": "TCH-40332",
+    "plannerId": "PLN-2249",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-04T14:43:38Z"
+  },
+  {
+    "id": "TCH-40333",
+    "plannerId": "PLN-2166",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-06T18:21:36Z"
+  },
+  {
+    "id": "TCH-40334",
+    "plannerId": "PLN-2107",
+    "bookingId": "BKG-3202",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-06T21:00:43Z"
+  },
+  {
+    "id": "TCH-40335",
+    "plannerId": "PLN-2131",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-06T22:41:17Z"
+  },
+  {
+    "id": "TCH-40336",
+    "plannerId": "PLN-2283",
+    "bookingId": "BKG-3186",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-07T03:56:26Z"
+  },
+  {
+    "id": "TCH-40337",
+    "plannerId": "PLN-2248",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-07T08:02:40Z"
+  },
+  {
+    "id": "TCH-40338",
+    "plannerId": "PLN-2010",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-07T11:37:23Z"
+  },
+  {
+    "id": "TCH-40339",
+    "plannerId": "PLN-2175",
+    "bookingId": "BKG-3153",
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-08T04:13:27Z"
+  },
+  {
+    "id": "TCH-40340",
+    "plannerId": "PLN-2240",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-10-08T07:54:22Z"
+  },
+  {
+    "id": "TCH-40341",
+    "plannerId": "PLN-2281",
+    "bookingId": "BKG-3020",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-10T08:57:24Z"
+  },
+  {
+    "id": "TCH-40342",
+    "plannerId": "PLN-2259",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-10-10T17:20:52Z"
+  },
+  {
+    "id": "TCH-40343",
+    "plannerId": "PLN-2050",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-10T20:47:37Z"
+  },
+  {
+    "id": "TCH-40344",
+    "plannerId": "PLN-2208",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-10-10T23:53:54Z"
+  },
+  {
+    "id": "TCH-40345",
+    "plannerId": "PLN-2270",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-10-11T06:57:48Z"
+  },
+  {
+    "id": "TCH-40346",
+    "plannerId": "PLN-2105",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-11T21:23:49Z"
+  },
+  {
+    "id": "TCH-40347",
+    "plannerId": "PLN-2116",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-10-13T06:11:21Z"
+  },
+  {
+    "id": "TCH-40348",
+    "plannerId": "PLN-2160",
+    "bookingId": "BKG-3048",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-10-13T07:25:10Z"
+  },
+  {
+    "id": "TCH-40349",
+    "plannerId": "PLN-2275",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-13T13:32:21Z"
+  },
+  {
+    "id": "TCH-40350",
+    "plannerId": "PLN-2146",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-13T14:19:45Z"
+  },
+  {
+    "id": "TCH-40351",
+    "plannerId": "PLN-2214",
+    "bookingId": "BKG-3102",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-10-13T19:23:13Z"
+  },
+  {
+    "id": "TCH-40352",
+    "plannerId": "PLN-2122",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-10-13T22:19:45Z"
+  },
+  {
+    "id": "TCH-40353",
+    "plannerId": "PLN-2187",
+    "bookingId": "BKG-3014",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-10-14T01:24:20Z"
+  },
+  {
+    "id": "TCH-40354",
+    "plannerId": "PLN-2114",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-10-14T01:57:46Z"
+  },
+  {
+    "id": "TCH-40355",
+    "plannerId": "PLN-2210",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-10-14T03:58:42Z"
+  },
+  {
+    "id": "TCH-40356",
+    "plannerId": "PLN-2259",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Tasting appointment",
+    "occurredAt": "2026-10-14T07:03:19Z"
+  },
+  {
+    "id": "TCH-40357",
+    "plannerId": "PLN-2019",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-14T18:58:40Z"
+  },
+  {
+    "id": "TCH-40358",
+    "plannerId": "PLN-2180",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-10-15T18:40:11Z"
+  },
+  {
+    "id": "TCH-40359",
+    "plannerId": "PLN-2140",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-10-16T07:56:17Z"
+  },
+  {
+    "id": "TCH-40360",
+    "plannerId": "PLN-2190",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-16T08:03:26Z"
+  },
+  {
+    "id": "TCH-40361",
+    "plannerId": "PLN-2123",
+    "bookingId": "BKG-3073",
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-10-16T21:21:12Z"
+  },
+  {
+    "id": "TCH-40362",
+    "plannerId": "PLN-2197",
+    "bookingId": "BKG-3017",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-17T05:30:47Z"
+  },
+  {
+    "id": "TCH-40363",
+    "plannerId": "PLN-2154",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-10-22T06:42:10Z"
+  },
+  {
+    "id": "TCH-40364",
+    "plannerId": "PLN-2036",
+    "bookingId": "BKG-3151",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-23 02:34"
+  },
+  {
+    "id": "TCH-40365",
+    "plannerId": "PLN-2260",
+    "bookingId": "BKG-3124",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-10-24T09:49:46Z"
+  },
+  {
+    "id": "TCH-40366",
+    "plannerId": "PLN-2247",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-24T22:54:22Z"
+  },
+  {
+    "id": "TCH-40367",
+    "plannerId": "PLN-2043",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-25T07:53:46Z"
+  },
+  {
+    "id": "TCH-40368",
+    "plannerId": "PLN-2086",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-10-25T16:34:20Z"
+  },
+  {
+    "id": "TCH-40369",
+    "plannerId": "PLN-2020",
+    "bookingId": "BKG-3034",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-25T16:58:21Z"
+  },
+  {
+    "id": "TCH-40370",
+    "plannerId": "PLN-2133",
+    "bookingId": "BKG-3207",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-10-26T08:51:17Z"
+  },
+  {
+    "id": "TCH-40371",
+    "plannerId": "PLN-2205",
+    "bookingId": "BKG-3099",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-10-27T05:19:24Z"
+  },
+  {
+    "id": "TCH-40372",
+    "plannerId": "PLN-2053",
+    "bookingId": "BKG-3004",
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-10-27T07:45:11Z"
+  },
+  {
+    "id": "TCH-40373",
+    "plannerId": "PLN-2198",
+    "bookingId": "BKG-3031",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-10-27T10:43:40Z"
+  },
+  {
+    "id": "TCH-40374",
+    "plannerId": "PLN-2206",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-10-28T15:32:47Z"
+  },
+  {
+    "id": "TCH-40375",
+    "plannerId": "PLN-2021",
+    "bookingId": "BKG-3135",
+    "type": "Call",
+    "subject": "Post-event debrief",
+    "occurredAt": "2026-10-28T17:25:23Z"
+  },
+  {
+    "id": "TCH-40376",
+    "plannerId": "PLN-2165",
+    "bookingId": "BKG-3070",
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-10-30T06:13:47Z"
+  },
+  {
+    "id": "TCH-40377",
+    "plannerId": "PLN-2019",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-10-30T22:27:02Z"
+  },
+  {
+    "id": "TCH-40378",
+    "plannerId": "PLN-2037",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-10-31T20:28:42Z"
+  },
+  {
+    "id": "TCH-40379",
+    "plannerId": "PLN-2049",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-11-02T06:39:34Z"
+  },
+  {
+    "id": "TCH-40380",
+    "plannerId": "PLN-2137",
+    "bookingId": "BKG-3087",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-02T16:49:22Z"
+  },
+  {
+    "id": "TCH-40381",
+    "plannerId": "PLN-2035",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-11-02T19:55:24Z"
+  },
+  {
+    "id": "TCH-40382",
+    "plannerId": "PLN-2030",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-11-03T10:08:46Z"
+  },
+  {
+    "id": "TCH-40383",
+    "plannerId": "PLN-2012",
+    "bookingId": "BKG-3082",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-03T17:53:28Z"
+  },
+  {
+    "id": "TCH-40384",
+    "plannerId": "PLN-2169",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-11-04T03:19:04Z"
+  },
+  {
+    "id": "TCH-40385",
+    "plannerId": "PLN-2100",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-04T11:27:53Z"
+  },
+  {
+    "id": "TCH-40386",
+    "plannerId": "PLN-2114",
+    "bookingId": "BKG-3036",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-04T16:09:35Z"
+  },
+  {
+    "id": "TCH-40387",
+    "plannerId": "PLN-2205",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-11-05T18:43:12Z"
+  },
+  {
+    "id": "TCH-40388",
+    "plannerId": "PLN-2267",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-05T22:08:16Z"
+  },
+  {
+    "id": "TCH-40389",
+    "plannerId": "PLN-2279",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent deposit invoice",
+    "occurredAt": "2026-11-06T06:49:53Z"
+  },
+  {
+    "id": "TCH-40390",
+    "plannerId": "PLN-2256",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-06T16:55:55Z"
+  },
+  {
+    "id": "TCH-40391",
+    "plannerId": "PLN-2219",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-11-06T22:50:28Z"
+  },
+  {
+    "id": "TCH-40392",
+    "plannerId": "PLN-2185",
+    "bookingId": "BKG-3052",
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-11-08T00:29:24Z"
+  },
+  {
+    "id": "TCH-40393",
+    "plannerId": "PLN-2044",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-11-08T03:11:50Z"
+  },
+  {
+    "id": "TCH-40394",
+    "plannerId": "PLN-2024",
+    "bookingId": "BKG-3172",
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-11-08T08:13:20Z"
+  },
+  {
+    "id": "TCH-40395",
+    "plannerId": "PLN-2077",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-11-08T14:53:36Z"
+  },
+  {
+    "id": "TCH-40396",
+    "plannerId": "PLN-2112",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent contract",
+    "occurredAt": "2026-11-08T16:10:39Z"
+  },
+  {
+    "id": "TCH-40397",
+    "plannerId": "PLN-2275",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-11-08T20:46:10Z"
+  },
+  {
+    "id": "TCH-40398",
+    "plannerId": "PLN-2041",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-11-09T10:18:51Z"
+  },
+  {
+    "id": "TCH-40399",
+    "plannerId": "PLN-2101",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-10T03:43:16Z"
+  },
+  {
+    "id": "TCH-40400",
+    "plannerId": "PLN-2031",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-11T06:58:58Z"
+  },
+  {
+    "id": "TCH-40401",
+    "plannerId": "PLN-2063",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-11-12T04:15:20Z"
+  },
+  {
+    "id": "TCH-40402",
+    "plannerId": "PLN-2171",
+    "bookingId": "BKG-3044",
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-12T21:14:18Z"
+  },
+  {
+    "id": "TCH-40403",
+    "plannerId": "PLN-2025",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent banquet event order",
+    "occurredAt": "2026-11-12T22:40:51Z"
+  },
+  {
+    "id": "TCH-40404",
+    "plannerId": "PLN-2124",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Ballroom walkthrough",
+    "occurredAt": "2026-11-13T00:59:47Z"
+  },
+  {
+    "id": "TCH-40405",
+    "plannerId": "PLN-2042",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-11-13T13:44:52Z"
+  },
+  {
+    "id": "TCH-40406",
+    "plannerId": "PLN-2112",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-11-13T19:48:06Z"
+  },
+  {
+    "id": "TCH-40407",
+    "plannerId": "PLN-2090",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-14T01:01:49Z"
+  },
+  {
+    "id": "TCH-40408",
+    "plannerId": "PLN-2042",
+    "bookingId": "BKG-3157",
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-11-14T17:28:17Z"
+  },
+  {
+    "id": "TCH-40409",
+    "plannerId": "PLN-2139",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Load-in review",
+    "occurredAt": "2026-11-14T22:33:14Z"
+  },
+  {
+    "id": "TCH-40410",
+    "plannerId": "PLN-2033",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Catering minimums",
+    "occurredAt": "2026-11-16T10:04:13Z"
+  },
+  {
+    "id": "TCH-40411",
+    "plannerId": "PLN-2004",
+    "bookingId": "BKG-3114",
+    "type": "Email",
+    "subject": "Sent proposal",
+    "occurredAt": "2026-11-16T19:15:27Z"
+  },
+  {
+    "id": "TCH-40412",
+    "plannerId": "PLN-2134",
+    "bookingId": "BKG-3048",
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-11-17T08:41:55Z"
+  },
+  {
+    "id": "TCH-40413",
+    "plannerId": "PLN-2079",
+    "bookingId": "BKG-3131",
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-17T10:22:20Z"
+  },
+  {
+    "id": "TCH-40414",
+    "plannerId": "PLN-2059",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-17T14:57:27Z"
+  },
+  {
+    "id": "TCH-40415",
+    "plannerId": "PLN-2140",
+    "bookingId": null,
+    "type": "Email",
+    "subject": "Sent floor plan",
+    "occurredAt": "2026-11-18T17:14:25Z"
+  },
+  {
+    "id": "TCH-40416",
+    "plannerId": "PLN-2162",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-11-18T18:53:34Z"
+  },
+  {
+    "id": "TCH-40417",
+    "plannerId": "PLN-2175",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Date availability",
+    "occurredAt": "2026-11-19T03:34:34Z"
+  },
+  {
+    "id": "TCH-40418",
+    "plannerId": "PLN-2281",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "AV requirements",
+    "occurredAt": "2026-11-19T14:02:44Z"
+  },
+  {
+    "id": "TCH-40419",
+    "plannerId": "PLN-2246",
+    "bookingId": null,
+    "type": "Site Tour",
+    "subject": "Final walkthrough",
+    "occurredAt": "2026-11-19T14:19:41Z"
+  },
+  {
+    "id": "TCH-40420",
+    "plannerId": "PLN-2177",
+    "bookingId": null,
+    "type": "Call",
+    "subject": "Room block discussion",
+    "occurredAt": "2026-11-20T00:29:11Z"
+  }
+]

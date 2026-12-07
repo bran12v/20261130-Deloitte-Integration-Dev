@@ -1,0 +1,1800 @@
+[
+  {
+    "id": "REQ-3001",
+    "clientId": "CLT-1053",
+    "hiringManagerId": "HMG-2110",
+    "title": "Senior Software Engineer - Riverbend (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": null,
+    "targetStartDate": "2025-12-22"
+  },
+  {
+    "id": "REQ-3002",
+    "clientId": "CLT-1005",
+    "hiringManagerId": "HMG-2046",
+    "title": "Data Engineer - Northspire (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 24000,
+    "targetStartDate": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "REQ-3003",
+    "clientId": "CLT-0042",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Driftline (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 10000,
+    "targetStartDate": "2027-02-01"
+  },
+  {
+    "id": "REQ-3004",
+    "clientId": "CLT-1036",
+    "hiringManagerId": "HMG-2082",
+    "title": "Project Manager - Vireo (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 29000,
+    "targetStartDate": "2026-07-06"
+  },
+  {
+    "id": "REQ-3005",
+    "clientId": "CLT-1006",
+    "hiringManagerId": "HMG-2142",
+    "title": "Registered Nurse - Kestrelwood (Contract)",
+    "status": "Offer Extended",
+    "placementFee": -16000,
+    "targetStartDate": "2027-03-04"
+  },
+  {
+    "id": "REQ-3006",
+    "clientId": "CLT-1013",
+    "hiringManagerId": "HMG-2092",
+    "title": "Project Manager - Fernhill (Full-time)",
+    "status": "OFFER EXTENDED",
+    "placementFee": 22500,
+    "targetStartDate": "2026-12-10"
+  },
+  {
+    "id": "REQ-3007",
+    "clientId": "CLT-1011",
+    "hiringManagerId": "HMG-2141",
+    "title": "Financial Analyst - Ashenford (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 22500,
+    "targetStartDate": "2026-12-31"
+  },
+  {
+    "id": "REQ-3008",
+    "clientId": "CLT-1024",
+    "hiringManagerId": "HMG-2154",
+    "title": "Financial Analyst - Clearbrook (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 22000,
+    "targetStartDate": "2027-03-20"
+  },
+  {
+    "id": "REQ-3009",
+    "clientId": "CLT-1029",
+    "hiringManagerId": "HMG-2005",
+    "title": "Registered Nurse - Foxglove (Contract)",
+    "status": "Sourcing",
+    "placementFee": 15000,
+    "targetStartDate": "2027-02-26"
+  },
+  {
+    "id": "REQ-3010",
+    "clientId": "CLT-1011",
+    "hiringManagerId": "HMG-2219",
+    "title": "Registered Nurse - Ashenford (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 15500,
+    "targetStartDate": "2026-10-23"
+  },
+  {
+    "id": "REQ-3011",
+    "clientId": "CLT-1056",
+    "hiringManagerId": "HMG-2013",
+    "title": "Warehouse Supervisor - Hazelwood (Contract-to-hire) ",
+    "status": "Interviewing",
+    "placementFee": 13500,
+    "targetStartDate": "2026-12-14"
+  },
+  {
+    "id": "REQ-3012",
+    "clientId": "CLT-1002",
+    "hiringManagerId": "HMG-2088",
+    "title": "Project Manager - Amberline (Full-time)",
+    "status": "closed_unfilled",
+    "placementFee": 25000,
+    "targetStartDate": "2026-01-05"
+  },
+  {
+    "id": "REQ-3013",
+    "clientId": "CLT-1011",
+    "hiringManagerId": "HMG-2288",
+    "title": "Project Manager - Ashenford (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 20500,
+    "targetStartDate": "2027-01-21"
+  },
+  {
+    "id": "REQ-3014",
+    "clientId": "CLT-1003",
+    "hiringManagerId": "HMG-2204",
+    "title": "Data Engineer - Redfern (Contract)",
+    "status": "Filled",
+    "placementFee": 28000,
+    "targetStartDate": "2026-08-16"
+  },
+  {
+    "id": "REQ-3015",
+    "clientId": "CLT-1019",
+    "hiringManagerId": "HMG-2213",
+    "title": "Warehouse Supervisor - Opaline (Contract-to-hire)",
+    "status": "Offer Extended",
+    "placementFee": 13500,
+    "targetStartDate": "2027-06-12"
+  },
+  {
+    "id": "REQ-3016",
+    "clientId": "CLT-1046",
+    "hiringManagerId": "HMG-2016",
+    "title": "Project Manager - Sablewood (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 28500
+  },
+  {
+    "id": "REQ-3017",
+    "clientId": "CLT-1015",
+    "hiringManagerId": "HMG-2012",
+    "title": "Senior Software Engineer - Nightjar (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 32500,
+    "targetStartDate": "2025-08-08"
+  },
+  {
+    "id": "REQ-3018",
+    "clientId": "CLT-1005",
+    "hiringManagerId": "HMG-2147",
+    "title": "Project Manager - Northspire (Full-time)",
+    "status": "Open",
+    "placementFee": 30000,
+    "targetStartDate": "2027-03-24"
+  },
+  {
+    "id": "REQ-3019",
+    "clientId": "CLT-1030",
+    "hiringManagerId": "HMG-2033",
+    "title": "Project Manager - Willowmere (Full-time)",
+    "status": "Open",
+    "placementFee": 15500,
+    "targetStartDate": "2027-02-03"
+  },
+  {
+    "id": "REQ-3020",
+    "clientId": "CLT-1037",
+    "hiringManagerId": "HMG-2037",
+    "title": "Financial Analyst - Flintlock (Contract)",
+    "status": "Filled",
+    "placementFee": 19000,
+    "targetStartDate": "2026-01-17"
+  },
+  {
+    "id": "REQ-3021",
+    "clientId": "CLT-1049",
+    "hiringManagerId": "HMG-2118",
+    "title": "Project Manager - Juniperline (Full-time)",
+    "status": "Filled",
+    "placementFee": 27500,
+    "targetStartDate": "2025-11-17"
+  },
+  {
+    "id": "REQ-3022",
+    "clientId": "CLT-1019",
+    "hiringManagerId": "HMG-2197",
+    "title": "Senior Software Engineer - Opaline (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": "$34,000.00",
+    "targetStartDate": "2025-07-14"
+  },
+  {
+    "id": "REQ-3023",
+    "clientId": "CLT-1055",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Violetta (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 8000,
+    "targetStartDate": "2026-01-20"
+  },
+  {
+    "id": "REQ-3024",
+    "clientId": "CLT-1060",
+    "hiringManagerId": "HMG-2296",
+    "title": "Warehouse Supervisor - Pinecrest (Full-time)",
+    "status": "Filled",
+    "placementFee": 11500,
+    "targetStartDate": "2026-01-28"
+  },
+  {
+    "id": "REQ-3025",
+    "clientId": "CLT-1055",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Violetta (Full-time)",
+    "status": "sourcing",
+    "placementFee": "$24,000.00",
+    "targetStartDate": "2027-05-28"
+  },
+  {
+    "id": "REQ-3026",
+    "clientId": "CLT-1032",
+    "hiringManagerId": "HMG-2078",
+    "title": "Senior Software Engineer - Lakeshore (Full-time)",
+    "status": "Sourcing",
+    "placementFee": "$32,500.00",
+    "targetStartDate": "2027-01-12"
+  },
+  {
+    "id": "REQ-3027",
+    "clientId": "CLT-1059",
+    "hiringManagerId": "HMG-2130",
+    "title": "Senior Software Engineer - Quillfeather (Contract)",
+    "status": "Interviewing",
+    "placementFee": 33000,
+    "targetStartDate": "2026-12-05"
+  },
+  {
+    "id": "REQ-3028",
+    "clientId": "CLT-1004",
+    "hiringManagerId": "HMG-2044",
+    "title": "Financial Analyst - Highwater (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 25500,
+    "targetStartDate": "2025-09-10"
+  },
+  {
+    "id": "REQ-3029",
+    "clientId": "CLT-1038",
+    "hiringManagerId": "HMG-2231",
+    "title": "Registered Nurse - Dawnridge (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 15500,
+    "targetStartDate": "2027-04-21"
+  },
+  {
+    "id": "REQ-3030",
+    "clientId": "CLT-1027",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Ironwood (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 8500,
+    "targetStartDate": "2027-05-19"
+  },
+  {
+    "id": "REQ-3031",
+    "clientId": "CLT-1006",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Kestrelwood (Full-time)",
+    "status": "Filled",
+    "placementFee": 41000,
+    "targetStartDate": "2025-12-21"
+  },
+  {
+    "id": "REQ-3032",
+    "clientId": "CLT-1060",
+    "hiringManagerId": "HMG-2209",
+    "title": "Data Engineer - Pinecrest (Contract)",
+    "status": "Open",
+    "placementFee": "30500",
+    "targetStartDate": "2027-04-07"
+  },
+  {
+    "id": "REQ-3033",
+    "clientId": "CLT-1003",
+    "hiringManagerId": null,
+    "title": "Project Manager - Redfern (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 30000,
+    "targetStartDate": "2027-03-06"
+  },
+  {
+    "id": "REQ-3034",
+    "clientId": "CLT-1021",
+    "hiringManagerId": null,
+    "title": "Project Manager - Waxwing (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 23500,
+    "targetStartDate": "2026-03-21"
+  },
+  {
+    "id": "REQ-3035",
+    "clientId": "CLT-1049",
+    "hiringManagerId": "HMG-2118",
+    "title": "Project Manager - Juniperline (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 23000,
+    "targetStartDate": "2026-12-09"
+  },
+  {
+    "id": "REQ-3036",
+    "clientId": "CLT-1008",
+    "hiringManagerId": "HMG-2266",
+    "title": "Financial Analyst - Glasswing (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 25000,
+    "targetStartDate": "2026-11-12"
+  },
+  {
+    "id": "REQ-3037",
+    "clientId": "CLT-1010",
+    "hiringManagerId": "HMG-2028",
+    "title": "Warehouse Supervisor - Umbercrest (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 15000,
+    "targetStartDate": "2025-08-23"
+  },
+  {
+    "id": "REQ-3038",
+    "clientId": "CLT-1037",
+    "hiringManagerId": "HMG-2185",
+    "title": "Registered Nurse - Flintlock (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 17500,
+    "targetStartDate": "2025-07-23"
+  },
+  {
+    "id": "REQ-3039",
+    "clientId": "CLT-1008",
+    "hiringManagerId": "HMG-2146",
+    "title": "Registered Nurse - Glasswing (Full-time)",
+    "status": "Filled",
+    "placementFee": 17500,
+    "targetStartDate": "2025-12-16"
+  },
+  {
+    "id": "REQ-3040",
+    "clientId": "CLT-1015",
+    "hiringManagerId": "HMG-2012",
+    "title": "Project Manager - Nightjar (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 29000,
+    "targetStartDate": "2026-04-19"
+  },
+  {
+    "id": "REQ-3041",
+    "clientId": "CLT-1005",
+    "hiringManagerId": "HMG-2228",
+    "title": "Financial Analyst - Northspire (Full-time)",
+    "status": "Filled",
+    "placementFee": 17000,
+    "targetStartDate": "2025-07-17"
+  },
+  {
+    "id": "REQ-3042",
+    "clientId": "CLT-1029",
+    "hiringManagerId": "HMG-2286",
+    "title": "Registered Nurse - Foxglove (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 21500,
+    "targetStartDate": "2027-03-29"
+  },
+  {
+    "id": "REQ-3043",
+    "clientId": "CLT-1008",
+    "hiringManagerId": "HMG-2187",
+    "title": "Financial Analyst - Glasswing (Full-time)",
+    "status": "Open",
+    "targetStartDate": "2026-12-03"
+  },
+  {
+    "id": "REQ-3044",
+    "clientId": "CLT-1046",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Sablewood (Full-time)",
+    "status": "Filled",
+    "placementFee": 43500,
+    "targetStartDate": "2025-12-20"
+  },
+  {
+    "id": "REQ-3045",
+    "clientId": "CLT-1031",
+    "hiringManagerId": "HMG-2248",
+    "title": "Senior Software Engineer - Goldcrest (Full-time)",
+    "status": "On Hold",
+    "placementFee": 30500,
+    "targetStartDate": "2027-06-07"
+  },
+  {
+    "id": "REQ-3046",
+    "clientId": "CLT-1016",
+    "hiringManagerId": "HMG-2232",
+    "title": "Project Manager - Jaybird (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 27500,
+    "targetStartDate": "2026-02-02"
+  },
+  {
+    "id": "REQ-3047",
+    "clientId": "CLT-1006",
+    "hiringManagerId": "HMG-2260",
+    "title": "Financial Analyst - Kestrelwood (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 19500,
+    "targetStartDate": "2026-12-30"
+  },
+  {
+    "id": "REQ-3048",
+    "clientId": "CLT-1037",
+    "hiringManagerId": "HMG-2006",
+    "title": "Warehouse Supervisor - Flintlock (Contract)",
+    "status": "Open",
+    "placementFee": 11000,
+    "targetStartDate": "2027-05-08"
+  },
+  {
+    "id": "REQ-3049",
+    "clientId": "CLT-1053",
+    "hiringManagerId": "HMG-2208",
+    "title": "Senior Software Engineer - Riverbend (Full-time)",
+    "status": "Filled",
+    "placementFee": 40000,
+    "targetStartDate": "2025-10-14"
+  },
+  {
+    "id": "REQ-3050",
+    "clientId": "CLT-1029",
+    "hiringManagerId": "HMG-2087",
+    "title": "Financial Analyst - Foxglove (Full-time)",
+    "status": "Filled",
+    "placementFee": 18500,
+    "targetStartDate": "2026-04-25"
+  },
+  {
+    "id": "REQ-3051",
+    "clientId": "CLT-1023",
+    "hiringManagerId": null,
+    "title": "Data Engineer - Dovetail (Full-time)",
+    "status": "Filled",
+    "placementFee": 35500,
+    "targetStartDate": "2026-06-07"
+  },
+  {
+    "id": "REQ-3052",
+    "clientId": "CLT-1035",
+    "hiringManagerId": "HMG-2263",
+    "title": "Warehouse Supervisor - Bluewing (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 9500,
+    "targetStartDate": "2027-03-27"
+  },
+  {
+    "id": "REQ-3053",
+    "clientId": "CLT-1057",
+    "hiringManagerId": "HMG-2081",
+    "title": "Senior Software Engineer - Elderglen (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 40500,
+    "targetStartDate": "2027-02-26"
+  },
+  {
+    "id": "REQ-3054",
+    "clientId": "CLT-1013",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Fernhill (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 43000,
+    "targetStartDate": "2026-02-23"
+  },
+  {
+    "id": "REQ-3055",
+    "clientId": "CLT-1057",
+    "hiringManagerId": "HMG-2157",
+    "title": "Registered Nurse - Elderglen (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 19500,
+    "targetStartDate": "2025-11-14"
+  },
+  {
+    "id": "REQ-3056",
+    "clientId": "CLT-1054",
+    "hiringManagerId": "HMG-2103",
+    "title": "Warehouse Supervisor - Lumenridge (Contract-to-hire)",
+    "status": "Offer Extended",
+    "placementFee": -9000,
+    "targetStartDate": "2027-01-12"
+  },
+  {
+    "id": "REQ-3057",
+    "clientId": "CLT-1043",
+    "hiringManagerId": null,
+    "title": "Project Manager - Coralbay (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 29500,
+    "targetStartDate": "2026-10-23"
+  },
+  {
+    "id": "REQ-3058",
+    "clientId": "CLT-1063",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Peregrine (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 12000,
+    "targetStartDate": "2027-04-01"
+  },
+  {
+    "id": "REQ-3059",
+    "clientId": "CLT-1061",
+    "hiringManagerId": null,
+    "title": "Data Engineer - Vireo (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 29500,
+    "targetStartDate": "2026-08-31"
+  },
+  {
+    "id": "REQ-3060",
+    "clientId": "CLT-1013",
+    "hiringManagerId": "HMG-2107",
+    "title": "Project Manager - Fernhill (Full-time)",
+    "status": "Filled",
+    "placementFee": 24500,
+    "targetStartDate": "2026-07-08"
+  },
+  {
+    "id": "REQ-3061",
+    "clientId": "CLT-1047",
+    "hiringManagerId": "HMG-2152",
+    "title": "Senior Software Engineer - Cinderfield (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 40500,
+    "targetStartDate": "2025-12-12"
+  },
+  {
+    "id": "REQ-3062",
+    "clientId": "CLT-1053",
+    "hiringManagerId": "HMG-2062",
+    "title": "Warehouse Supervisor - Riverbend (Contract-to-hire)",
+    "status": "OPEN",
+    "placementFee": 14500,
+    "targetStartDate": "2026-12-28"
+  },
+  {
+    "id": "REQ-3063",
+    "clientId": "CLT-1041",
+    "hiringManagerId": "HMG-2015",
+    "title": "Data Engineer - Upwind (Contract)",
+    "status": "Open",
+    "placementFee": 39500,
+    "targetStartDate": "2027-02-11"
+  },
+  {
+    "id": "REQ-3064",
+    "clientId": "CLT-1056",
+    "hiringManagerId": "HMG-2299",
+    "title": "Warehouse Supervisor - Hazelwood (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 15000,
+    "targetStartDate": "2027-01-11"
+  },
+  {
+    "id": "REQ-3065",
+    "clientId": "CLT-1018",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Bramblecove (Full-time)",
+    "status": "Filled",
+    "placementFee": 9000,
+    "targetStartDate": "2026-05-01"
+  },
+  {
+    "id": "REQ-3066",
+    "clientId": "CLT-1099",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Lumenridge (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 20000,
+    "targetStartDate": "2026-07-24"
+  },
+  {
+    "id": "REQ-3067",
+    "clientId": "CLT-1031",
+    "hiringManagerId": "HMG-2242",
+    "title": "Data Engineer - Goldcrest (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 28000,
+    "targetStartDate": "2025-08-23"
+  },
+  {
+    "id": "REQ-3068",
+    "clientId": "CLT-1060",
+    "hiringManagerId": "HMG-2250",
+    "title": "Registered Nurse - Pinecrest (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 15000,
+    "targetStartDate": "05/29/2027"
+  },
+  {
+    "id": "REQ-3069",
+    "clientId": "CLT-1064",
+    "hiringManagerId": "HMG-2294",
+    "title": "Registered Nurse - Redfern (Contract)",
+    "status": "Filled",
+    "placementFee": 20000,
+    "targetStartDate": "2025-08-23"
+  },
+  {
+    "id": "REQ-3070",
+    "clientId": "CLT-1042",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Brightpath (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 18500,
+    "targetStartDate": "2027-06-21"
+  },
+  {
+    "id": "REQ-3071",
+    "clientId": "CLT-1019",
+    "hiringManagerId": "HMG-2027",
+    "title": "Warehouse Supervisor - Opaline (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 14000,
+    "targetStartDate": "2026-10-06"
+  },
+  {
+    "id": "REQ-3072",
+    "clientId": "CLT-1037",
+    "hiringManagerId": "HMG-2037",
+    "title": "Project Manager - Flintlock (Contract)",
+    "status": "Interviewing",
+    "placementFee": 25500,
+    "targetStartDate": "2027-02-23"
+  },
+  {
+    "id": "REQ-3073",
+    "clientId": "CLT-1027",
+    "hiringManagerId": "HMG-2200",
+    "title": "Warehouse Supervisor - Ironwood (Full-time)",
+    "status": "Open",
+    "placementFee": 0,
+    "targetStartDate": "2027-04-28"
+  },
+  {
+    "id": "REQ-3074",
+    "clientId": "CLT-1006",
+    "hiringManagerId": null,
+    "title": "Project Manager - Kestrelwood (Contract)",
+    "status": "Sourcing",
+    "placementFee": 19000,
+    "targetStartDate": "2027-05-22"
+  },
+  {
+    "id": "REQ-3075",
+    "clientId": "CLT-1010",
+    "hiringManagerId": "HMG-2028",
+    "title": "Registered Nurse - Umbercrest (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 14500,
+    "targetStartDate": "2026-05-15"
+  },
+  {
+    "id": "REQ-3076",
+    "clientId": "CLT-1055",
+    "hiringManagerId": "HMG-2165",
+    "title": "Registered Nurse - Violetta (Contract)",
+    "status": "Sourcing",
+    "placementFee": 15500,
+    "targetStartDate": "2026-12-14"
+  },
+  {
+    "id": "REQ-3077",
+    "clientId": "CLT-1018",
+    "hiringManagerId": "HMG-2120",
+    "title": "Project Manager - Bramblecove (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 19000,
+    "targetStartDate": "2027-01-11"
+  },
+  {
+    "id": "REQ-3078",
+    "clientId": "CLT-1003",
+    "hiringManagerId": null,
+    "title": "Project Manager - Redfern (Full-time)",
+    "status": "Open",
+    "placementFee": 25000,
+    "targetStartDate": "2027-06-06"
+  },
+  {
+    "id": "REQ-3079",
+    "clientId": "CLT-1063",
+    "hiringManagerId": "HMG-2227",
+    "title": "Registered Nurse - Peregrine (Full-time)",
+    "status": "Filled",
+    "placementFee": 14500,
+    "targetStartDate": "2026-02-07"
+  },
+  {
+    "id": "REQ-3080",
+    "clientId": "CLT-1062",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Goldcrest (Full-time)",
+    "status": "Open",
+    "placementFee": 15000,
+    "targetStartDate": "2027-06-24"
+  },
+  {
+    "id": "REQ-3081",
+    "clientId": "CLT-1034",
+    "hiringManagerId": "HMG-2188",
+    "title": "Financial Analyst - Driftline (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 25500,
+    "targetStartDate": "2027-04-30"
+  },
+  {
+    "id": "REQ-3082",
+    "clientId": "CLT-1020",
+    "hiringManagerId": "HMG-2239",
+    "title": "Registered Nurse - Tanager (Full-time)",
+    "status": "Filled",
+    "placementFee": 17000,
+    "targetStartDate": "2026-04-15"
+  },
+  {
+    "id": "REQ-3083",
+    "clientId": "CLT-1038",
+    "hiringManagerId": "HMG-2057",
+    "title": "Warehouse Supervisor - Dawnridge (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": "11000",
+    "targetStartDate": "2026-08-19"
+  },
+  {
+    "id": "REQ-3084",
+    "clientId": "CLT-1039",
+    "hiringManagerId": "HMG-2253",
+    "title": "Warehouse Supervisor - Kitefield (Contract)",
+    "status": "Interviewing",
+    "placementFee": 13500,
+    "targetStartDate": "2027-04-04"
+  },
+  {
+    "id": "REQ-3085",
+    "clientId": "CLT-1008",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Glasswing (Contract)",
+    "status": "Open",
+    "placementFee": 39000,
+    "targetStartDate": "2027-06-10"
+  },
+  {
+    "id": "REQ-3086",
+    "clientId": "CLT-1049",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Juniperline (Full-time)",
+    "status": "Filled",
+    "placementFee": 16500,
+    "targetStartDate": "2025-07-15"
+  },
+  {
+    "id": "REQ-3087",
+    "clientId": "CLT-1019",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Opaline (Contract-to-hire)",
+    "status": "offer extended",
+    "placementFee": 19500,
+    "targetStartDate": "2027-04-09"
+  },
+  {
+    "id": "REQ-3088",
+    "clientId": "CLT-1059",
+    "hiringManagerId": "HMG-2217",
+    "title": "Data Engineer - Quillfeather (Contract)",
+    "status": "FILLED",
+    "placementFee": 32500,
+    "targetStartDate": "2025-07-19"
+  },
+  {
+    "id": "REQ-3089",
+    "clientId": "CLT-1029",
+    "hiringManagerId": "HMG-2053",
+    "title": "Data Engineer - Foxglove (Contract)",
+    "status": "Interviewing",
+    "placementFee": 27000,
+    "targetStartDate": "2027-04-27"
+  },
+  {
+    "id": "REQ-3090",
+    "clientId": "CLT-1033",
+    "hiringManagerId": "HMG-2274",
+    "title": "Warehouse Supervisor - Kingfisher (Contract)",
+    "status": "Open",
+    "placementFee": 14500,
+    "targetStartDate": "2027-02-06"
+  },
+  {
+    "id": "REQ-3091",
+    "clientId": "CLT-1052",
+    "hiringManagerId": "HMG-2275",
+    "title": "Data Engineer - Yarrowmere (Full-time)",
+    "status": "Filled",
+    "placementFee": 26000,
+    "targetStartDate": "2026-08-26"
+  },
+  {
+    "id": "REQ-3092",
+    "clientId": "CLT-1036",
+    "hiringManagerId": "HMG-2289",
+    "title": "Data Engineer - Vireo (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 34000,
+    "targetStartDate": "2026-07-29"
+  },
+  {
+    "id": "REQ-3093",
+    "clientId": "CLT-1020",
+    "hiringManagerId": "HMG-2135",
+    "title": "Data Engineer - Tanager (Full-time)",
+    "status": "Open",
+    "placementFee": 38000,
+    "targetStartDate": "06/10/2027"
+  },
+  {
+    "id": "REQ-3094",
+    "clientId": "CLT-1040",
+    "hiringManagerId": "HMG-2175",
+    "title": "Data Engineer - Oakmere (Contract-to-hire)",
+    "status": "Paused",
+    "placementFee": 30000,
+    "targetStartDate": "2027-02-15"
+  },
+  {
+    "id": "REQ-3095",
+    "clientId": "CLT-1001",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Moonbrook (Full-time)",
+    "status": "Closed-Unfilled",
+    "placementFee": 11500,
+    "targetStartDate": "2025-12-05"
+  },
+  {
+    "id": "REQ-3096",
+    "clientId": "CLT-1047",
+    "hiringManagerId": "HMG-2090",
+    "title": "Warehouse Supervisor - Cinderfield (Contract)",
+    "status": "Filled",
+    "placementFee": 12500,
+    "targetStartDate": "2026-06-29"
+  },
+  {
+    "id": "REQ-3097",
+    "clientId": "CLT-1056",
+    "hiringManagerId": null,
+    "title": "Project Manager - Hazelwood (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 27500,
+    "targetStartDate": "2026-05-13"
+  },
+  {
+    "id": "REQ-3098",
+    "clientId": "CLT-1024",
+    "hiringManagerId": "HMG-2034",
+    "title": "Financial Analyst - Clearbrook (Full-time)",
+    "status": "Filled",
+    "placementFee": 18500,
+    "targetStartDate": "2026-05-14"
+  },
+  {
+    "id": "REQ-3099",
+    "clientId": "CLT-1008",
+    "hiringManagerId": "HMG-2266",
+    "title": "Financial Analyst - Glasswing (Full-time)",
+    "status": "Open",
+    "placementFee": 19500,
+    "targetStartDate": "2027-03-22"
+  },
+  {
+    "id": "REQ-3100",
+    "clientId": "CLT-1003",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Redfern (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 21500,
+    "targetStartDate": "2027-03-20"
+  },
+  {
+    "id": "REQ-3101",
+    "clientId": "CLT-1059",
+    "hiringManagerId": "HMG-2130",
+    "title": "Warehouse Supervisor - Quillfeather (Full-time)",
+    "status": "Offer Extended",
+    "placementFee": 14500,
+    "targetStartDate": "2027-05-15"
+  },
+  {
+    "id": "REQ-3102",
+    "clientId": "CLT-1033",
+    "hiringManagerId": "HMG-2075",
+    "title": "Warehouse Supervisor - Kingfisher (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 14500,
+    "targetStartDate": "2025-08-08"
+  },
+  {
+    "id": "REQ-3103",
+    "clientId": "CLT-1061",
+    "hiringManagerId": "HMG-2158",
+    "title": "Financial Analyst - Vireo (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 14000,
+    "targetStartDate": "2026-10-11"
+  },
+  {
+    "id": "REQ-3104",
+    "clientId": "CLT-1041",
+    "hiringManagerId": "HMG-2194",
+    "title": "Senior Software Engineer - Upwind (Full-time)",
+    "status": "Filled",
+    "placementFee": 28000,
+    "targetStartDate": "2026-07-09"
+  },
+  {
+    "id": "REQ-3105",
+    "clientId": "CLT-1021",
+    "hiringManagerId": "HMG-2164",
+    "title": "Financial Analyst - Waxwing (Contract)",
+    "status": "open ",
+    "placementFee": 22000,
+    "targetStartDate": "2027-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "REQ-3106",
+    "clientId": "CLT-1044",
+    "hiringManagerId": "HMG-2104",
+    "title": "Registered Nurse - Quarrybrook (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 20500,
+    "targetStartDate": "2026-12-10"
+  },
+  {
+    "id": "REQ-3107",
+    "clientId": "CLT-1017",
+    "hiringManagerId": "HMG-2254",
+    "title": "Data Engineer - Evergrove (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 36500,
+    "targetStartDate": "2026-04-23"
+  },
+  {
+    "id": "REQ-3108",
+    "clientId": "CLT-1055",
+    "hiringManagerId": "HMG-2999",
+    "title": "Project Manager - Violetta (Full-time)",
+    "status": "Filled",
+    "placementFee": 21500,
+    "targetStartDate": "2026-07-07"
+  },
+  {
+    "id": "REQ-3109",
+    "clientId": "CLT-1024",
+    "hiringManagerId": "HMG-2154",
+    "title": "Registered Nurse - Clearbrook (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 12000,
+    "targetStartDate": "2027-04-01"
+  },
+  {
+    "id": "REQ-3110",
+    "clientId": "CLT-1017",
+    "hiringManagerId": "HMG-2035",
+    "title": "Warehouse Supervisor - Evergrove (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 11000,
+    "targetStartDate": "04/07/2026"
+  },
+  {
+    "id": "REQ-3111",
+    "clientId": "CLT-1055",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Violetta (Contract)",
+    "status": "Interviewing",
+    "placementFee": 18500,
+    "targetStartDate": "2027-01-09"
+  },
+  {
+    "id": "REQ-3112",
+    "clientId": "CLT-1053",
+    "hiringManagerId": "HMG-2208",
+    "title": "Senior Software Engineer - Riverbend (Contract)",
+    "status": "Sourcing",
+    "placementFee": 39000,
+    "targetStartDate": "2027-05-25"
+  },
+  {
+    "id": "REQ-3113",
+    "clientId": "CLT-1015",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Nightjar (Contract)",
+    "status": "Filled",
+    "placementFee": 13500,
+    "targetStartDate": "2026-06-26"
+  },
+  {
+    "id": "REQ-3114",
+    "clientId": "CLT-1017",
+    "hiringManagerId": "HMG-2038",
+    "title": "Financial Analyst - Evergrove (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 19000,
+    "targetStartDate": "2026-11-08"
+  },
+  {
+    "id": "REQ-3115",
+    "clientId": "CLT-1047",
+    "hiringManagerId": "HMG-2198",
+    "title": "Data Engineer - Cinderfield (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 38500,
+    "targetStartDate": "2027-03-09"
+  },
+  {
+    "id": "REQ-3116",
+    "clientId": "CLT-1014",
+    "hiringManagerId": "HMG-2203",
+    "title": "Financial Analyst - Zinnia (Full-time)",
+    "status": "Filled",
+    "placementFee": 21000,
+    "targetStartDate": "2026-06-29"
+  },
+  {
+    "id": "REQ-3117",
+    "clientId": "CLT-1019",
+    "hiringManagerId": "HMG-2027",
+    "title": "Senior Software Engineer - Opaline (Contract)",
+    "status": "Filled",
+    "placementFee": 41500,
+    "targetStartDate": "2026-07-23"
+  },
+  {
+    "id": "REQ-3118",
+    "clientId": "CLT-1050",
+    "hiringManagerId": "HMG-2230",
+    "title": "Financial Analyst - Greywater (Contract)",
+    "status": "Open",
+    "placementFee": 22500,
+    "targetStartDate": "2027-04-18"
+  },
+  {
+    "id": "REQ-3119",
+    "clientId": "CLT-1032",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Lakeshore (Full-time)",
+    "status": "Offer-Extended",
+    "placementFee": 12500,
+    "targetStartDate": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": "REQ-3120",
+    "clientId": "CLT-1054",
+    "hiringManagerId": "HMG-2108",
+    "title": "Financial Analyst - Lumenridge (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 15500,
+    "targetStartDate": "2026-12-03"
+  },
+  {
+    "id": "REQ-3121",
+    "clientId": "CLT-1050",
+    "hiringManagerId": "HMG-2230",
+    "title": "  ",
+    "status": "Interviewing",
+    "placementFee": 38000,
+    "targetStartDate": "2027-02-05"
+  },
+  {
+    "id": "REQ-3122",
+    "clientId": "CLT-1044",
+    "hiringManagerId": "HMG-2129",
+    "title": "Senior Software Engineer - Quarrybrook (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 37000,
+    "targetStartDate": "2025-12-15"
+  },
+  {
+    "id": "REQ-3123",
+    "clientId": "CLT-1033",
+    "hiringManagerId": "HMG-2259",
+    "title": "Financial Analyst - Kingfisher (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 18500,
+    "targetStartDate": "2027-01-18"
+  },
+  {
+    "id": "REQ-3124",
+    "clientId": "CLT-1001",
+    "hiringManagerId": "HMG-2278",
+    "title": "Project Manager - Moonbrook (Full-time)",
+    "status": "Filled",
+    "placementFee": 25500,
+    "targetStartDate": "2025-10-15"
+  },
+  {
+    "id": "REQ-3125",
+    "clientId": "CLT-1011",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Ashenford (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 25000,
+    "targetStartDate": "2027-03-13"
+  },
+  {
+    "id": "REQ-3126",
+    "clientId": "CLT-1005",
+    "hiringManagerId": "HMG-2146",
+    "title": "Project Manager - Northspire (Contract)",
+    "status": "Filled",
+    "placementFee": 28500,
+    "targetStartDate": "2026-02-03"
+  },
+  {
+    "id": "REQ-3127",
+    "clientId": "CLT-1040",
+    "hiringManagerId": "HMG-2022",
+    "title": "Financial Analyst - Oakmere (Contract-to-hire)",
+    "status": "Offer Extended",
+    "placementFee": 20000,
+    "targetStartDate": "2027-06-17"
+  },
+  {
+    "id": "REQ-3128",
+    "clientId": "CLT-1011",
+    "hiringManagerId": "HMG-2060",
+    "title": "Senior Software Engineer - Ashenford (Contract)",
+    "status": "Offer Extended",
+    "placementFee": 38500,
+    "targetStartDate": "2027-06-19"
+  },
+  {
+    "id": "REQ-3129",
+    "clientId": "CLT-1022",
+    "hiringManagerId": "HMG-2002",
+    "title": "Project Manager - Yellowpine (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 20500,
+    "targetStartDate": "2026-09-27"
+  },
+  {
+    "id": "REQ-3130",
+    "clientId": "CLT-1030",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Willowmere (Full-time)",
+    "status": "offer_extended",
+    "placementFee": 16500,
+    "targetStartDate": "2027-01-09"
+  },
+  {
+    "id": "REQ-3131",
+    "clientId": "CLT-1021",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Waxwing (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 16500,
+    "targetStartDate": "2026-09-09"
+  },
+  {
+    "id": "REQ-3132",
+    "clientId": "CLT-1004",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Highwater (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 40500,
+    "targetStartDate": "2026-12-24"
+  },
+  {
+    "id": "REQ-3133",
+    "clientId": "CLT-1043",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Coralbay (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": "$14,000.00",
+    "targetStartDate": "2026-01-25"
+  },
+  {
+    "id": "REQ-3134",
+    "clientId": "CLT-1056",
+    "hiringManagerId": "HMG-2094",
+    "title": "Registered Nurse - Hazelwood (Full-time)",
+    "status": "Filled",
+    "placementFee": 14500,
+    "targetStartDate": "2025-08-12"
+  },
+  {
+    "id": "REQ-3135",
+    "clientId": "CLT-1039",
+    "hiringManagerId": "HMG-2061",
+    "title": "Financial Analyst - Kitefield (Contract-to-hire)",
+    "status": "Closed Unfilled",
+    "placementFee": 21000,
+    "targetStartDate": "2026-05-28"
+  },
+  {
+    "id": "REQ-3136",
+    "clientId": "CLT-1050",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Greywater (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 17000,
+    "targetStartDate": "2027-05-12"
+  },
+  {
+    "id": "REQ-3137",
+    "clientId": "CLT-1053",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Riverbend (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 14500,
+    "targetStartDate": "2025-10-27"
+  },
+  {
+    "id": "REQ-3138",
+    "clientId": "CLT-1077",
+    "hiringManagerId": "HMG-2182",
+    "title": "Registered Nurse - Upwind (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 13500,
+    "targetStartDate": "2025-08-20"
+  },
+  {
+    "id": "REQ-3139",
+    "clientId": "CLT-1050",
+    "hiringManagerId": "HMG-2025",
+    "title": "Warehouse Supervisor - Greywater (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 15000,
+    "targetStartDate": "2026-12-11"
+  },
+  {
+    "id": "REQ-3140",
+    "clientId": "CLT-1023",
+    "hiringManagerId": "HMG-2233",
+    "title": "Data Engineer - Dovetail (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 24500,
+    "targetStartDate": "2025-11-04"
+  },
+  {
+    "id": "REQ-3141",
+    "clientId": "CLT-1051",
+    "hiringManagerId": "HMG-2039",
+    "title": "Warehouse Supervisor - Ivyhill (Full-time)",
+    "status": "Filled",
+    "placementFee": 13000,
+    "targetStartDate": "2026-02-18"
+  },
+  {
+    "id": "REQ-3142",
+    "clientId": "CLT-1034",
+    "hiringManagerId": null,
+    "title": "Warehouse Supervisor - Driftline (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 11500,
+    "targetStartDate": "2027-01-20"
+  },
+  {
+    "id": "REQ-3143",
+    "clientId": "CLT-1027",
+    "hiringManagerId": "HMG-2200",
+    "title": "Data Engineer - Ironwood (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 37000,
+    "targetStartDate": "2025-11-27"
+  },
+  {
+    "id": "REQ-3144",
+    "clientId": "CLT-1049",
+    "hiringManagerId": "HMG-2045",
+    "title": "Financial Analyst - Juniperline (Contract)",
+    "status": "Open",
+    "placementFee": 0,
+    "targetStartDate": "2027-03-02"
+  },
+  {
+    "id": "REQ-3145",
+    "clientId": "CLT-1045",
+    "hiringManagerId": "HMG-2133",
+    "title": "Project Manager - Inkwell (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 20000,
+    "targetStartDate": "2027-06-27"
+  },
+  {
+    "id": "REQ-3146",
+    "clientId": "CLT-1001",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Moonbrook (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 14500,
+    "targetStartDate": "2027-03-20"
+  },
+  {
+    "id": "REQ-3147",
+    "clientId": "CLT-1054",
+    "hiringManagerId": "HMG-2103",
+    "title": "Warehouse Supervisor - Lumenridge (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 15000,
+    "targetStartDate": "2027-01-06"
+  },
+  {
+    "id": "REQ-3148",
+    "clientId": "CLT-1059",
+    "hiringManagerId": "HMG-2217",
+    "title": "Data Engineer - Quillfeather (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 32500,
+    "targetStartDate": "2026-09-15"
+  },
+  {
+    "id": "REQ-3149",
+    "clientId": "CLT-1038",
+    "hiringManagerId": "HMG-2127",
+    "title": "Senior Software Engineer - Dawnridge (Full-time)",
+    "status": "Filled",
+    "placementFee": 36000,
+    "targetStartDate": "2025-10-10"
+  },
+  {
+    "id": "REQ-3150",
+    "clientId": "CLT-1017",
+    "hiringManagerId": "HMG-2132",
+    "title": "Project Manager - Evergrove (Full-time)",
+    "status": "Filled",
+    "placementFee": 16000,
+    "targetStartDate": "2026-04-03"
+  },
+  {
+    "id": "REQ-3151",
+    "clientId": "CLT-1044",
+    "hiringManagerId": "HMG-2151",
+    "title": "Senior Software Engineer - Quarrybrook (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 25500,
+    "targetStartDate": "2027-04-17"
+  },
+  {
+    "id": "REQ-3152",
+    "clientId": "CLT-1002",
+    "hiringManagerId": "HMG-2032",
+    "title": "Project Manager - Amberline (Full-time)",
+    "status": "Open",
+    "placementFee": 29500,
+    "targetStartDate": "2027-02-24"
+  },
+  {
+    "id": "REQ-3153",
+    "clientId": "CLT-1012",
+    "hiringManagerId": "HMG-2283",
+    "title": "Data Engineer - Thistledown (Full-time)",
+    "status": "closed unfilled",
+    "placementFee": 23000,
+    "targetStartDate": "2025-10-15"
+  },
+  {
+    "id": "REQ-3154",
+    "clientId": "CLT-1042",
+    "hiringManagerId": "HMG-2048",
+    "title": "Project Manager - Brightpath (Full-time)",
+    "status": "Filled",
+    "placementFee": 28500,
+    "targetStartDate": "2025-07-11"
+  },
+  {
+    "id": "REQ-3155",
+    "clientId": "CLT-1050",
+    "hiringManagerId": "HMG-2240",
+    "title": "Registered Nurse - Greywater (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 21500,
+    "targetStartDate": "2027-02-28"
+  },
+  {
+    "id": "REQ-3156",
+    "clientId": "CLT-1019",
+    "hiringManagerId": "HMG-2197",
+    "title": "Registered Nurse - Opaline (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 16500,
+    "targetStartDate": "2027-01-07"
+  },
+  {
+    "id": "REQ-3157",
+    "clientId": "CLT-1045",
+    "hiringManagerId": "HMG-2133",
+    "title": "Registered Nurse - Inkwell (Contract)",
+    "status": "Interviewing",
+    "placementFee": 14000,
+    "targetStartDate": "2026-12-21"
+  },
+  {
+    "id": "REQ-3158",
+    "clientId": "CLT-1048",
+    "hiringManagerId": "HMG-2064",
+    "title": "Warehouse Supervisor - Xanthe (Full-time)",
+    "status": "Filled",
+    "placementFee": 9000,
+    "targetStartDate": "2026-09-25"
+  },
+  {
+    "id": "REQ-3159",
+    "clientId": "CLT-1026",
+    "hiringManagerId": null,
+    "title": "Data Engineer - Silverleaf (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 28000,
+    "targetStartDate": "2027-06-18"
+  },
+  {
+    "id": "REQ-3160",
+    "clientId": "CLT-1041",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Upwind (Contract)",
+    "status": "Filled",
+    "placementFee": 17500,
+    "targetStartDate": "2026-07-12"
+  },
+  {
+    "id": "REQ-3161",
+    "clientId": "CLT-1029",
+    "hiringManagerId": null,
+    "title": "Data Engineer - Foxglove (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 37000,
+    "targetStartDate": "2026-07-16"
+  },
+  {
+    "id": "REQ-3162",
+    "clientId": "CLT-1054",
+    "hiringManagerId": "HMG-2268",
+    "title": "Project Manager - Lumenridge (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 17500,
+    "targetStartDate": "2026-02-15"
+  },
+  {
+    "id": "REQ-3163",
+    "clientId": "CLT-1025",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Eastwind (Full-time)",
+    "status": "Filled",
+    "placementFee": 17500,
+    "targetStartDate": "06/14/2026"
+  },
+  {
+    "id": "REQ-3164",
+    "clientId": "CLT-1010",
+    "hiringManagerId": "HMG-2226",
+    "title": "Financial Analyst - Umbercrest (Contract)",
+    "status": "Offer Extended",
+    "placementFee": 15000,
+    "targetStartDate": "2027-05-18"
+  },
+  {
+    "id": "REQ-3165",
+    "clientId": "CLT-1010",
+    "hiringManagerId": "HMG-2034",
+    "title": "Data Engineer - Umbercrest (Contract)",
+    "status": "Offer Extended",
+    "placementFee": 24500,
+    "targetStartDate": "2027-03-27T00:00:00.000Z"
+  },
+  {
+    "id": "REQ-3166",
+    "clientId": "CLT-1016",
+    "hiringManagerId": "HMG-2008",
+    "title": "Data Engineer - Jaybird (Full-time) ",
+    "status": "Closed Unfilled",
+    "placementFee": 28500,
+    "targetStartDate": "07/03/2026"
+  },
+  {
+    "id": "REQ-3167",
+    "clientId": "CLT-1010",
+    "hiringManagerId": "HMG-2034",
+    "title": "Financial Analyst - Umbercrest (Contract-to-hire)",
+    "status": "Interviewing",
+    "placementFee": 25500,
+    "targetStartDate": "2027-02-06"
+  },
+  {
+    "id": "REQ-3168",
+    "clientId": "CLT-1047",
+    "hiringManagerId": null,
+    "title": "Project Manager - Cinderfield (Contract)",
+    "status": "Filled",
+    "placementFee": 26000,
+    "targetStartDate": "2026-11-02"
+  },
+  {
+    "id": "REQ-3169",
+    "clientId": "CLT-1052",
+    "hiringManagerId": "HMG-2111",
+    "title": "Warehouse Supervisor - Yarrowmere (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 8500,
+    "targetStartDate": "2026-10-31"
+  },
+  {
+    "id": "REQ-3170",
+    "clientId": "CLT-1049",
+    "hiringManagerId": "HMG-2045",
+    "title": "Senior Software Engineer - Juniperline (Contract)",
+    "status": "Open",
+    "placementFee": "31500",
+    "targetStartDate": "2026-12-18"
+  },
+  {
+    "id": "REQ-3171",
+    "clientId": "CLT-1056",
+    "hiringManagerId": "HMG-2098",
+    "title": "Registered Nurse - Hazelwood (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 16500,
+    "targetStartDate": "2026-02-10"
+  },
+  {
+    "id": "REQ-3172",
+    "clientId": "CLT-1028",
+    "hiringManagerId": null,
+    "title": "Financial Analyst - Jasperline (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 16500,
+    "targetStartDate": "08/13/2025"
+  },
+  {
+    "id": "REQ-3173",
+    "clientId": "CLT-1008",
+    "hiringManagerId": "HMG-2136",
+    "title": "Warehouse Supervisor - Glasswing (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 8000,
+    "targetStartDate": "2026-06-18"
+  },
+  {
+    "id": "REQ-3174",
+    "clientId": "CLT-1055",
+    "hiringManagerId": null,
+    "title": "Project Manager - Violetta (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 15500,
+    "targetStartDate": "2025-08-15"
+  },
+  {
+    "id": "REQ-3175",
+    "clientId": "CLT-1059",
+    "hiringManagerId": "HMG-2095",
+    "title": "Project Manager - Quillfeather (Contract)",
+    "status": " Interviewing",
+    "placementFee": 29500,
+    "targetStartDate": "2027-04-22"
+  },
+  {
+    "id": "REQ-3176",
+    "clientId": "CLT-1017",
+    "hiringManagerId": null,
+    "title": "Project Manager - Evergrove (Contract)",
+    "status": "Filled",
+    "placementFee": 20500,
+    "targetStartDate": "2026-02-10"
+  },
+  {
+    "id": "REQ-3177",
+    "clientId": "CLT-1040",
+    "hiringManagerId": "HMG-2256",
+    "title": "Registered Nurse - Oakmere (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 18000,
+    "targetStartDate": "2026-05-03"
+  },
+  {
+    "id": "REQ-3178",
+    "clientId": "CLT-1002",
+    "hiringManagerId": "HMG-2261",
+    "title": "Data Engineer - Amberline (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 32000,
+    "targetStartDate": "2026-05-31"
+  },
+  {
+    "id": "REQ-3179",
+    "clientId": "CLT-1004",
+    "hiringManagerId": "HMG-2191",
+    "title": "Warehouse Supervisor - Highwater (Contract)",
+    "status": "Open",
+    "placementFee": 8000,
+    "targetStartDate": "2027-03-21"
+  },
+  {
+    "id": "REQ-3180",
+    "clientId": "CLT-1016",
+    "hiringManagerId": null,
+    "title": "Registered Nurse - Jaybird (Full-time)",
+    "status": "Interviewing",
+    "placementFee": 17500,
+    "targetStartDate": "06/25/2027"
+  },
+  {
+    "id": "REQ-3181",
+    "clientId": "CLT-1057",
+    "hiringManagerId": "HMG-2157",
+    "title": "Senior Software Engineer - Elderglen (Contract-to-hire)",
+    "status": "Sourcing",
+    "placementFee": 27500,
+    "targetStartDate": "2027-06-16"
+  },
+  {
+    "id": "REQ-3182",
+    "clientId": "CLT-1004",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Highwater (Full-time)",
+    "status": "Offer Extended",
+    "placementFee": 43000,
+    "targetStartDate": "2027-04-23"
+  },
+  {
+    "id": "REQ-3183",
+    "clientId": "CLT-1038",
+    "hiringManagerId": "HMG-2047",
+    "title": "Senior Software Engineer - Dawnridge (Full-time)",
+    "status": "Offer Extended",
+    "placementFee": 34000,
+    "targetStartDate": "01/26/2027"
+  },
+  {
+    "id": "REQ-3184",
+    "clientId": "CLT-1025",
+    "hiringManagerId": "HMG-2160",
+    "title": "Senior Software Engineer - Eastwind (Full-time)",
+    "status": "Filled",
+    "placementFee": 44500,
+    "targetStartDate": "2026-03-11"
+  },
+  {
+    "id": "REQ-3185",
+    "clientId": "CLT-1047",
+    "hiringManagerId": "HMG-2198",
+    "title": "Financial Analyst - Cinderfield (Full-time)",
+    "status": "Open",
+    "placementFee": 22000,
+    "targetStartDate": "2027-05-04"
+  },
+  {
+    "id": "REQ-3186",
+    "clientId": "CLT-1033",
+    "hiringManagerId": "HMG-2083",
+    "title": "Senior Software Engineer - Kingfisher (Full-time)",
+    "status": "Open",
+    "placementFee": 26500,
+    "targetStartDate": "2026-12-30"
+  },
+  {
+    "id": "REQ-3187",
+    "clientId": "CLT-1009",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Hollowbrook (Contract)",
+    "status": "Offer Extended",
+    "placementFee": 27500,
+    "targetStartDate": "2027-02-19"
+  },
+  {
+    "id": "REQ-3188",
+    "clientId": "CLT-1007",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Maplecrest (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 37500,
+    "targetStartDate": "2025-09-12"
+  },
+  {
+    "id": "REQ-3189",
+    "clientId": "CLT-1010",
+    "hiringManagerId": null,
+    "title": "Senior Software Engineer - Umbercrest (Contract)",
+    "status": "Closed Unfilled",
+    "placementFee": 25500,
+    "targetStartDate": "2026-10-25"
+  },
+  {
+    "id": "REQ-3190",
+    "clientId": "CLT-1035",
+    "hiringManagerId": "HMG-2263",
+    "title": "Senior Software Engineer - Bluewing (Full-time) ",
+    "status": "Filled",
+    "placementFee": 43000,
+    "targetStartDate": "2025-07-24"
+  },
+  {
+    "id": "REQ-3191",
+    "clientId": "CLT-1045",
+    "hiringManagerId": "HMG-2277",
+    "title": "Warehouse Supervisor - Inkwell (Full-time)",
+    "status": "Sourcing",
+    "placementFee": 12000,
+    "targetStartDate": "2027-03-08"
+  },
+  {
+    "id": "REQ-3192",
+    "clientId": "CLT-1009",
+    "hiringManagerId": "HMG-2052",
+    "title": "Senior Software Engineer - Hollowbrook (Contract)",
+    "status": "Interviewing",
+    "placementFee": 30000,
+    "targetStartDate": "2026-12-23"
+  },
+  {
+    "id": "REQ-3193",
+    "clientId": "CLT-1039",
+    "hiringManagerId": "HMG-2113",
+    "title": "Financial Analyst - Kitefield (Contract)",
+    "status": "Offer Extended",
+    "placementFee": 23500,
+    "targetStartDate": "2027-03-17"
+  },
+  {
+    "id": "REQ-3194",
+    "clientId": "CLT-1017",
+    "hiringManagerId": null,
+    "title": "Data Engineer - Evergrove (Contract)",
+    "status": "Interviewing",
+    "placementFee": -30500,
+    "targetStartDate": "2027-04-30"
+  },
+  {
+    "id": "REQ-3195",
+    "clientId": "CLT-1039",
+    "hiringManagerId": "HMG-2236",
+    "title": "Data Engineer - Kitefield (Full-time)",
+    "status": "Closed Unfilled",
+    "placementFee": 31000,
+    "targetStartDate": "2025-09-08"
+  },
+  {
+    "id": "REQ-3196",
+    "clientId": "CLT-1037",
+    "hiringManagerId": "HMG-2006",
+    "title": "Registered Nurse - Flintlock (Contract)",
+    "status": "Sourcing",
+    "placementFee": 16500,
+    "targetStartDate": "2026-12-08"
+  },
+  {
+    "id": "REQ-3197",
+    "clientId": "CLT-1015",
+    "hiringManagerId": "HMG-2031",
+    "title": "Warehouse Supervisor - Nightjar (Contract-to-hire)",
+    "status": "Open",
+    "placementFee": 10000,
+    "targetStartDate": "2027-01-26"
+  },
+  {
+    "id": "REQ-3198",
+    "clientId": "CLT-1004",
+    "hiringManagerId": "HMG-2191",
+    "title": "Senior Software Engineer - Highwater (Contract)",
+    "status": "Interviewing",
+    "placementFee": 34500,
+    "targetStartDate": "2027-05-29"
+  },
+  {
+    "id": "REQ-3199",
+    "clientId": "CLT-1051",
+    "hiringManagerId": "HMG-2245",
+    "title": "Registered Nurse - Ivyhill (Full-time)",
+    "status": "interviewing",
+    "placementFee": 20500,
+    "targetStartDate": "2027-05-07"
+  },
+  {
+    "id": "REQ-3200",
+    "clientId": "CLT-1029",
+    "hiringManagerId": "HMG-2053",
+    "title": "Financial Analyst - Foxglove (Contract-to-hire)",
+    "status": "Filled",
+    "placementFee": 25000,
+    "targetStartDate": "2025-09-13"
+  }
+]

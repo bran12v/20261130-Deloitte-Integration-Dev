@@ -1,0 +1,574 @@
+[
+  {
+    "id": "VND-1001",
+    "name": "Whitlock Transport",
+    "category": "Logistics Services",
+    "type": "Pending Review",
+    "website": "https://www.whitlock-transport.example",
+    "phone": "+1 303 555 0127",
+    "annualSpend": 4882500
+  },
+  {
+    "id": "VND-1002",
+    "name": "Nettleton Bearings",
+    "category": "MRO Supplies",
+    "type": "Pending Review",
+    "website": "https://www.nettleton-bearings.example",
+    "phone": "303-555-0186",
+    "annualSpend": null
+  },
+  {
+    "id": "VND-1003",
+    "name": "Granite Ridge Warehousing",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.granite-ridge-warehousing.example",
+    "phone": "206-555-0180",
+    "annualSpend": 6240000
+  },
+  {
+    "id": "VND-1004",
+    "name": "Millbrook Electronics",
+    "category": "Electronic Components",
+    "type": "Active",
+    "website": "https://www.millbrook-electronics.example",
+    "phone": "404-555-0130",
+    "annualSpend": 4647500
+  },
+  {
+    "id": "VND-1005",
+    "name": "Fairhaven Freight",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.fairhaven-freight.example",
+    "phone": "919-555-0127 x479",
+    "annualSpend": 2927500
+  },
+  {
+    "id": "VND-1006",
+    "name": "Quenby Systems",
+    "category": "IT Hardware",
+    "type": "Preferred",
+    "website": "https://www.quenby-systems.example",
+    "phone": "415-555-0102",
+    "annualSpend": 4840000
+  },
+  {
+    "id": "VND-1007",
+    "name": "Kettering Containers",
+    "category": "Catering",
+    "type": "Pending Review",
+    "website": "https://www.kettering-containers.example",
+    "phone": "612-555-0196",
+    "annualSpend": "$4,255,000"
+  },
+  {
+    "id": "VND-1008",
+    "name": "Tallgrass Packaging",
+    "category": "Packaging",
+    "type": "Pending Review",
+    "website": "https://www.tallgrass-packaging.example",
+    "phone": "(617) 555-0164",
+    "annualSpend": 5815000
+  },
+  {
+    "id": "VND-1009",
+    "name": "Pryor Labels",
+    "category": "Packaging",
+    "type": "pending review",
+    "website": "https://www.pryor-labels.example",
+    "phone": "303.555.0137",
+    "annualSpend": 450000
+  },
+  {
+    "id": "VND-1010",
+    "name": "Pemberton Technology Partners",
+    "category": "IT Hardware",
+    "type": "Pending Review",
+    "website": "https://www.pemberton-technology-partners.example",
+    "phone": "512-555-0158",
+    "annualSpend": 3155000
+  },
+  {
+    "id": "VND-1011",
+    "name": "Glazebrook Steel",
+    "category": "Raw Materials",
+    "type": "Pending Review",
+    "website": "https://www.glazebrook-steel.example",
+    "phone": "702.555.0113",
+    "annualSpend": 4642500
+  },
+  {
+    "id": "VND-1012",
+    "name": "Ashgrove Semiconductor Supply",
+    "category": "Electronic Components",
+    "type": "Pending Review",
+    "website": "https://www.ashgrove-semiconductor-supply.example",
+    "phone": "919-555-0133",
+    "annualSpend": 1552500
+  },
+  {
+    "id": "VND-1013",
+    "name": "Lockhart Networks",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.lockhart-networks.example",
+    "phone": "312-555-0157",
+    "annualSpend": 8702500
+  },
+  {
+    "id": "VND-1014",
+    "name": "Dellmont Tool & Supply",
+    "category": "MRO Supplies",
+    "type": "Active",
+    "website": "https://www.dellmont-tool-supply.example",
+    "phone": "512-555-0182",
+    "annualSpend": 4707500
+  },
+  {
+    "id": "VND-1015",
+    "name": "Gristmill Corrugated",
+    "category": "Packaging",
+    "type": "Active",
+    "website": "https://www.gristmill-corrugated.example",
+    "phone": "(404) 555-0112",
+    "annualSpend": 7482500
+  },
+  {
+    "id": "VND-1016",
+    "name": "Emberton Labels",
+    "category": "Packaging",
+    "type": "Preferred",
+    "website": "https://www.emberton-labels.example",
+    "phone": "303-555-0192",
+    "annualSpend": 1027500
+  },
+  {
+    "id": "VND-1017",
+    "name": "Valemont Steel",
+    "category": "raw materials",
+    "type": "Pending Review",
+    "website": null,
+    "phone": "(404) 555-0182",
+    "annualSpend": 5097500
+  },
+  {
+    "id": "VND-1018",
+    "name": "Harlow Mill Industrial Supply",
+    "category": "MRO Supplies",
+    "type": " Active",
+    "website": "https://www.harlow-mill-industrial-supply.example",
+    "phone": "919-555-0171",
+    "annualSpend": 8437500
+  },
+  {
+    "id": "VND-1019",
+    "name": "Anvilton Tool & Supply",
+    "category": "MRO Supplies",
+    "type": "Active",
+    "website": "https://www.anvilton-tool-supply.example",
+    "phone": "404-555-0126",
+    "annualSpend": 2257500
+  },
+  {
+    "id": "VND-1020",
+    "name": "Tidewater Computer Supply",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.tidewater-computer-supply.example",
+    "phone": "303-555-0185",
+    "annualSpend": 5632500
+  },
+  {
+    "id": "VND-1021",
+    "name": "Steelhead Systems",
+    "category": "it hardware",
+    "type": "Pending Review",
+    "website": "https://www.steelhead-systems.example",
+    "phone": "1-612-555-0135",
+    "annualSpend": 2182500
+  },
+  {
+    "id": "VND-1022",
+    "name": "Quarry Hill Metals",
+    "category": "Raw Materials",
+    "type": "Preferred",
+    "website": "https://www.quarry-hill-metals.example",
+    "phone": "612.555.0155",
+    "annualSpend": 2472500
+  },
+  {
+    "id": "VND-1023",
+    "name": "Dunmore Plastics Supply",
+    "type": "Active",
+    "website": "https://www.dunmore-plastics-supply.example",
+    "phone": "206-555-0194",
+    "annualSpend": 6465000
+  },
+  {
+    "id": "VND-1024",
+    "name": "Axton Transport",
+    "category": "Logistics Services",
+    "type": "Preferred",
+    "website": "https://www.axton-transport.example",
+    "phone": "555-0188",
+    "annualSpend": 5112500
+  },
+  {
+    "id": "VND-1025",
+    "name": "Coldbrook Steel",
+    "category": "Raw Materials",
+    "type": "Active",
+    "website": "https://www.coldbrook-steel.example",
+    "phone": "(617) 555-0199",
+    "annualSpend": 6282500
+  },
+  {
+    "id": "VND-1026",
+    "name": "Underhill Components",
+    "category": null,
+    "type": "Active",
+    "website": "https://www.underhill-components.example",
+    "phone": "415-555-0194",
+    "annualSpend": "$5,490,000"
+  },
+  {
+    "id": "VND-1027",
+    "name": "Drayton Semiconductor Supply",
+    "category": "Electronic Components",
+    "type": "Active",
+    "website": "https://www.drayton-semiconductor-supply.example",
+    "phone": "206-555-0147",
+    "annualSpend": 7962500
+  },
+  {
+    "id": "VND-1028",
+    "name": "Northgate Computer Supply",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.northgate-computer-supply.example",
+    "phone": "9195550100",
+    "annualSpend": 7052500
+  },
+  {
+    "id": "VND-1029",
+    "name": "Rushford Systems",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.rushford-systems.example",
+    "phone": "512-555-0181",
+    "annualSpend": 5522500
+  },
+  {
+    "id": "VND-1030",
+    "name": "Marston Print & Supply",
+    "category": "Office Supplies",
+    "type": "Active",
+    "website": "https://www.marston-print-supply.example",
+    "phone": "303-555-0196",
+    "annualSpend": 8737500
+  },
+  {
+    "id": "VND-1031",
+    "name": "Brindle Steel",
+    "category": "Raw Materials",
+    "type": "Active",
+    "website": "https://www.brindle-steel.example",
+    "phone": "919-555-0162",
+    "annualSpend": 1932500
+  },
+  {
+    "id": "VND-1032",
+    "name": "Ridgeway Print & Supply",
+    "category": "Office Supplies",
+    "type": "Active",
+    "website": "https://www.ridgeway-print-supply.example",
+    "phone": "919-555-0114",
+    "annualSpend": 7822500
+  },
+  {
+    "id": "VND-1033",
+    "name": "Upton Vale Tool & Supply",
+    "category": "MRO Supplies",
+    "type": "Preferred",
+    "website": "https://www.upton-vale-tool-supply.example",
+    "phone": "919-555-0163",
+    "annualSpend": 3040000
+  },
+  {
+    "id": "VND-1034",
+    "name": "Forgewell Fasteners",
+    "category": "MRO Supplies",
+    "type": "Pending Review",
+    "website": "https://www.forgewell-fasteners.example",
+    "phone": "612-555-0166",
+    "annualSpend": 5265000
+  },
+  {
+    "id": "VND-1035",
+    "name": "Blackwell Semiconductor Supply",
+    "category": "Electronic Components",
+    "type": "Active",
+    "website": "https://www.blackwell-semiconductor-supply.example",
+    "phone": "206.555.0181",
+    "annualSpend": 1802500
+  },
+  {
+    "id": "VND-1036",
+    "name": "Yardley Electronics",
+    "category": "ELECTRONIC COMPONENTS",
+    "type": "Pending Review",
+    "website": "https://www.yardley-electronics.example",
+    "phone": "312-555-0103",
+    "annualSpend": 580000
+  },
+  {
+    "id": "VND-1037",
+    "name": "Thackeray Technology Partners",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.thackeray-technology-partners.example",
+    "phone": "312-555-0154",
+    "annualSpend": 6112500
+  },
+  {
+    "id": "VND-1038",
+    "name": "Elsworth Systems",
+    "category": "IT Hardware",
+    "type": "Pending Review",
+    "website": "https://www.elsworth-systems.example",
+    "phone": "415-555-0144"
+  },
+  {
+    "id": "VND-1039",
+    "name": "Carrow Transport",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.carrow-transport.example",
+    "phone": "1-612-555-0186",
+    "annualSpend": 5920000
+  },
+  {
+    "id": "VND-1040",
+    "name": "Gantry Point Electronics",
+    "category": "Electronic Components",
+    "type": "Active",
+    "website": "https://www.gantry-point-electronics.example",
+    "phone": "(919) 555-0181",
+    "annualSpend": 1540000
+  },
+  {
+    "id": "VND-1041",
+    "name": "Redstone Computer Supply",
+    "category": "IT Hardware",
+    "type": "Preferred",
+    "website": "https://www.redstone-computer-supply.example",
+    "phone": "3035550177",
+    "annualSpend": 3092500
+  },
+  {
+    "id": "VND-1042",
+    "name": "Jessup Business Products",
+    "category": "Office Supplies",
+    "type": "Pending Review",
+    "website": "https://www.jessup-business-products.example",
+    "phone": "(617) 555-0100",
+    "annualSpend": 537500
+  },
+  {
+    "id": "VND-1043",
+    "name": "Halden Print & Supply  ",
+    "category": "Office Supplies",
+    "type": "Pending Review",
+    "website": "https://www.halden-print-supply.example",
+    "phone": "1-919-555-0150",
+    "annualSpend": 1977500
+  },
+  {
+    "id": "VND-1044",
+    "name": "Ironbark Packaging",
+    "category": "Packaging",
+    "type": "Preferred",
+    "website": "https://www.ironbark-packaging.example",
+    "phone": "312-555-0146",
+    "annualSpend": 227500
+  },
+  {
+    "id": "VND-1045",
+    "name": "Cedarline Alloys",
+    "category": "Raw Materials ",
+    "type": "Pending Review",
+    "website": "https://www.cedarline-alloys.example",
+    "phone": "702.555.0116",
+    "annualSpend": 1535000
+  },
+  {
+    "id": "VND-1046",
+    "name": "Holloway Alloys",
+    "category": "Raw Materials",
+    "type": "Pending Review",
+    "website": "https://www.holloway-alloys.example",
+    "phone": "415-555-0105",
+    "annualSpend": 245000
+  },
+  {
+    "id": "VND-1047",
+    "name": "Ingram Falls Bearings  ",
+    "category": "MRO Supplies",
+    "type": "PENDING REVIEW",
+    "website": "https://www.ingram-falls-bearings.example",
+    "phone": "206-555-0161",
+    "annualSpend": 4625000
+  },
+  {
+    "id": "VND-1048",
+    "name": "Larchmont Logistics",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.larchmont-logistics.example",
+    "phone": "+1 206 555 0113",
+    "annualSpend": "7240000"
+  },
+  {
+    "id": "VND-1049",
+    "name": "Hartwell Systems",
+    "category": "IT Hardware",
+    "website": "https://www.hartwell-systems.example",
+    "phone": "1-303-555-0148",
+    "annualSpend": 4065000
+  },
+  {
+    "id": "VND-1050",
+    "name": "Stonebridge Corrugated",
+    "category": "Packaging",
+    "type": "Active",
+    "website": "https://www.stonebridge-corrugated.example",
+    "phone": "303-555-0182",
+    "annualSpend": 3540000
+  },
+  {
+    "id": "VND-1051",
+    "name": "  Iverson Print & Supply",
+    "category": "Office Supplies",
+    "type": "Active",
+    "website": "https://www.iverson-print-supply.example",
+    "phone": "(415) 555-0193",
+    "annualSpend": 4080000
+  },
+  {
+    "id": "VND-1052",
+    "name": "Kilburn Solvents",
+    "category": "Chemicals",
+    "type": "Pending Review",
+    "website": "https://www.kilburn-solvents.example",
+    "phone": "(617) 555-0141",
+    "annualSpend": 8135000
+  },
+  {
+    "id": "VND-1053",
+    "name": "Boltmoor Solvents",
+    "category": "Chemicals",
+    "type": "Active",
+    "phone": "(415) 555-0197",
+    "annualSpend": 7055000
+  },
+  {
+    "id": "VND-1054",
+    "name": "Orchard Bay Chemical",
+    "category": "Chemicals",
+    "type": "Pending Review",
+    "website": "https://www.orchard-bay-chemical.example",
+    "phone": "415-555-0111",
+    "annualSpend": 3095000
+  },
+  {
+    "id": "VND-1055",
+    "name": "Kestrel Office Supply",
+    "category": "Office Supplies",
+    "type": "Pending Review",
+    "website": "https://www.kestrel-office-supply.example ",
+    "phone": "312-555-0155",
+    "annualSpend": 5190000
+  },
+  {
+    "id": "VND-1056",
+    "name": "Vickery Industrial Supply",
+    "category": "MRO Supplies",
+    "type": "Active",
+    "website": "https://www.vickery-industrial-supply.example",
+    "phone": "512-555-0148",
+    "annualSpend": 462500
+  },
+  {
+    "id": "VND-1057",
+    "name": "Eastgate Lubricants",
+    "category": "Chemicals",
+    "type": "Pending Review",
+    "website": "https://www.eastgate-lubricants.example",
+    "phone": "612.555.0114",
+    "annualSpend": 1317500
+  },
+  {
+    "id": "VND-1058",
+    "name": "Fenwick Fasteners",
+    "category": "MRO Supplies",
+    "type": "Preferred",
+    "website": "https://www.fenwick-fasteners.example",
+    "phone": "1-415-555-0122",
+    "annualSpend": 5690000
+  },
+  {
+    "id": "VND-1059",
+    "name": "Wexford Logistics",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.wexford-logistics.example",
+    "phone": "702-555-0179",
+    "annualSpend": null
+  },
+  {
+    "id": "VND-1060",
+    "name": "Copperline Technology Partners",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": "https://www.copperline-technology-partners.example",
+    "phone": "+1 512 555 0139",
+    "annualSpend": "$4,965,000"
+  },
+  {
+    "id": "VND-1061",
+    "name": "COLDBROOK STEEL",
+    "category": "Raw Materials",
+    "type": "Active",
+    "website": "https://www.coldbrook-steel.example",
+    "phone": "312-555-0138",
+    "annualSpend": 6282500
+  },
+  {
+    "id": "VND-1062",
+    "name": "gantry point electronics ",
+    "category": "Electronic Components",
+    "type": "Active",
+    "website": null,
+    "phone": "512-555-0103",
+    "annualSpend": null
+  },
+  {
+    "id": "VND-1063",
+    "name": " Carrow Transport",
+    "category": "Logistics Services",
+    "type": "Active",
+    "website": "https://www.carrow-transport.example",
+    "phone": "919-555-0191",
+    "annualSpend": 5920000
+  },
+  {
+    "id": "VND-1064",
+    "name": "thackeray technology partners",
+    "category": "IT Hardware",
+    "type": "Active",
+    "website": null,
+    "phone": "415-555-0104",
+    "annualSpend": 6112500
+  }
+]

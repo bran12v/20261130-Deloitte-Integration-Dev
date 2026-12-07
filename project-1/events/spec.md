@@ -1,0 +1,358 @@
+# Project 1: Event Book, an Event Sales System for Tidemark Conference Center
+
+You will build a working event sales system on your own, from an empty folder to a demo, over three weeks: an Express API, a Postgres database, and an Angular client, all running on your laptop. It is the first time you design and ship a whole system instead of finishing exercises inside one.
+
+**What an event sales system is.** An event sales system is where a venue's sales team lives. It answers three questions: *who books events with us* (clients), *who plans each event on the client's side* (planners), and *which events are on the books, and how firm is each one* (bookings moving from a first inquiry, through a tentative hold on the date and a signed contract, to a deposit and the event itself). Week 08 of this program is Salesforce development. The Salesforce Developer Edition org you use there has no standard object for a venue booking, so in Week 08 you would build these three as custom objects: a booking with lookup relationships to its client and its planner, a picklist for the booking status, and a summary report like the one you build here. The pattern is the one Salesforce's own sales objects use, so when you open a Salesforce org in Week 08 you will already know how to model it.
+
+---
+
+## The Scenario
+
+Tidemark Conference Center is a waterfront venue that hosts corporate meetings, sales kickoffs, product launches, and galas, in ballrooms, breakout suites, or the whole building. Its event sales team has tracked everything in a shared spreadsheet for six years. Leadership wants a real system: one place to see every client, the planners there, and every booking in flight, plus a booking pipeline view that shows how much contract value sits in each status.
+
+You are the engineer. Event Sales has handed you a full export of the old tracker (`resources/`), with a note warning that the data is messy. Your system must import that export, clean what can be cleaned, reject what cannot, and report exactly what it did.
+
+---
+
+## Prerequisites
+
+- **Tools:** Node.js 26 LTS (24.15 or later also works), Postgres 18, Postman, VS Code, Git, and a GitHub account. These are the tools you installed in Weeks 01 and 02.
+- **Pinned packages:** use exactly these versions, with `--save-exact`:
+
+| Where | Install command |
+|-------|-----------------|
+| `api/` | `npm install express@5.3.0 zod@4.6.7 pg@8.23.1 --save-exact` |
+| `api/` | `npm install prettier@3.10.1 --save-dev --save-exact` |
+| `web/` | `npx @angular/cli@22.2.7 new web --test-runner=karma --style=css --ssr=false --skip-install`, run from `events-project/` |
+| `web/` | `npm install @angular/common@22.2.6 @angular/compiler@22.2.6 @angular/core@22.2.6 @angular/forms@22.2.6 @angular/platform-browser@22.2.6 @angular/router@22.2.6 @angular/build@22.2.7 @angular/cli@22.2.7 @angular/compiler-cli@22.2.6 --save-exact`, run from `web/`. This one command installs everything; do not run a plain `npm install` first |
+| `web/` | `npm install @angular/material@22.2.6 @angular/cdk@22.2.6 --save-exact`, then `npx ng add @angular/material@22.2.6 --theme=azure-blue --skip-confirmation` |
+
+> **Where to do this project.** Create a new **private** GitHub repository named `events-project`, separate from `mean-labs`, and clone it **beside** your `mean-labs` folder, not inside it. It holds two projects, `api/` and `web/`, plus your `README.md` and `DESIGN.md` at the root. It becomes a portfolio piece, so commit early and often with meaningful messages.
+
+```
+events-project/
+├── README.md          # how to run it from a clean clone
+├── DESIGN.md          # ERD, endpoint table, design decisions
+├── .gitignore         # node_modules/, .env, dist/, .angular/
+├── api/               # Express 5 + pg
+│   ├── data/          # the four export files, copied unchanged
+│   └── db/migrations/ # 001-..., 002-...
+└── web/               # Angular 22
+```
+
+Inside `api/` and `web/`, organize files the way the Week 01–03 lectures did (`app.js`, `server.js`, `routes/`, `lib/`, `middleware/`; Angular feature folders). You decide the details.
+
+---
+
+## The Data Model
+
+```
+┌──────────────────────┐ 1          * ┌──────────────────────┐
+│       clients        │─────────────▶│       planners       │
+│  CLT-1001 ...        │              │  PLN-2001 ...        │
+└──────────────────────┘              └──────────────────────┘
+           │ 1                                   ▲ 0..1
+           │                                     │ planner
+           │ *                                   │
+┌──────────────────────┐                         │
+│       bookings       │─────────────────────────┘
+│  BKG-3001 ...        │ *
+└──────────────────────┘
+```
+
+- A **client** has many planners and many bookings (two one-to-many relationships).
+- A **booking** belongs to exactly one client, and may name one **planner** (a many-to-one relationship), who must work at that same client.
+
+### Data dictionary
+
+The JSON field names below are the API contract. Column names in Postgres are yours to choose (snake_case, as in Week 02). Every resource also has server-managed `createdAt` and `updatedAt` timestamps.
+
+**Client**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `CLT-` followed by 4 digits; issued by the database for new clients |
+| `name` | string | Required, 1–120 characters, trimmed; **unique ignoring case** (`Genvera Biosciences` and `genvera biosciences` are the same client) |
+| `industry` | string or null | One of `Technology`, `Pharmaceuticals`, `Financial Services`, `Professional Associations`, `Automotive`, `Insurance`, `Education`, `Retail` |
+| `type` | string | One of `Repeat Client`, `Prospect`, `Agency` |
+| `website` | string or null | Up to 200 characters |
+| `phone` | string or null | Stored as `NNN-NNN-NNNN` |
+| `annualEventBudget` | number or null | Whole dollars, ≥ 0 |
+
+**Planner**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `PLN-` + 4 digits |
+| `clientId` | string | Required; must reference an existing client |
+| `firstName`, `lastName` | string | Required, 1–60 characters, trimmed |
+| `email` | string or null | Valid email, stored lowercase, **unique** when present |
+| `phone` | string or null | Stored as `NNN-NNN-NNNN` |
+| `title` | string or null | Up to 100 characters |
+
+**Booking**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `BKG-` + 4 digits |
+| `clientId` | string | Required; must reference an existing client |
+| `clientName` | string | Read-only; returned on every read (a join), ignored on writes |
+| `plannerId` | string or null | If present, must be a planner **at the same client** |
+| `name` | string | Required, 1–120 characters |
+| `status` | string | One of `Inquiry`, `Tentative Hold`, `Contract Sent`, `Deposit Received`, `Completed`, `Cancelled`, in that order. The first four are **open** |
+| `contractValue` | number | Required, ≥ 0, at most 2 decimal places; **`Completed` requires `contractValue > 0`** |
+| `eventDate` | string | `YYYY-MM-DD` |
+
+> **Aside — Why fix the contract before you write code.** In a real team, the API contract is what the front-end developer, the tester, and the integration partner build against while you are still writing the back end. Fixing field names on day one also means the instructor can test every trainee's API with the same requests. Inside that contract every decision is yours: table names, how you enforce "unique ignoring case", where each rule lives (zod, SQL constraint, or both), and how you structure the code.
+
+---
+
+## Importing the Legacy Export
+
+Your `npm run seed` script reads the four files from `api/data/`, normalizes every record, and inserts the survivors **in one transaction**. Either the whole import lands or none of it does. Running it twice must give the same result, so it deletes existing rows first (bookings, then planners, then clients) inside the same transaction. Touchpoints are imported only if you build that stretch goal.
+
+Process each file in order (clients, then planners, then bookings) and each record in file order. Apply these rules exactly, because the expected counts below depend on them.
+
+**Every record:** trim every string; a string that is empty after trimming counts as missing.
+
+**Clients**
+1. `name` missing: reject as `missing_field`.
+2. Same name as a client already kept, ignoring case: **merge**. Do not insert it. Remember that its id now means the kept client's id, because planners and bookings in the later files still point at the duplicate's id.
+3. `industry`: match the list ignoring case. Missing or unrecognized: `null`.
+4. `type`: match the list ignoring case. Missing or unrecognized: `Prospect`.
+5. `annualEventBudget`: a number, or a string such as `"$1,400,000"`; strip `$` and `,` before converting. Missing: `null`.
+6. `phone`: keep only the digits. If 11 digits starting with `1`, drop the `1`. Exactly 10 digits: format as `NNN-NNN-NNNN`. Anything else: `null`.
+
+**Planners**
+1. `firstName` or `lastName` missing: reject as `missing_field`.
+2. Replace a merged client id with the kept client's id. If the client still does not exist: reject as `unknown_client`.
+3. `email`: lowercase. Missing: `null`. Already used by a planner you kept: reject as `duplicate_email`.
+4. `phone`: the client phone rule.
+
+**Bookings**
+1. `name`, `status`, `contractValue`, or `eventDate` missing: reject as `missing_field`.
+2. Replace a merged client id with the kept client's id. Unknown client: reject as `unknown_client`.
+3. `status`: replace `-` and `_` with spaces, collapse repeated spaces, then match the list ignoring case. No match: reject as `invalid_status`.
+4. `contractValue`: the `annualEventBudget` conversion. Negative: reject as `negative_amount`. `Completed` with `0`: reject as `completed_zero` (the export has none, but the rule exists).
+5. `eventDate`: accept `YYYY-MM-DD`, an ISO timestamp (keep the first 10 characters), or `MM/DD/YYYY`.
+6. `plannerId`: if it names a planner you did not keep, or a planner at a different client (after merging), set it to `null` and count it as **cleared**. The booking itself still loads.
+
+### Expected result
+
+Your seed script prints a summary. The wording is yours, but the numbers must match:
+
+```
+clients:   64 read, 60 loaded, 4 merged into an existing client
+planners: 283 read, 271 loaded, 12 rejected (missing_field 3, unknown_client 6, duplicate_email 3)
+bookings: 207 read, 195 loaded, 12 rejected (missing_field 4, unknown_client 3, invalid_status 2, negative_amount 3)
+          8 planners cleared
+```
+
+Two more checks after seeding. The merged client `Genvera Biosciences` (`CLT-1021`) has **4** planners and **5** bookings, including `PLN-2025`, `PLN-2084`, and `BKG-3179`, which the export filed under its duplicate `CLT-1061`. And `PLN-2258`, whose email is an uppercase copy of `PLN-2059`'s, is rejected.
+
+> **Aside — Merge, reject, or repair.** Each rule above is a business decision, made here on Event Sales' behalf. Merging duplicate clients keeps the booking history attached to both copies. Rejecting an orphan planner loses a person, but inventing a client for them would be worse. Clearing a bad planner keeps a real booking, and its contract value, on the books. Real migrations always produce a list like this, and the engineer who writes it down, and prints counts that prove it ran, is the one people trust. In `DESIGN.md`, name one rule you would push back on and say why.
+
+> **Tip:** write the normalization as pure functions in their own module (`lib/normalize.js`) the first week, while the API still runs in memory. Your seed script imports the same module in Week 02 Friday. This is the move Week 01's `lib/normalize.js` and Week 02's Postgres store made: the rules stay put, only the storage changes.
+
+---
+
+## API Requirements (`api/`)
+
+Use the Week 01–02 architecture: an app factory (`createApp`) that does not listen, a `server.js` that does, one router per resource, async store classes with the same method names in memory and in Postgres, zod schemas shared by `POST` and `PUT`, custom error classes, and one error-handling middleware. Configuration comes from `.env` through `node --env-file` (`PORT`, `DATABASE_URL`, `CORS_ORIGIN`); commit `.env.example`, never `.env`.
+
+### Endpoints
+
+| Method and path | Success | Notes |
+|-----------------|---------|-------|
+| `GET /health` | 200 | `{ "status": "ok" }` |
+| `GET /clients` | 200 | `?q=` (case-insensitive name contains), `?industry=`, `?type=`, `?limit=`, `?offset=` |
+| `GET /clients/:id` | 200 | |
+| `GET /clients/:id/planners` | 200 | `{ count, items }` for one client |
+| `GET /clients/:id/bookings` | 200 | `{ count, items }` for one client |
+| `POST /clients` | 201 | `Location` header |
+| `PUT /clients/:id` | 200 | Full replace |
+| `DELETE /clients/:id` | 204 | **409** while the client has planners or bookings |
+| `GET /planners` | 200 | `?clientId=`, `?q=` (first or last name contains), `?limit=`, `?offset=` |
+| `GET /planners/:id`, `POST /planners`, `PUT /planners/:id` | 200 / 201 / 200 | |
+| `DELETE /planners/:id` | 204 | Bookings that named this planner keep loading, with `plannerId: null` |
+| `GET /bookings` | 200 | `?status=`, `?clientId=`, `?limit=`, `?offset=` |
+| `GET /bookings/:id`, `POST /bookings`, `PUT /bookings/:id`, `DELETE /bookings/:id` | 200 / 201 / 200 / 204 | |
+| `GET /reports/booking-pipeline` | 200 | See below |
+
+**Pagination.** Paged lists return `{ count, total, limit, offset, items }`, as in Week 01. Default `limit` 20, maximum 200, minimum 1; `offset` ≥ 0; anything else is a 400. Sort by a stable order (name then id for clients and planners, `eventDate` then id for bookings) so paging never repeats or skips a row.
+
+**Status codes.** Use the Week 01 contract: 400 for any bad input (`{ "error": "validation_failed", "field": "...", "message": "..." }`), 404 for an unknown id, 409 when the request is well-formed but breaks a business rule or a uniqueness rule, 500 only for bugs. Specifically:
+
+| Situation | Status | `field` |
+|-----------|--------|---------|
+| `clientId` that does not exist on a planner or booking | 400 | `clientId` |
+| `plannerId` that does not exist, or works at another client | 400 | `plannerId` |
+| Client name already taken (ignoring case) | 409 | |
+| Planner email already taken | 409 | |
+| `Completed` with `contractValue` 0 | 409 | |
+| Deleting a client that still has planners or bookings | 409 | |
+| A query parameter repeated (`?status=a&status=b`) | 400 | the parameter |
+
+### The booking pipeline report
+
+`GET /reports/booking-pipeline` is computed in SQL with `GROUP BY`, not in JavaScript. It returns all six statuses in order, **including statuses with no bookings** (count 0, amount 0), plus open totals:
+
+```json
+{
+  "statuses": [
+    { "status": "Inquiry", "count": 34, "amount": 2241000 },
+    { "status": "Tentative Hold", "count": 30, "amount": 2933500 },
+    { "status": "Contract Sent", "count": 26, "amount": 2101500 },
+    { "status": "Deposit Received", "count": 17, "amount": 1600000 },
+    { "status": "Completed", "count": 61, "amount": 4780500 },
+    { "status": "Cancelled", "count": 27, "amount": 2349500 }
+  ],
+  "open": { "count": 107, "amount": 8876000 }
+}
+```
+
+These are the numbers for a freshly seeded database. `amount` is the sum of `contractValue`. `count` and `amount` are JSON numbers, not strings.
+
+> **Aside — Why the report belongs in SQL.** You could fetch 195 rows and `reduce` them in JavaScript, and with 195 rows it would even be fast. But the database already has the rows, an index, and an engine built for set-based aggregation. Week 02 Thursday rebuilt the billing report as one query for the same reason. The hard part is the zero rows: `GROUP BY` only produces groups for values that exist. A small list of the six statuses, `LEFT JOIN`ed to bookings, is one way to solve it.
+
+### Database
+
+- Database `events`, owned by the `mean` role from Week 02. Create it once with `psql -U postgres -c "CREATE DATABASE events OWNER mean"`. `DATABASE_URL=postgres://mean:mean@localhost:5432/events`.
+- Schema changes live in numbered migration files run by your own runner (`npm run migrate`), as in Week 02 Friday: `001-...sql` for tables, keys, `CHECK`, `UNIQUE`, and foreign keys; `002-...sql` for indexes on every foreign-key column.
+- New ids come from sequences, as Week 02 did with `TE-` ids. Start each sequence above the highest id in the export (clients 1101, planners 2301, bookings 3301) so new rows never collide with imported ones.
+- Every query is parameterized (`$1`, `$2`). No string-built SQL anywhere.
+- Enforce every rule you can in the schema as well as in zod. The database is the last line of defense when someone bypasses the API.
+
+> **Tip:** two constraints in this schema go beyond Week 02's examples. "Unique ignoring case" is a unique index on an expression: `CREATE UNIQUE INDEX clients_name_lower_key ON clients (lower(name));`. "Clear the planner when the planner is deleted" is a foreign-key action: `REFERENCES planners (id) ON DELETE SET NULL`. "The planner works at the same client" cannot be a simple `CHECK`, because it involves two tables, so the API enforces it.
+
+---
+
+## Front-End Requirements (`web/`)
+
+An Angular 22 standalone application, built the Week 03 way: signals for component state, `inject()` for services, typed models in a `models.ts`, `HttpClient` services, typed reactive forms, the built-in control flow (`@if`, `@for`), Angular Material, and `environment.ts` holding `apiBaseUrl: 'http://localhost:3000'`.
+
+### Pages
+
+| Route | Page | Must do |
+|-------|------|---------|
+| `/` | Redirect | To `/dashboard` |
+| `/dashboard` | Booking pipeline dashboard (**lazy-loaded**) | One card per status with count and contract value (`currency` pipe), open totals; each card links to the bookings list filtered by that status |
+| `/clients` | Clients list | Material table with sort and paginator; name search; industry filter; row click opens the detail; "New client" button |
+| `/clients/new`, `/clients/:id/edit` | Client form | Create and edit; native `<select>` for industry and type |
+| `/clients/:id` | Client detail | Client fields; **its planners** and **its bookings** in two tables; Edit, Delete, Add planner, Add booking |
+| `/clients/:id/planners/new`, `/planners/:id/edit` | Planner form | Create (client pre-filled from the route) and edit |
+| `/bookings` | Bookings list | Material table with sort and paginator; status filter that also reads `?status=` from the URL; client name links to the client |
+| `/bookings/new`, `/bookings/:id/edit` | Booking form | Client `<select>`; a planner `<select>` that **reloads with the chosen client's planners** whenever the client changes; native `<input type="date">` for the event date |
+| `**` | Not found | |
+
+### Behavior
+
+- **Forms.** Client-side validators mirror the data dictionary (required, lengths, `contractValue ≥ 0`, phone pattern). When the API answers 400 or 409, the message appears on the matching control (`setErrors`), not only in a banner. A form with unsaved changes asks before navigating away (`canDeactivate`).
+- **Deletes.** Confirm in a `MatDialog`. A 409 (a client that still has planners) appears as a readable `MatSnackBar` message, not as a silent failure.
+- **States.** Every list shows a loading state, an empty state ("No bookings in Contract Sent"), and an error state. Rendering never throws on a `null` phone, a `null` industry, or a missing planner.
+- **Interceptor.** One functional interceptor prefixes `apiBaseUrl` onto relative URLs and shows a snackbar when the API is unreachable (status 0) or answers 5xx.
+- **Formatting.** Money with the `currency` pipe, dates with the `date` pipe.
+
+> **Aside — The dependent dropdown.** The planner list depends on the client. Every time the client control changes, fetch that client's planners and drop any response still in flight for the previous client. Week 03 Wednesday taught the operator built for exactly this: `switchMap`. Also clear the selected planner when the client changes, or you will submit a planner from the wrong client and meet your own 400.
+
+---
+
+## Testing Requirements
+
+- **API: checked by hand in Postman.** Against a freshly seeded database, send at least one request to every endpoint and one for every row of the status-code table above, and confirm the status code and body. Nothing from Postman is submitted; the instructor repeats a sample of these requests when grading.
+- **Web: Jasmine specs** that pass with `npx ng test --watch=false --browsers=ChromeHeadless`: at least **8** `it` blocks across at least **3** spec files, covering all three styles from Week 03 Thursday:
+  1. a pure function, tested as a function (for example, a helper that totals open statuses or picks a status's badge color);
+  2. a component with `TestBed` (for example, the dashboard renders one card per status from a stubbed service);
+  3. a service with `HttpTestingController` (for example, `list({ q: 'genvera' })` sends `GET /clients?q=genvera`).
+- Name every `it` as a full sentence. Edge cases first.
+
+---
+
+## Documentation Requirements
+
+**`README.md`** at the repo root: what the system is, prerequisites with versions, and the exact steps from a clean clone to a running app: create the database, copy `.env.example` to `.env`, `npm install`, `npm run migrate`, `npm run seed`, start the API, start the web app. A reviewer follows it word for word on demo day.
+
+**`DESIGN.md`** at the repo root:
+1. An ASCII diagram of your tables, keys, and foreign keys.
+2. Your endpoint table.
+3. At least **six design decisions**, each stated in one sentence with a one-sentence justification. Choose from these or add your own:
+   - Where each business rule is enforced (zod, SQL, or both), and why.
+   - `ON DELETE SET NULL` versus blocking the delete of a planner who is named on a booking.
+   - What happens to a planner's bookings when the planner moves to another client (`PUT` with a new `clientId`).
+   - Filtering in SQL versus in JavaScript, for one specific endpoint.
+   - Client-side versus server-side sorting and paging in the Material tables.
+   - Signal versus observable for one specific piece of state in the Angular app.
+   - One import rule you would push back on with Event Sales.
+
+---
+
+## Common Gotchas
+
+| Symptom | Fix |
+|---------|-----|
+| `contractValue` comes back as `"117000.00"` and the dashboard total reads `02241000.00…` | `pg` returns `numeric` as a string. Convert in your row mapper with `Number(...)`, as Week 02 Friday did for hours. |
+| An event date comes back one day earlier than you stored | The `DATE` time-zone trap. Register the `DATE` type parser that returns the raw string, as in Week 02 Friday. |
+| `total` or `count` is a string | `count(*)` is `bigint`. Cast in SQL: `count(*)::int`. |
+| Seed fails with `23503` on planners | Insert clients before planners, and planners before bookings, and merge duplicate client ids *before* checking that the client exists. |
+| Seed reports 11 planners cleared instead of 8 | You compared the planner's client with the booking's client *before* replacing the booking's merged client id. Replace first, then compare. |
+| `duplicate key value violates unique constraint "clients_name_lower_key"` reaches the client as 500 | Map Postgres error code `23505` to a 409 in your error handler, alongside the `23503` mapping from Week 02. |
+| New client ids skip a number (`CLT-1102` after a failed insert) | Normal. Sequences are not rolled back with a failed transaction. Ids are identifiers, not counters. |
+| Browser console: `blocked by CORS policy` | `CORS_ORIGIN=http://localhost:4200` in the API's `.env`, and the middleware answers `OPTIONS` with 204. Postman works either way, because only browsers enforce CORS. |
+| `?status=Inquiry&status=Completed` returns 500 | Express 5 parses a repeated key into an array. Reject anything that is not a single string with a 400. |
+| The planner dropdown shows the previous client's planners | Use `switchMap` on the client control's `valueChanges`, and reset the planner control. |
+| Material table does not sort or page | Assign `dataSource.sort` and `dataSource.paginator` in `ngAfterViewInit`, from `viewChild.required(MatSort)` and `viewChild.required(MatPaginator)`, as in Week 03 Friday. In the constructor the template does not exist yet. |
+| `npm install` after `ng new` fails with `ERESOLVE` | Pin the Angular packages right after `ng new --skip-install`, before the first plain `npm install`, exactly in the order shown under Prerequisites. |
+| A `POST /clients` that returned 201 earlier now returns 409 | You sent the same client name twice, and names are unique ignoring case. Change the name, or run `npm run seed` to start from clean data. |
+
+---
+
+## Stretch Goals
+
+None of these is required to pass. Each is genuinely hard and can lift a rubric band to Exceeds.
+
+1. **Touchpoints.** Import `touchpoints.json`. Reject a touchpoint whose planner was not kept (`unknown_planner`), clear a `bookingId` that was not kept, match `type` (`Call`, `Email`, `Site Tour`) ignoring case, and accept `occurredAt` as an ISO timestamp or as `YYYY-MM-DD HH:mm` in UTC. Expect 420 read, 401 loaded, 19 rejected, 7 booking links cleared. Then add `/planners/:id/touchpoints` and `POST /touchpoints`, and build a planner detail page with a timeline.
+2. **Kanban booking board.** Bookings as cards in status columns, moved with buttons or drag-and-drop, with an optimistic update that rolls back when the API refuses (a `Completed` booking with contract value 0).
+3. **Optimistic concurrency.** `PUT` requires the `updatedAt` the client last saw. If the row changed since, answer 409 and show "Someone else edited this client" in the form.
+4. **API specs with Jasmine and supertest.** Call `createApp` with an in-memory store and cover the status-code table.
+5. **Server-side paging and sorting** for bookings, driven by the Material paginator and sort events.
+6. **Run it in containers.** After Week 04 Tuesday, a `compose.yaml` that starts Postgres, runs migrations and the seed, and serves the API and the built Angular app behind nginx.
+
+---
+
+## What to Turn In
+
+- **Deliverables:**
+  1. The `events-project` GitHub repository, with `api/`, `web/`, `README.md`, and `DESIGN.md`.
+  2. A 10-minute live demo on Week 04 Friday afternoon (see [rubric.md](../rubric.md) for the demo script).
+- **Submission:** add your instructor as a collaborator on the private repository and submit its URL. The commit at the code-freeze time your instructor announces is the one graded.
+- **Done when:**
+  - [ ] Following `README.md` from a clean clone produces a running API and web app.
+  - [ ] `npm run seed` prints the expected counts.
+  - [ ] `GET /reports/booking-pipeline` matches the numbers above on a fresh seed.
+  - [ ] `npx ng test --watch=false --browsers=ChromeHeadless` passes with at least 8 specs.
+  - [ ] Every page in the Pages table works, including delete with a 409, a server error shown on a form field, and the dependent planner dropdown.
+  - [ ] `DESIGN.md` states at least six decisions with justifications.
+
+---
+
+## Quick Command Reference
+
+| Command (directory) | What it does |
+|---------------------|--------------|
+| `npm run dev` (`api/`) | Start the API with `--watch` and `--env-file=.env` |
+| `npm run migrate` (`api/`) | Apply pending migrations |
+| `npm run seed` (`api/`) | Reload the export into a clean database |
+| `psql -U mean -d events` | Open a SQL prompt on the project database |
+| `npx ng serve` (`web/`) | Serve the Angular app on `http://localhost:4200` |
+| `npx ng test --watch=false --browsers=ChromeHeadless` (`web/`) | Run the Jasmine specs once in headless Chrome |
+| `npx ng build` (`web/`) | Production build; catches template type errors `serve` may let slide |
+
+---
+
+## Troubleshooting
+
+- **The API starts, then exits with `ECONNREFUSED 127.0.0.1:5432`.** Postgres is not running, or `DATABASE_URL` points at the wrong port. Start the Postgres service, and check `.env`.
+- **`password authentication failed for user "mean"`.** The role exists with a different password, or not at all. Recreate it as the Week 02 Thursday lecture did, then `CREATE DATABASE events OWNER mean`.
+- **`relation "clients" does not exist`.** You seeded before migrating, or migrated a different database. Run `npm run migrate`, then `npm run seed`.
+- **The Angular app shows the error snackbar on every page.** The API is not running on the port in `environment.ts`, or CORS is refusing the request. Open the browser's Network tab: a request with status 0 and a CORS message in the Console means CORS; `ERR_CONNECTION_REFUSED` means the API is down.
+- **Stuck for more than 30 minutes on one thing.** Write down what you expected, what happened, and what you tried, then ask. That habit is part of the job, not a failure.

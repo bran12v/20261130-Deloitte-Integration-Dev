@@ -1,0 +1,574 @@
+[
+  {
+    "id": "FND-1001",
+    "name": "Dorsey Wellness Fund",
+    "focusArea": "Health",
+    "type": "Prospect",
+    "website": "https://www.dorsey-wellness-fund.example",
+    "phone": "415.555.0113",
+    "annualGivingBudget": 5900000
+  },
+  {
+    "id": "FND-1002",
+    "name": "Yardley Green Fund",
+    "focusArea": "Environment",
+    "type": "Prospect",
+    "website": "https://www.yardley-green-fund.example",
+    "phone": "617-555-0158",
+    "annualGivingBudget": 13550000
+  },
+  {
+    "id": "FND-1003",
+    "name": "Quimby Hunger Fund",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": "https://www.quimby-hunger-fund.example",
+    "phone": "312-555-0159",
+    "annualGivingBudget": 18250000
+  },
+  {
+    "id": "FND-1004",
+    "name": "Hathaway Learning Fund",
+    "focusArea": "Education",
+    "type": "Prospect",
+    "website": "https://www.hathaway-learning-fund.example",
+    "phone": "312.555.0131",
+    "annualGivingBudget": 15025000
+  },
+  {
+    "id": "FND-1005",
+    "name": "Lockwood Health Trust",
+    "focusArea": "Health",
+    "type": "Foundation",
+    "website": "https://www.lockwood-health-trust.example",
+    "phone": "303-555-0147",
+    "annualGivingBudget": 39700000
+  },
+  {
+    "id": "FND-1006",
+    "name": "Ashcroft Neighborhood Fund",
+    "focusArea": "Housing",
+    "type": "Foundation",
+    "website": "https://www.ashcroft-neighborhood-fund.example",
+    "phone": "312-555-0195",
+    "annualGivingBudget": 38825000
+  },
+  {
+    "id": "FND-1007",
+    "name": "Eastmoor Watershed Foundation",
+    "focusArea": "Environment",
+    "type": "Foundation",
+    "website": "https://www.eastmoor-watershed-foundation.example",
+    "phone": "1-919-555-0194",
+    "annualGivingBudget": 1975000
+  },
+  {
+    "id": "FND-1008",
+    "name": "Zeller Hunger Fund",
+    "focusArea": "Food Security",
+    "type": "Prospect",
+    "website": "https://www.zeller-hunger-fund.example",
+    "phone": "206-555-0194",
+    "annualGivingBudget": 8200000
+  },
+  {
+    "id": "FND-1009",
+    "name": "Marlowe Conservation Fund",
+    "focusArea": "Environment",
+    "type": "Government",
+    "website": "https://www.marlowe-conservation-fund.example",
+    "phone": "1-415-555-0172",
+    "annualGivingBudget": 600000
+  },
+  {
+    "id": "FND-1010",
+    "name": "Ingram Careers Trust",
+    "focusArea": "workforce development",
+    "type": "Foundation",
+    "website": "https://www.ingram-careers-trust.example",
+    "phone": "512-555-0194",
+    "annualGivingBudget": 27775000
+  },
+  {
+    "id": "FND-1011",
+    "name": "Merriweather Opportunity Fund",
+    "focusArea": "Workforce Development",
+    "type": "Prospect",
+    "website": "https://www.merriweather-opportunity-fund.example",
+    "phone": "(415) 555-0127",
+    "annualGivingBudget": 9650000
+  },
+  {
+    "id": "FND-1012",
+    "name": "Yates Watershed Foundation",
+    "focusArea": "Environment",
+    "type": "GOVERNMENT",
+    "website": "https://www.yates-watershed-foundation.example",
+    "phone": "(919) 555-0157",
+    "annualGivingBudget": 21800000
+  },
+  {
+    "id": "FND-1013",
+    "name": "Blakemore Care Foundation",
+    "focusArea": "Health",
+    "type": "Foundation",
+    "website": "https://www.blakemore-care-foundation.example",
+    "phone": "415-555-0172",
+    "annualGivingBudget": 26475000
+  },
+  {
+    "id": "FND-1014",
+    "name": "Ravensworth Homes Foundation  ",
+    "focusArea": "Housing",
+    "type": "Prospect",
+    "website": "https://www.ravensworth-homes-foundation.example",
+    "phone": "312-555-0176",
+    "annualGivingBudget": 11600000
+  },
+  {
+    "id": "FND-1015",
+    "name": "Prentiss Scholars Trust",
+    "focusArea": "Education",
+    "type": "Prospect",
+    "website": "https://www.prentiss-scholars-trust.example",
+    "phone": "(617) 555-0181",
+    "annualGivingBudget": 9775000
+  },
+  {
+    "id": "FND-1016",
+    "name": "Tolliver Learning Fund",
+    "focusArea": "Education",
+    "type": "Prospect",
+    "website": "https://www.tolliver-learning-fund.example",
+    "phone": "312-555-0167",
+    "annualGivingBudget": 21975000
+  },
+  {
+    "id": "FND-1017",
+    "name": "Fairweather Education Fund",
+    "focusArea": "Education",
+    "type": "Foundation",
+    "website": "https://www.fairweather-education-fund.example",
+    "phone": "617-555-0142",
+    "annualGivingBudget": 44525000
+  },
+  {
+    "id": "FND-1018",
+    "name": "Jessamine Arts Fund",
+    "focusArea": "Arts & Culture",
+    "type": "Foundation",
+    "website": "https://www.jessamine-arts-fund.example",
+    "phone": "303-555-0111",
+    "annualGivingBudget": 32950000
+  },
+  {
+    "id": "FND-1019",
+    "name": "Ellington Opportunity Fund",
+    "focusArea": "WORKFORCE DEVELOPMENT",
+    "type": "Foundation",
+    "website": "https://www.ellington-opportunity-fund.example",
+    "phone": "(206) 555-0173",
+    "annualGivingBudget": 44725000
+  },
+  {
+    "id": "FND-1020",
+    "name": "Quarles Conservation Fund",
+    "focusArea": "Environment",
+    "type": "Prospect",
+    "website": "https://www.quarles-conservation-fund.example",
+    "phone": "612-555-0190",
+    "annualGivingBudget": 4475000
+  },
+  {
+    "id": "FND-1021",
+    "name": "Kerrigan Learning Fund",
+    "focusArea": "Education ",
+    "type": "Foundation",
+    "website": "https://www.kerrigan-learning-fund.example",
+    "phone": "555-0128",
+    "annualGivingBudget": 9075000
+  },
+  {
+    "id": "FND-1022",
+    "name": "Jessop Arts Fund",
+    "focusArea": "Arts & Culture",
+    "type": "Government",
+    "website": "https://www.jessop-arts-fund.example",
+    "phone": "415-555-0157",
+    "annualGivingBudget": 31150000
+  },
+  {
+    "id": "FND-1023",
+    "name": "Ainsworth Careers Trust",
+    "focusArea": "Workforce Development",
+    "type": "Government",
+    "website": "https://www.ainsworth-careers-trust.example",
+    "phone": "206.555.0185",
+    "annualGivingBudget": "$32,725,000"
+  },
+  {
+    "id": "FND-1024",
+    "name": "Upshaw Workforce Foundation",
+    "focusArea": "Workforce Development",
+    "type": "Prospect",
+    "website": "https://www.upshaw-workforce-foundation.example",
+    "phone": "617-555-0133",
+    "annualGivingBudget": 42550000
+  },
+  {
+    "id": "FND-1025",
+    "name": "Everett Health Trust",
+    "focusArea": "Health",
+    "type": "Prospect",
+    "website": "https://www.everett-health-trust.example",
+    "phone": "404-555-0116",
+    "annualGivingBudget": 4850000
+  },
+  {
+    "id": "FND-1026",
+    "name": "Osgood Green Fund",
+    "focusArea": "Environment",
+    "type": "Foundation",
+    "website": "https://www.osgood-green-fund.example",
+    "phone": "206-555-0180",
+    "annualGivingBudget": 18500000
+  },
+  {
+    "id": "FND-1027",
+    "name": "Fitzgerald Youth Fund",
+    "type": "Foundation",
+    "phone": "919-555-0183",
+    "annualGivingBudget": 34500000
+  },
+  {
+    "id": "FND-1028",
+    "name": "Greenleaf Health Trust",
+    "focusArea": "Health",
+    "type": "Prospect",
+    "website": "https://www.greenleaf-health-trust.example",
+    "phone": "415-555-0130",
+    "annualGivingBudget": 21975000
+  },
+  {
+    "id": "FND-1029",
+    "name": "Jamison Food Trust",
+    "focusArea": "Food Security",
+    "type": "Prospect",
+    "website": "https://www.jamison-food-trust.example",
+    "phone": "1-612-555-0163",
+    "annualGivingBudget": 29600000
+  },
+  {
+    "id": "FND-1030",
+    "name": "Cullen Heritage Fund",
+    "focusArea": "Arts & Culture",
+    "type": "Prospect",
+    "website": "https://www.cullen-heritage-fund.example",
+    "phone": "+1 919 555 0139",
+    "annualGivingBudget": 38475000
+  },
+  {
+    "id": "FND-1031",
+    "name": "Nolan Community Trust",
+    "focusArea": "Housing",
+    "type": "Prospect",
+    "website": "https://www.nolan-community-trust.example",
+    "phone": "415-555-0117",
+    "annualGivingBudget": 16325000
+  },
+  {
+    "id": "FND-1032",
+    "name": "Calder Care Foundation",
+    "focusArea": "Animal Welfare",
+    "type": "Foundation",
+    "website": "https://www.calder-care-foundation.example",
+    "phone": "+1 702 555 0196",
+    "annualGivingBudget": 19675000
+  },
+  {
+    "id": "FND-1033",
+    "name": "Goodwin Heritage Fund",
+    "focusArea": "Arts & Culture",
+    "website": "https://www.goodwin-heritage-fund.example",
+    "phone": "4045550106",
+    "annualGivingBudget": 325000
+  },
+  {
+    "id": "FND-1034",
+    "name": "Rutherford Hunger Fund",
+    "focusArea": "Food Security",
+    "type": "Prospect",
+    "website": "https://www.rutherford-hunger-fund.example",
+    "phone": "+1 919 555 0137",
+    "annualGivingBudget": 34375000
+  },
+  {
+    "id": "FND-1035",
+    "name": "Hadley Workforce Foundation",
+    "focusArea": null,
+    "type": "Prospect",
+    "website": "https://www.hadley-workforce-foundation.example",
+    "phone": "1-206-555-0100",
+    "annualGivingBudget": 20125000
+  },
+  {
+    "id": "FND-1036",
+    "name": "Ivanhoe Children's Foundation",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": "https://www.ivanhoe-children-s-foundation.example",
+    "phone": "206-555-0159",
+    "annualGivingBudget": 3650000
+  },
+  {
+    "id": "FND-1037",
+    "name": "Kellerman Workforce Foundation",
+    "focusArea": "Workforce Development",
+    "type": "Government",
+    "website": "https://www.kellerman-workforce-foundation.example",
+    "phone": "3035550105",
+    "annualGivingBudget": 10800000
+  },
+  {
+    "id": "FND-1038",
+    "name": "Northcutt Kids Trust",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": "https://www.northcutt-kids-trust.example",
+    "phone": "512.555.0138"
+  },
+  {
+    "id": "FND-1039",
+    "name": "Halloran Education Fund  ",
+    "focusArea": "Education",
+    "type": "Prospect",
+    "website": "https://www.halloran-education-fund.example",
+    "phone": "1-919-555-0169",
+    "annualGivingBudget": "41125000"
+  },
+  {
+    "id": "FND-1040",
+    "name": "Carrington Youth Fund",
+    "focusArea": "youth services",
+    "type": "Foundation",
+    "website": "https://www.carrington-youth-fund.example",
+    "phone": "702-555-0124",
+    "annualGivingBudget": 40675000
+  },
+  {
+    "id": "FND-1041",
+    "name": "Wadsworth Kids Trust",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": "https://www.wadsworth-kids-trust.example",
+    "phone": "312-555-0109",
+    "annualGivingBudget": 28825000
+  },
+  {
+    "id": "FND-1042",
+    "name": "Vickers Nourish Foundation",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": "https://www.vickers-nourish-foundation.example",
+    "phone": "206-555-0143",
+    "annualGivingBudget": "$31,250,000"
+  },
+  {
+    "id": "FND-1043",
+    "name": "Ostergaard Hunger Fund",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": "https://www.ostergaard-hunger-fund.example",
+    "phone": "415-555-0162",
+    "annualGivingBudget": 36375000
+  },
+  {
+    "id": "FND-1044",
+    "name": "Farrow Conservation Fund",
+    "focusArea": "Environment",
+    "type": "Prospect",
+    "website": "https://www.farrow-conservation-fund.example",
+    "phone": "919-555-0109",
+    "annualGivingBudget": 1600000
+  },
+  {
+    "id": "FND-1045",
+    "name": "Vandermeer Kids Trust",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": "https://www.vandermeer-kids-trust.example",
+    "phone": "919-555-0118",
+    "annualGivingBudget": null
+  },
+  {
+    "id": "FND-1046",
+    "name": "Griswold Homes Foundation",
+    "focusArea": "Housing",
+    "type": "Foundation",
+    "website": "https://www.griswold-homes-foundation.example",
+    "phone": "(702) 555-0196",
+    "annualGivingBudget": 12475000
+  },
+  {
+    "id": "FND-1047",
+    "name": "Bellweather Hunger Fund",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": "https://www.bellweather-hunger-fund.example",
+    "phone": "415-555-0175",
+    "annualGivingBudget": "$25,075,000"
+  },
+  {
+    "id": "FND-1048",
+    "name": "Delaney Kids Trust",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": "https://www.delaney-kids-trust.example",
+    "phone": "(919) 555-0174",
+    "annualGivingBudget": null
+  },
+  {
+    "id": "FND-1049",
+    "name": "Sheffield Food Trust",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": null,
+    "phone": "415.555.0134",
+    "annualGivingBudget": 32625000
+  },
+  {
+    "id": "FND-1050",
+    "name": "Abernathy Health Foundation",
+    "focusArea": "Health",
+    "type": "foundation",
+    "website": "https://www.abernathy-health-foundation.example",
+    "phone": "404-555-0186",
+    "annualGivingBudget": 30175000
+  },
+  {
+    "id": "FND-1051",
+    "name": "Dunleavy Health Trust",
+    "focusArea": "Health",
+    "type": "Government",
+    "website": "https://www.dunleavy-health-trust.example",
+    "phone": "415-555-0172",
+    "annualGivingBudget": 12225000
+  },
+  {
+    "id": "FND-1052",
+    "name": "Lancaster Youth Fund",
+    "focusArea": "Youth Services",
+    "type": "Prospect",
+    "website": "https://www.lancaster-youth-fund.example ",
+    "phone": "919-555-0155",
+    "annualGivingBudget": 37600000
+  },
+  {
+    "id": "FND-1053",
+    "name": "Thornton Food Trust",
+    "focusArea": "Food Security",
+    "type": "Government",
+    "website": "https://www.thornton-food-trust.example",
+    "phone": "404-555-0150",
+    "annualGivingBudget": 12650000
+  },
+  {
+    "id": "FND-1054",
+    "name": "Pemberly Jobs Fund",
+    "focusArea": "Workforce Development",
+    "type": "Foundation",
+    "website": "https://www.pemberly-jobs-fund.example",
+    "phone": "404-555-0146",
+    "annualGivingBudget": 13275000
+  },
+  {
+    "id": "FND-1055",
+    "name": "Isherwood Cultural Trust",
+    "focusArea": "Arts & Culture",
+    "type": "Foundation",
+    "website": "https://www.isherwood-cultural-trust.example",
+    "phone": "612-555-0164",
+    "annualGivingBudget": 800000
+  },
+  {
+    "id": "FND-1056",
+    "name": "Kingsley Harvest Fund",
+    "focusArea": "Food Security",
+    "type": " Prospect",
+    "website": "https://www.kingsley-harvest-fund.example",
+    "phone": "415-555-0160",
+    "annualGivingBudget": 41275000
+  },
+  {
+    "id": "FND-1057",
+    "name": "Brennan Watershed Foundation",
+    "focusArea": "Environment",
+    "type": "Prospect",
+    "website": "https://www.brennan-watershed-foundation.example",
+    "phone": "(303) 555-0199",
+    "annualGivingBudget": 9450000
+  },
+  {
+    "id": "FND-1058",
+    "name": "  Underhill Nourish Foundation",
+    "focusArea": "Food Security",
+    "type": "Government",
+    "website": "https://www.underhill-nourish-foundation.example",
+    "phone": "+1 206 555 0135",
+    "annualGivingBudget": 49175000
+  },
+  {
+    "id": "FND-1059",
+    "name": "Sayers Housing Fund",
+    "focusArea": "Housing",
+    "type": "Foundation",
+    "website": "https://www.sayers-housing-fund.example",
+    "phone": "206-555-0118 x371",
+    "annualGivingBudget": 32175000
+  },
+  {
+    "id": "FND-1060",
+    "name": "Whitmore Wellness Fund",
+    "focusArea": "Health",
+    "type": "Foundation",
+    "website": "https://www.whitmore-wellness-fund.example",
+    "phone": "(617) 555-0193",
+    "annualGivingBudget": 31525000
+  },
+  {
+    "id": "FND-1061",
+    "name": "OSTERGAARD HUNGER FUND",
+    "focusArea": "Food Security",
+    "type": "Foundation",
+    "website": "https://www.ostergaard-hunger-fund.example",
+    "phone": "404-555-0119",
+    "annualGivingBudget": 36375000
+  },
+  {
+    "id": "FND-1062",
+    "name": "ivanhoe children's foundation ",
+    "focusArea": "Youth Services",
+    "type": "Foundation",
+    "website": null,
+    "phone": "303-555-0169",
+    "annualGivingBudget": null
+  },
+  {
+    "id": "FND-1063",
+    "name": " Nolan Community Trust",
+    "focusArea": "Housing",
+    "type": "Prospect",
+    "website": "https://www.nolan-community-trust.example",
+    "phone": "206-555-0122",
+    "annualGivingBudget": 16325000
+  },
+  {
+    "id": "FND-1064",
+    "name": "marlowe conservation fund",
+    "focusArea": "Environment",
+    "type": "Government",
+    "website": null,
+    "phone": "512-555-0187",
+    "annualGivingBudget": 600000
+  }
+]

@@ -1,0 +1,1827 @@
+[
+  {
+    "id": "SUB-3001",
+    "businessId": "BUS-1058",
+    "businessContactId": "BCT-2154",
+    "name": "Knollwood - Cyber Liability (New Business)",
+    "status": "Declined",
+    "annualPremium": 6750,
+    "effectiveDate": "2025-12-05"
+  },
+  {
+    "id": "SUB-3002",
+    "businessId": "BUS-1011",
+    "businessContactId": "BCT-2071",
+    "name": "Kingfield - Workers Compensation (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 55250,
+    "effectiveDate": "05/02/2027"
+  },
+  {
+    "id": "SUB-3003",
+    "businessId": "BUS-1024",
+    "businessContactId": null,
+    "name": "Southgate - Cyber Liability (Renewal)",
+    "status": "In Underwriting",
+    "annualPremium": 33250,
+    "effectiveDate": "2027-06-18"
+  },
+  {
+    "id": "SUB-3004",
+    "businessId": "BUS-1048",
+    "businessContactId": "BCT-2206",
+    "name": "Ironworks - Commercial Property (Remarket)",
+    "status": "Bound",
+    "annualPremium": 17750,
+    "effectiveDate": "2026-08-31"
+  },
+  {
+    "id": "SUB-3005",
+    "businessId": "BUS-1059",
+    "businessContactId": null,
+    "name": "Quarry Lane - Workers Compensation (Renewal) ",
+    "status": "Declined",
+    "annualPremium": 137500,
+    "effectiveDate": "2026-11-02"
+  },
+  {
+    "id": "SUB-3006",
+    "businessId": "BUS-1041",
+    "businessContactId": "BCT-2138",
+    "name": "Granite - Umbrella (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 31750,
+    "effectiveDate": "2027-03-08"
+  },
+  {
+    "id": "SUB-3007",
+    "businessId": "BUS-1054",
+    "businessContactId": "BCT-2119",
+    "name": "Twin City - Workers Compensation (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 64250,
+    "effectiveDate": "2027-06-29"
+  },
+  {
+    "id": "SUB-3008",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2266",
+    "name": "Five Points - Commercial Auto (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": -46250,
+    "effectiveDate": "2027-03-01"
+  },
+  {
+    "id": "SUB-3009",
+    "businessId": "BUS-1003",
+    "businessContactId": null,
+    "name": "Downtown - Commercial Property (Renewal)",
+    "status": "Bound",
+    "annualPremium": 54750,
+    "effectiveDate": "2026-08-04"
+  },
+  {
+    "id": "SUB-3010",
+    "businessId": "BUS-1064",
+    "businessContactId": "BCT-2060",
+    "name": "Lamplight - Workers Compensation (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 25750,
+    "effectiveDate": "2027-02-12"
+  },
+  {
+    "id": "SUB-3011",
+    "businessId": "BUS-1012",
+    "businessContactId": "BCT-2198",
+    "name": "Riverside - Cyber Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": 15750,
+    "effectiveDate": "2026-05-21"
+  },
+  {
+    "id": "SUB-3012",
+    "businessId": "BUS-1016",
+    "businessContactId": "BCT-2042",
+    "name": "Anchor Bay - Workers Compensation (New Business)",
+    "status": " Bound",
+    "annualPremium": "31000",
+    "effectiveDate": "2026-08-09"
+  },
+  {
+    "id": "SUB-3013",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2118",
+    "name": "Dockside - Umbrella (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 8750,
+    "effectiveDate": "2027-03-21"
+  },
+  {
+    "id": "SUB-3014",
+    "businessId": "BUS-1022",
+    "businessContactId": null,
+    "name": "Red Oak - Workers Compensation (New Business)",
+    "status": "Submitted",
+    "annualPremium": 82250,
+    "effectiveDate": "2027-02-02"
+  },
+  {
+    "id": "SUB-3015",
+    "businessId": "BUS-1022",
+    "businessContactId": "BCT-2003",
+    "name": "Red Oak - Umbrella (New Business)",
+    "status": "Declined",
+    "annualPremium": 15000,
+    "effectiveDate": "2026-06-09"
+  },
+  {
+    "id": "SUB-3016",
+    "businessId": "BUS-1023",
+    "businessContactId": "BCT-2155",
+    "name": "Uptown - General Liability (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 47500,
+    "effectiveDate": "2027-02-26"
+  },
+  {
+    "id": "SUB-3017",
+    "businessId": "BUS-1025",
+    "businessContactId": null,
+    "name": "Landmark - Cyber Liability (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 26000,
+    "effectiveDate": "2027-06-28"
+  },
+  {
+    "id": "SUB-3018",
+    "businessId": "BUS-1003",
+    "businessContactId": "BCT-2218",
+    "name": "Downtown - Cyber Liability (New Business)",
+    "status": "Submitted",
+    "annualPremium": 34000,
+    "effectiveDate": "2026-12-13"
+  },
+  {
+    "id": "SUB-3019",
+    "businessId": "BUS-1037",
+    "businessContactId": null,
+    "name": "Jetty - Cyber Liability (New Business)",
+    "status": "Submitted",
+    "annualPremium": 12500,
+    "effectiveDate": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "SUB-3020",
+    "businessId": "BUS-1021",
+    "businessContactId": "BCT-2182",
+    "name": "Cornerstone - General Liability (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 16500,
+    "effectiveDate": "2027-02-05"
+  },
+  {
+    "id": "SUB-3021",
+    "businessId": "BUS-1039",
+    "businessContactId": "BCT-2043",
+    "name": "Ash Hollow - Commercial Property (Renewal)",
+    "status": "quote_issued",
+    "annualPremium": 19750,
+    "effectiveDate": "12/10/2026"
+  },
+  {
+    "id": "SUB-3022",
+    "businessId": "BUS-1051",
+    "businessContactId": "BCT-2006",
+    "name": "Valley - Workers Compensation (New Business)",
+    "status": "Declined",
+    "annualPremium": 61750,
+    "effectiveDate": "2025-09-27"
+  },
+  {
+    "id": "SUB-3023",
+    "businessId": "BUS-1050",
+    "businessContactId": null,
+    "name": "Millpond - Commercial Property (New Business)",
+    "status": "Declined",
+    "annualPremium": 81500,
+    "effectiveDate": "2025-08-10"
+  },
+  {
+    "id": "SUB-3024",
+    "businessId": "BUS-1027",
+    "businessContactId": null,
+    "name": "Iron Range - Cyber Liability (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 20500,
+    "effectiveDate": "2027-04-07"
+  },
+  {
+    "id": "SUB-3025",
+    "businessId": "BUS-1013",
+    "businessContactId": null,
+    "name": "Midtown - Cyber Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": 21250,
+    "effectiveDate": "2026-09-15"
+  },
+  {
+    "id": "SUB-3026",
+    "businessId": "BUS-1031",
+    "businessContactId": "BCT-2999",
+    "name": "Elm Street - Cyber Liability (Renewal)",
+    "status": "Bound",
+    "annualPremium": 12500,
+    "effectiveDate": "2025-12-01"
+  },
+  {
+    "id": "SUB-3027",
+    "businessId": "BUS-1025",
+    "businessContactId": "BCT-2018",
+    "name": "Landmark - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 36000,
+    "effectiveDate": "2025-11-12"
+  },
+  {
+    "id": "SUB-3028",
+    "businessId": "BUS-1024",
+    "businessContactId": "BCT-2099",
+    "name": "Southgate - Cyber Liability (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 9250,
+    "effectiveDate": "2027-05-09"
+  },
+  {
+    "id": "SUB-3029",
+    "businessId": "BUS-1045",
+    "businessContactId": "BCT-2017",
+    "name": "Northside - Commercial Property (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": 11500,
+    "effectiveDate": "2027-03-23"
+  },
+  {
+    "id": "SUB-3030",
+    "businessId": "BUS-1060",
+    "businessContactId": null,
+    "name": "Old Town - Workers Compensation (Renewal) ",
+    "status": "in underwriting",
+    "annualPremium": 105750,
+    "effectiveDate": "2027-06-21"
+  },
+  {
+    "id": "SUB-3031",
+    "businessId": "BUS-1005",
+    "businessContactId": null,
+    "name": "Prairie Rose - Commercial Property (New Business)",
+    "status": "Declined",
+    "annualPremium": 36250,
+    "effectiveDate": "2026-11-04"
+  },
+  {
+    "id": "SUB-3032",
+    "businessId": "BUS-1053",
+    "businessContactId": "BCT-2150",
+    "name": "Lakeside - Umbrella (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 23500,
+    "effectiveDate": "2027-05-16"
+  },
+  {
+    "id": "SUB-3033",
+    "businessId": "BUS-1048",
+    "businessContactId": "BCT-2206",
+    "name": "Ironworks - Cyber Liability (Renewal)",
+    "status": "Declined",
+    "annualPremium": 27000,
+    "effectiveDate": "2026-03-28"
+  },
+  {
+    "id": "SUB-3034",
+    "businessId": "BUS-1042",
+    "businessContactId": null,
+    "name": "Goldleaf - Commercial Auto (Remarket)",
+    "status": "Declined",
+    "annualPremium": "20250",
+    "effectiveDate": "2026-02-26"
+  },
+  {
+    "id": "SUB-3035",
+    "businessId": "BUS-1029",
+    "businessContactId": "BCT-2195",
+    "name": "Bayside - Commercial Property (New Business)",
+    "status": "Declined",
+    "annualPremium": 82750,
+    "effectiveDate": "2025-12-18"
+  },
+  {
+    "id": "SUB-3036",
+    "businessId": "BUS-1036",
+    "businessContactId": null,
+    "name": "Big Sky - Umbrella (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 20250,
+    "effectiveDate": "2027-01-26"
+  },
+  {
+    "id": "SUB-3037",
+    "businessId": "BUS-1043",
+    "businessContactId": "BCT-2176",
+    "name": "Newmarket - General Liability (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 43500,
+    "effectiveDate": "2027-05-15"
+  },
+  {
+    "id": "SUB-3038",
+    "businessId": "BUS-1033",
+    "businessContactId": null,
+    "name": "Main Street - Workers Compensation (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 41500,
+    "effectiveDate": "2027-04-08"
+  },
+  {
+    "id": "SUB-3039",
+    "businessId": "BUS-1012",
+    "businessContactId": null,
+    "name": "Riverside - Commercial Property (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 89500,
+    "effectiveDate": "2026-12-04"
+  },
+  {
+    "id": "SUB-3040",
+    "businessId": "BUS-1014",
+    "businessContactId": "BCT-2244",
+    "name": "Westside - General Liability (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 59500,
+    "effectiveDate": "2027-03-30"
+  },
+  {
+    "id": "SUB-3041",
+    "businessId": "BUS-1009",
+    "businessContactId": "BCT-2135",
+    "name": "Evermore - Workers Compensation (Renewal)",
+    "status": "Declined",
+    "annualPremium": 49500,
+    "effectiveDate": "2026-07-19"
+  },
+  {
+    "id": "SUB-3042",
+    "businessId": "BUS-1001",
+    "businessContactId": "BCT-2098",
+    "name": "Gateway - Commercial Property (Remarket)",
+    "status": "Bound",
+    "annualPremium": 6750,
+    "effectiveDate": "2025-12-16"
+  },
+  {
+    "id": "SUB-3043",
+    "businessId": "BUS-1028",
+    "businessContactId": null,
+    "name": "Bridgeview - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 101000,
+    "effectiveDate": "2026-01-05"
+  },
+  {
+    "id": "SUB-3044",
+    "businessId": "BUS-1029",
+    "businessContactId": "BCT-2056",
+    "name": "Bayside - General Liability (New Business)",
+    "status": "Declined",
+    "annualPremium": 31500,
+    "effectiveDate": "2026-09-28"
+  },
+  {
+    "id": "SUB-3045",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2181",
+    "name": "Dockside - Umbrella (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 8500,
+    "effectiveDate": "2027-02-04"
+  },
+  {
+    "id": "SUB-3046",
+    "businessId": "BUS-1020",
+    "businessContactId": "BCT-2144",
+    "name": "Kingsway - General Liability (Remarket)",
+    "status": "Bound",
+    "annualPremium": 41250,
+    "effectiveDate": "2026-09-04"
+  },
+  {
+    "id": "SUB-3047",
+    "businessId": "BUS-1030",
+    "businessContactId": null,
+    "name": "Parkway - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 67000,
+    "effectiveDate": "2026-01-02"
+  },
+  {
+    "id": "SUB-3048",
+    "businessId": "BUS-1010",
+    "businessContactId": "BCT-2222",
+    "name": "Eastside - Cyber Liability (New Business)",
+    "status": "Declined",
+    "annualPremium": 12500,
+    "effectiveDate": "2026-06-21"
+  },
+  {
+    "id": "SUB-3049",
+    "businessId": "BUS-1057",
+    "businessContactId": "BCT-2033",
+    "name": "Silver Creek - Workers Compensation (New Business)",
+    "status": "Bound",
+    "annualPremium": 52750,
+    "effectiveDate": "2026-10-15"
+  },
+  {
+    "id": "SUB-3050",
+    "businessId": "BUS-1008",
+    "businessContactId": "BCT-2212",
+    "name": "Union Hill - Commercial Property (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 0,
+    "effectiveDate": "2027-06-24"
+  },
+  {
+    "id": "SUB-3051",
+    "businessId": "BUS-1044",
+    "businessContactId": "BCT-2021",
+    "name": "Jefferson - General Liability (Remarket)",
+    "status": "Lapsed",
+    "annualPremium": 47000,
+    "effectiveDate": "2027-03-14"
+  },
+  {
+    "id": "SUB-3052",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2168",
+    "name": "Five Points - Commercial Property (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 88750,
+    "effectiveDate": "2027-03-14"
+  },
+  {
+    "id": "SUB-3053",
+    "businessId": "BUS-1006",
+    "businessContactId": null,
+    "name": "Hearthside - Commercial Auto (Remarket)",
+    "status": "Bound",
+    "annualPremium": 52500,
+    "effectiveDate": "2026-08-08"
+  },
+  {
+    "id": "SUB-3054",
+    "businessId": "BUS-1053",
+    "businessContactId": null,
+    "name": "Lakeside - Cyber Liability (Remarket)",
+    "status": "SUBMITTED",
+    "annualPremium": 32000,
+    "effectiveDate": "2026-12-08"
+  },
+  {
+    "id": "SUB-3055",
+    "businessId": "BUS-1021",
+    "businessContactId": "BCT-2109",
+    "name": "Cornerstone - Commercial Property (Remarket)",
+    "status": "Bound",
+    "annualPremium": 44750,
+    "effectiveDate": "01/07/2026"
+  },
+  {
+    "id": "SUB-3056",
+    "businessId": "BUS-1021",
+    "businessContactId": "BCT-2109",
+    "name": "Cornerstone - Cyber Liability (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 8500,
+    "effectiveDate": "2026-12-27"
+  },
+  {
+    "id": "SUB-3057",
+    "businessId": "BUS-1015",
+    "businessContactId": "BCT-2004",
+    "name": "Foothill - General Liability (Renewal)",
+    "status": "In Underwriting",
+    "annualPremium": 39250,
+    "effectiveDate": "2027-03-13"
+  },
+  {
+    "id": "SUB-3058",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2266",
+    "name": "Five Points - Umbrella (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 13500,
+    "effectiveDate": "2026-12-25"
+  },
+  {
+    "id": "SUB-3059",
+    "businessId": "BUS-1046",
+    "businessContactId": "BCT-2243",
+    "name": "Crossroads - Commercial Property (New Business)",
+    "status": "Submitted",
+    "annualPremium": 61500,
+    "effectiveDate": "2026-12-27"
+  },
+  {
+    "id": "SUB-3060",
+    "businessId": "BUS-1020",
+    "businessContactId": null,
+    "name": "Kingsway - Workers Compensation (Renewal)",
+    "status": "Bound",
+    "annualPremium": 47250,
+    "effectiveDate": "2026-02-26"
+  },
+  {
+    "id": "SUB-3061",
+    "businessId": "BUS-1023",
+    "businessContactId": "BCT-2173",
+    "name": "Uptown - Umbrella (New Business)",
+    "status": "Declined",
+    "annualPremium": 15500,
+    "effectiveDate": "2025-10-03"
+  },
+  {
+    "id": "SUB-3062",
+    "businessId": "BUS-1018",
+    "businessContactId": "BCT-2169",
+    "name": "Yorktown - Commercial Property (New Business)",
+    "status": "Bound",
+    "annualPremium": "$17,750.00",
+    "effectiveDate": "2025-11-22"
+  },
+  {
+    "id": "SUB-3063",
+    "businessId": "BUS-1020",
+    "businessContactId": "BCT-2251",
+    "name": "Kingsway - Commercial Property (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 24750,
+    "effectiveDate": "2027-03-12"
+  },
+  {
+    "id": "SUB-3064",
+    "businessId": "BUS-1029",
+    "businessContactId": "BCT-2170",
+    "name": "Bayside - Commercial Property (Remarket)",
+    "status": "Declined",
+    "annualPremium": 52000,
+    "effectiveDate": "2026-02-13"
+  },
+  {
+    "id": "SUB-3065",
+    "businessId": "BUS-1052",
+    "businessContactId": "BCT-2016",
+    "name": "Junction - Commercial Auto (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 20500,
+    "effectiveDate": "2027-06-27"
+  },
+  {
+    "id": "SUB-3066",
+    "businessId": "BUS-1022",
+    "businessContactId": "BCT-2217",
+    "name": "Red Oak - Cyber Liability (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 7500,
+    "effectiveDate": "2027-06-06"
+  },
+  {
+    "id": "SUB-3067",
+    "businessId": "BUS-1004",
+    "businessContactId": "BCT-2219",
+    "name": "Lamplight - Umbrella (Renewal)",
+    "status": "Declined",
+    "annualPremium": 29000,
+    "effectiveDate": "2026-07-23"
+  },
+  {
+    "id": "SUB-3068",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2134",
+    "name": "Dockside - Workers Compensation (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 39750,
+    "effectiveDate": "2027-05-31T00:00:00.000Z"
+  },
+  {
+    "id": "SUB-3069",
+    "businessId": "BUS-1034",
+    "businessContactId": "BCT-2116",
+    "name": "Canyon - Commercial Auto (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 98250,
+    "effectiveDate": "2027-02-11"
+  },
+  {
+    "id": "SUB-3070",
+    "businessId": "BUS-1056",
+    "businessContactId": null,
+    "name": "Water Street - Commercial Property (New Business)",
+    "status": "Submitted",
+    "annualPremium": 63750,
+    "effectiveDate": "2027-04-22"
+  },
+  {
+    "id": "SUB-3071",
+    "businessId": "BUS-1060",
+    "businessContactId": null,
+    "name": "Old Town - General Liability (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 38000,
+    "effectiveDate": "2027-02-02"
+  },
+  {
+    "id": "SUB-3072",
+    "businessId": "BUS-1038",
+    "businessContactId": null,
+    "name": "Yarborough - Commercial Auto (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 99250,
+    "effectiveDate": "2027-05-21"
+  },
+  {
+    "id": "SUB-3073",
+    "businessId": "BUS-1036",
+    "businessContactId": null,
+    "name": "Big Sky - Commercial Auto (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 39000,
+    "effectiveDate": "2027-03-30"
+  },
+  {
+    "id": "SUB-3074",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2258",
+    "name": "Five Points - Commercial Property (Renewal)",
+    "status": "DECLINED",
+    "annualPremium": 51250,
+    "effectiveDate": "03/03/2026"
+  },
+  {
+    "id": "SUB-3075",
+    "businessId": "BUS-1042",
+    "businessContactId": "BCT-2031",
+    "name": "Goldleaf - Commercial Auto (Renewal)",
+    "status": "Bound",
+    "annualPremium": 85000,
+    "effectiveDate": "2026-10-06"
+  },
+  {
+    "id": "SUB-3076",
+    "businessId": "BUS-1053",
+    "businessContactId": "BCT-2055",
+    "name": "Lakeside - Commercial Property (Remarket)",
+    "status": "Bound",
+    "annualPremium": 9500,
+    "effectiveDate": "2026-10-11"
+  },
+  {
+    "id": "SUB-3077",
+    "businessId": "BUS-1044",
+    "businessContactId": "BCT-2049",
+    "name": "Jefferson - Commercial Property (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 65750,
+    "effectiveDate": "2027-05-12"
+  },
+  {
+    "id": "SUB-3078",
+    "businessId": "BUS-1001",
+    "businessContactId": null,
+    "name": "Gateway - Cyber Liability (New Business)",
+    "status": "On Hold",
+    "annualPremium": 27250,
+    "effectiveDate": "2026-03-31"
+  },
+  {
+    "id": "SUB-3079",
+    "businessId": "BUS-1021",
+    "businessContactId": "BCT-2065",
+    "name": "Cornerstone - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 33000,
+    "effectiveDate": "2026-06-22"
+  },
+  {
+    "id": "SUB-3080",
+    "businessId": "BUS-1028",
+    "businessContactId": "BCT-2173",
+    "name": "Bridgeview - Workers Compensation (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 25500,
+    "effectiveDate": "2027-06-04"
+  },
+  {
+    "id": "SUB-3081",
+    "businessId": "BUS-1009",
+    "businessContactId": null,
+    "name": "Evermore - Cyber Liability (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 32250,
+    "effectiveDate": "2026-12-21"
+  },
+  {
+    "id": "SUB-3082",
+    "businessId": "BUS-1027",
+    "businessContactId": "BCT-2227",
+    "name": "Iron Range - Cyber Liability (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 20500,
+    "effectiveDate": "2027-03-14"
+  },
+  {
+    "id": "SUB-3083",
+    "businessId": "BUS-1045",
+    "businessContactId": "BCT-2017",
+    "name": "Northside - Workers Compensation (Remarket)",
+    "status": "Declined",
+    "annualPremium": 47500,
+    "effectiveDate": "2026-06-26"
+  },
+  {
+    "id": "SUB-3084",
+    "businessId": "BUS-1001",
+    "businessContactId": "BCT-2069",
+    "name": "Gateway - Commercial Auto (New Business)",
+    "status": "Submitted",
+    "annualPremium": 0,
+    "effectiveDate": "2027-02-17"
+  },
+  {
+    "id": "SUB-3085",
+    "businessId": "BUS-1003",
+    "businessContactId": null,
+    "name": "Downtown - Commercial Property (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 72500,
+    "effectiveDate": "2027-01-17"
+  },
+  {
+    "id": "SUB-3086",
+    "businessId": "BUS-1046",
+    "businessContactId": "BCT-2243",
+    "name": "Crossroads - Commercial Auto (New Business)",
+    "status": "Bound",
+    "annualPremium": 41250,
+    "effectiveDate": "2025-12-30"
+  },
+  {
+    "id": "SUB-3087",
+    "businessId": "BUS-1031",
+    "businessContactId": null,
+    "name": "Elm Street - Commercial Property (Renewal)",
+    "status": "Declined",
+    "annualPremium": 22000,
+    "effectiveDate": "2025-09-20"
+  },
+  {
+    "id": "SUB-3088",
+    "businessId": "BUS-1008",
+    "businessContactId": "BCT-2121",
+    "name": "Union Hill - Umbrella (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": 3000,
+    "effectiveDate": "2027-02-28"
+  },
+  {
+    "id": "SUB-3089",
+    "businessId": "BUS-1053",
+    "businessContactId": "BCT-2055",
+    "name": "Lakeside - Cyber Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": 9250,
+    "effectiveDate": "2025-10-06"
+  },
+  {
+    "id": "SUB-3090",
+    "businessId": "BUS-1016",
+    "businessContactId": "BCT-2027",
+    "name": "Anchor Bay - Umbrella (New Business)",
+    "status": "Bound",
+    "annualPremium": 9250,
+    "effectiveDate": "2025-09-12"
+  },
+  {
+    "id": "SUB-3091",
+    "businessId": "BUS-1012",
+    "businessContactId": "BCT-2198",
+    "name": "Riverside - Commercial Auto (New Business)",
+    "status": "Submitted",
+    "annualPremium": 100750,
+    "effectiveDate": "2026-12-16"
+  },
+  {
+    "id": "SUB-3092",
+    "businessId": "BUS-1024",
+    "businessContactId": "BCT-2099",
+    "name": "Southgate - Commercial Auto (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 51000,
+    "effectiveDate": "2027-01-03"
+  },
+  {
+    "id": "SUB-3093",
+    "businessId": "BUS-1025",
+    "businessContactId": null,
+    "name": "Landmark - Commercial Auto (Remarket)",
+    "status": "Bound",
+    "annualPremium": 48250,
+    "effectiveDate": "2025-11-20"
+  },
+  {
+    "id": "SUB-3094",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2168",
+    "name": "Five Points - Commercial Auto (Renewal)",
+    "status": "Declined",
+    "annualPremium": 104250,
+    "effectiveDate": "2026-05-18"
+  },
+  {
+    "id": "SUB-3095",
+    "businessId": "BUS-1028",
+    "businessContactId": "BCT-2145",
+    "name": "Bridgeview - Commercial Property (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 22750,
+    "effectiveDate": "2027-03-02"
+  },
+  {
+    "id": "SUB-3096",
+    "businessId": "BUS-1007",
+    "businessContactId": "BCT-2137",
+    "name": "Tri-County - General Liability (Remarket)",
+    "status": "Bound",
+    "annualPremium": 8500,
+    "effectiveDate": "2026-04-28"
+  },
+  {
+    "id": "SUB-3097",
+    "businessId": "BUS-1030",
+    "businessContactId": "BCT-2261",
+    "name": "Parkway - Commercial Auto (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 108750,
+    "effectiveDate": "2027-06-26"
+  },
+  {
+    "id": "SUB-3098",
+    "businessId": "BUS-1023",
+    "businessContactId": "BCT-2216",
+    "name": "Uptown - Commercial Property (Remarket)",
+    "status": "Declined",
+    "annualPremium": 15500,
+    "effectiveDate": "2026-11-09"
+  },
+  {
+    "id": "SUB-3099",
+    "businessId": "BUS-1034",
+    "businessContactId": "BCT-2116",
+    "name": "Canyon - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 113500,
+    "effectiveDate": "02/21/2026"
+  },
+  {
+    "id": "SUB-3100",
+    "businessId": "BUS-1045",
+    "businessContactId": "BCT-2017",
+    "name": "Northside - Commercial Auto (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": "$74,750.00",
+    "effectiveDate": "2027-01-01"
+  },
+  {
+    "id": "SUB-3101",
+    "businessId": "BUS-1035",
+    "businessContactId": "BCT-2225",
+    "name": "Blue Ridge - Cyber Liability (New Business)",
+    "status": "IN UNDERWRITING",
+    "annualPremium": 12500,
+    "effectiveDate": "2027-03-06"
+  },
+  {
+    "id": "SUB-3102",
+    "businessId": "BUS-1054",
+    "businessContactId": "BCT-2143",
+    "name": "Twin City - Commercial Auto (New Business)",
+    "status": "Submitted",
+    "annualPremium": 103500,
+    "effectiveDate": "2026-12-13"
+  },
+  {
+    "id": "SUB-3103",
+    "businessId": "BUS-1012",
+    "businessContactId": "BCT-2102",
+    "name": "Riverside - Umbrella (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 8500,
+    "effectiveDate": "2027-01-01"
+  },
+  {
+    "id": "SUB-3104",
+    "businessId": "BUS-1036",
+    "businessContactId": null,
+    "name": "Big Sky - Workers Compensation (New Business)",
+    "status": "Bound",
+    "annualPremium": 34500,
+    "effectiveDate": "2025-08-02"
+  },
+  {
+    "id": "SUB-3105",
+    "businessId": "BUS-1040",
+    "businessContactId": "BCT-2238",
+    "name": "Oakdale - Commercial Property (New Business)",
+    "status": "Declined",
+    "annualPremium": 66500,
+    "effectiveDate": "2025-09-07"
+  },
+  {
+    "id": "SUB-3106",
+    "businessId": "BUS-1007",
+    "businessContactId": "BCT-2140",
+    "name": "Tri-County - Commercial Property (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 65500,
+    "effectiveDate": "2027-04-13"
+  },
+  {
+    "id": "SUB-3107",
+    "businessId": "BUS-1031",
+    "businessContactId": "BCT-2180",
+    "name": "Elm Street - Workers Compensation (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 106750,
+    "effectiveDate": "2026-12-04"
+  },
+  {
+    "id": "SUB-3108",
+    "businessId": "BUS-1042",
+    "businessContactId": "BCT-2224",
+    "name": "Goldleaf - Commercial Property (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 40000,
+    "effectiveDate": "2027-01-05"
+  },
+  {
+    "id": "SUB-3109",
+    "businessId": "BUS-1031",
+    "businessContactId": null,
+    "name": "Elm Street - Umbrella (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 13000,
+    "effectiveDate": "2027-03-26"
+  },
+  {
+    "id": "SUB-3110",
+    "businessId": "BUS-0042",
+    "businessContactId": "BCT-2167",
+    "name": "Cornerstone - Cyber Liability (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 37750,
+    "effectiveDate": "2027-01-01"
+  },
+  {
+    "id": "SUB-3111",
+    "businessId": "BUS-1049",
+    "businessContactId": "BCT-2029",
+    "name": "  ",
+    "status": "In Underwriting",
+    "annualPremium": 65000,
+    "effectiveDate": "2027-01-29"
+  },
+  {
+    "id": "SUB-3112",
+    "businessId": "BUS-1032",
+    "businessContactId": "BCT-2129",
+    "name": "Interstate - Workers Compensation (New Business)",
+    "status": "Declined",
+    "annualPremium": 105000,
+    "effectiveDate": "2025-09-19"
+  },
+  {
+    "id": "SUB-3113",
+    "businessId": "BUS-1052",
+    "businessContactId": null,
+    "name": "Junction - Cyber Liability (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 4000,
+    "effectiveDate": "2027-01-15"
+  },
+  {
+    "id": "SUB-3114",
+    "businessId": "BUS-1035",
+    "businessContactId": "BCT-2163",
+    "name": "Blue Ridge - Cyber Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": 31750,
+    "effectiveDate": "2026-05-18"
+  },
+  {
+    "id": "SUB-3115",
+    "businessId": "BUS-1099",
+    "businessContactId": "BCT-2035",
+    "name": "Knollwood - Cyber Liability (Renewal)",
+    "status": "Declined",
+    "annualPremium": 12000,
+    "effectiveDate": "2026-04-27"
+  },
+  {
+    "id": "SUB-3116",
+    "businessId": "BUS-1048",
+    "businessContactId": null,
+    "name": "Ironworks - Commercial Property (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 45000,
+    "effectiveDate": "2027-06-19"
+  },
+  {
+    "id": "SUB-3117",
+    "businessId": "BUS-1003",
+    "businessContactId": null,
+    "name": "Downtown - Workers Compensation (Renewal)",
+    "status": "Submitted",
+    "annualPremium": "$135,250.00",
+    "effectiveDate": "2026-12-10"
+  },
+  {
+    "id": "SUB-3118",
+    "businessId": "BUS-1024",
+    "businessContactId": null,
+    "name": "Southgate - Umbrella (Renewal)",
+    "status": "Declined",
+    "annualPremium": 13750,
+    "effectiveDate": "2026-09-11"
+  },
+  {
+    "id": "SUB-3119",
+    "businessId": "BUS-1012",
+    "businessContactId": null,
+    "name": "Riverside - Umbrella (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 34500,
+    "effectiveDate": "2027-06-11"
+  },
+  {
+    "id": "SUB-3120",
+    "businessId": "BUS-1023",
+    "businessContactId": "BCT-2216",
+    "name": "Uptown - General Liability (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 17250,
+    "effectiveDate": "2027-04-29"
+  },
+  {
+    "id": "SUB-3121",
+    "businessId": "BUS-1001",
+    "businessContactId": "BCT-2089",
+    "name": "Gateway - General Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": "46000",
+    "effectiveDate": "2025-07-10"
+  },
+  {
+    "id": "SUB-3122",
+    "businessId": "BUS-1057",
+    "businessContactId": "BCT-2174",
+    "name": "Silver Creek - General Liability (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 42500,
+    "effectiveDate": "2027-06-25"
+  },
+  {
+    "id": "SUB-3123",
+    "businessId": "BUS-1058",
+    "businessContactId": null,
+    "name": "Knollwood - General Liability (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": -37750,
+    "effectiveDate": "2027-06-25"
+  },
+  {
+    "id": "SUB-3124",
+    "businessId": "BUS-1023",
+    "businessContactId": null,
+    "name": "Uptown - General Liability (Remarket)",
+    "status": "Declined",
+    "annualPremium": 32250,
+    "effectiveDate": "2026-10-02"
+  },
+  {
+    "id": "SUB-3125",
+    "businessId": "BUS-1015",
+    "businessContactId": "BCT-2004",
+    "name": "Foothill - General Liability (New Business)",
+    "status": "Submitted",
+    "annualPremium": 24500,
+    "effectiveDate": "2026-12-23"
+  },
+  {
+    "id": "SUB-3126",
+    "businessId": "BUS-1060",
+    "businessContactId": "BCT-2151",
+    "name": "Old Town - Umbrella (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 16250,
+    "effectiveDate": "2027-03-21"
+  },
+  {
+    "id": "SUB-3127",
+    "businessId": "BUS-1035",
+    "businessContactId": "BCT-2163",
+    "name": "Blue Ridge - Commercial Auto (New Business)",
+    "status": "Submitted",
+    "annualPremium": 89500,
+    "effectiveDate": "2027-03-23"
+  },
+  {
+    "id": "SUB-3128",
+    "businessId": "BUS-1030",
+    "businessContactId": "BCT-2117",
+    "name": "Parkway - Cyber Liability (New Business)",
+    "status": "Submitted",
+    "annualPremium": 3250,
+    "effectiveDate": "2027-06-28"
+  },
+  {
+    "id": "SUB-3129",
+    "businessId": "BUS-1041",
+    "businessContactId": "BCT-2066",
+    "name": "Granite - Commercial Auto (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 9000,
+    "effectiveDate": "2027-01-07"
+  },
+  {
+    "id": "SUB-3130",
+    "businessId": "BUS-1047",
+    "businessContactId": "BCT-2112",
+    "name": "Fieldcrest - Commercial Property (New Business)",
+    "status": "Bound",
+    "annualPremium": 56500,
+    "effectiveDate": "2025-09-06"
+  },
+  {
+    "id": "SUB-3131",
+    "businessId": "BUS-1017",
+    "businessContactId": "BCT-2162",
+    "name": "Hometown - Cyber Liability (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 7750,
+    "effectiveDate": "2026-12-09"
+  },
+  {
+    "id": "SUB-3132",
+    "businessId": "BUS-1008",
+    "businessContactId": null,
+    "name": "Union Hill - Workers Compensation (New Business)",
+    "status": "Declined",
+    "annualPremium": 130000,
+    "effectiveDate": "2025-07-18"
+  },
+  {
+    "id": "SUB-3133",
+    "businessId": "BUS-1042",
+    "businessContactId": "BCT-2008",
+    "name": "Goldleaf - General Liability (Renewal)",
+    "status": "submitted ",
+    "annualPremium": 4750,
+    "effectiveDate": "2027-06-13"
+  },
+  {
+    "id": "SUB-3134",
+    "businessId": "BUS-1001",
+    "businessContactId": "BCT-2188",
+    "name": "Gateway - Umbrella (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": 32000,
+    "effectiveDate": "2026-12-12"
+  },
+  {
+    "id": "SUB-3135",
+    "businessId": "BUS-1054",
+    "businessContactId": "BCT-2119",
+    "name": "Twin City - Workers Compensation (New Business)",
+    "status": "Submitted",
+    "annualPremium": 73750,
+    "effectiveDate": "2027-05-29"
+  },
+  {
+    "id": "SUB-3136",
+    "businessId": "BUS-1018",
+    "businessContactId": null,
+    "name": "Yorktown - Commercial Property (New Business)",
+    "status": "Submitted",
+    "annualPremium": 50500,
+    "effectiveDate": "2027-05-15"
+  },
+  {
+    "id": "SUB-3137",
+    "businessId": "BUS-1006",
+    "businessContactId": "BCT-2260",
+    "name": "Hearthside - Commercial Property (New Business)",
+    "status": "Declined",
+    "annualPremium": 84750,
+    "effectiveDate": "2026-07-12"
+  },
+  {
+    "id": "SUB-3138",
+    "businessId": "BUS-1039",
+    "businessContactId": "BCT-2014",
+    "name": "Ash Hollow - Workers Compensation (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": "$18,500.00",
+    "effectiveDate": "2027-06-12"
+  },
+  {
+    "id": "SUB-3139",
+    "businessId": "BUS-1008",
+    "businessContactId": "BCT-2209",
+    "name": "Union Hill - General Liability (Renewal)",
+    "status": "Bound",
+    "annualPremium": 27250,
+    "effectiveDate": "2026-06-05"
+  },
+  {
+    "id": "SUB-3140",
+    "businessId": "BUS-1007",
+    "businessContactId": "BCT-2114",
+    "name": "Tri-County - Commercial Property (Remarket)",
+    "status": "Declined",
+    "annualPremium": 20500,
+    "effectiveDate": "2026-05-04"
+  },
+  {
+    "id": "SUB-3141",
+    "businessId": "BUS-1043",
+    "businessContactId": "BCT-2230",
+    "name": "Newmarket - Workers Compensation (Renewal)",
+    "status": "Declined",
+    "annualPremium": 39500,
+    "effectiveDate": "2025-10-23"
+  },
+  {
+    "id": "SUB-3142",
+    "businessId": "BUS-1027",
+    "businessContactId": "BCT-2127",
+    "name": "Iron Range - Commercial Property (Remarket)",
+    "status": "Bound",
+    "annualPremium": 36000,
+    "effectiveDate": "12/01/2025"
+  },
+  {
+    "id": "SUB-3143",
+    "businessId": "BUS-1041",
+    "businessContactId": "BCT-2090",
+    "name": "Granite - Umbrella (New Business)",
+    "status": "Bound",
+    "annualPremium": 23250,
+    "effectiveDate": "2026-02-14"
+  },
+  {
+    "id": "SUB-3144",
+    "businessId": "BUS-1048",
+    "businessContactId": "BCT-2036",
+    "name": "Ironworks - Umbrella (Renewal)",
+    "status": "In Underwriting",
+    "annualPremium": 13750,
+    "effectiveDate": "2027-03-11"
+  },
+  {
+    "id": "SUB-3145",
+    "businessId": "BUS-1052",
+    "businessContactId": "BCT-2122",
+    "name": "Junction - Commercial Property (Renewal)",
+    "status": "Declined",
+    "annualPremium": 54250,
+    "effectiveDate": "2026-09-05"
+  },
+  {
+    "id": "SUB-3146",
+    "businessId": "BUS-1009",
+    "businessContactId": "BCT-2131",
+    "name": "Evermore - Workers Compensation (New Business)",
+    "status": "Quote-Issued",
+    "annualPremium": 46750,
+    "effectiveDate": "2027-02-24"
+  },
+  {
+    "id": "SUB-3147",
+    "businessId": "BUS-1021",
+    "businessContactId": "BCT-2167",
+    "name": "Cornerstone - Umbrella (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 14750,
+    "effectiveDate": "2026-12-24"
+  },
+  {
+    "id": "SUB-3148",
+    "businessId": "BUS-1053",
+    "businessContactId": null,
+    "name": "Lakeside - Workers Compensation (Remarket)",
+    "status": "Declined",
+    "annualPremium": 88750,
+    "effectiveDate": "2025-12-03"
+  },
+  {
+    "id": "SUB-3149",
+    "businessId": "BUS-1043",
+    "businessContactId": "BCT-2176",
+    "name": "Newmarket - Cyber Liability (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 18500,
+    "effectiveDate": "2027-04-24"
+  },
+  {
+    "id": "SUB-3150",
+    "businessId": "BUS-1039",
+    "businessContactId": "BCT-2043",
+    "name": "Ash Hollow - Commercial Property (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 41750,
+    "effectiveDate": "2026-12-14"
+  },
+  {
+    "id": "SUB-3151",
+    "businessId": "BUS-1034",
+    "businessContactId": null,
+    "name": "Canyon - Workers Compensation (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 134250,
+    "effectiveDate": "2027-03-25"
+  },
+  {
+    "id": "SUB-3152",
+    "businessId": "BUS-1052",
+    "businessContactId": null,
+    "name": "Junction - Commercial Property (Renewal)",
+    "status": "Bound",
+    "annualPremium": 32250,
+    "effectiveDate": "2026-08-18"
+  },
+  {
+    "id": "SUB-3153",
+    "businessId": "BUS-1040",
+    "businessContactId": "BCT-2196",
+    "name": "Oakdale - Workers Compensation (Renewal)",
+    "status": "In Underwriting",
+    "annualPremium": -111250,
+    "effectiveDate": "2027-01-23"
+  },
+  {
+    "id": "SUB-3154",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2118",
+    "name": "Dockside - Commercial Auto (Renewal)",
+    "status": "In Underwriting",
+    "annualPremium": 115500,
+    "effectiveDate": "2027-02-08"
+  },
+  {
+    "id": "SUB-3155",
+    "businessId": "BUS-1036",
+    "businessContactId": "BCT-2082",
+    "name": "Big Sky - Commercial Property (Renewal)",
+    "status": "Bound",
+    "annualPremium": 47000,
+    "effectiveDate": "12/13/2025"
+  },
+  {
+    "id": "SUB-3156",
+    "businessId": "BUS-1048",
+    "businessContactId": "BCT-2206",
+    "name": "Ironworks - General Liability (New Business)",
+    "status": "In-Underwriting",
+    "annualPremium": 11250,
+    "effectiveDate": "2027-02-07"
+  },
+  {
+    "id": "SUB-3157",
+    "businessId": "BUS-1044",
+    "businessContactId": "BCT-2049",
+    "name": "Jefferson - Commercial Property (New Business)",
+    "status": "Bound",
+    "annualPremium": null,
+    "effectiveDate": "2025-12-06"
+  },
+  {
+    "id": "SUB-3158",
+    "businessId": "BUS-1051",
+    "businessContactId": null,
+    "name": "Valley - Umbrella (New Business)",
+    "status": "Bound",
+    "annualPremium": 21000,
+    "effectiveDate": "2025-10-14"
+  },
+  {
+    "id": "SUB-3159",
+    "businessId": "BUS-1007",
+    "businessContactId": "BCT-2067",
+    "name": "Tri-County - General Liability (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 50500,
+    "effectiveDate": "2027-06-23"
+  },
+  {
+    "id": "SUB-3160",
+    "businessId": "BUS-1045",
+    "businessContactId": null,
+    "name": "Northside - General Liability (Remarket)",
+    "status": "Bound",
+    "annualPremium": 12250,
+    "effectiveDate": "2026-11-18"
+  },
+  {
+    "id": "SUB-3161",
+    "businessId": "BUS-1025",
+    "businessContactId": "BCT-2187",
+    "name": "Landmark - Commercial Auto (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 94250,
+    "effectiveDate": "2027-03-09"
+  },
+  {
+    "id": "SUB-3162",
+    "businessId": "BUS-1062",
+    "businessContactId": "BCT-2160",
+    "name": "Hometown - Workers Compensation (Renewal)",
+    "status": "Bound",
+    "annualPremium": 105750,
+    "effectiveDate": "2025-08-22"
+  },
+  {
+    "id": "SUB-3163",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2100",
+    "name": "Dockside - General Liability (New Business)",
+    "status": "Quote Issued",
+    "annualPremium": 52000,
+    "effectiveDate": "2026-12-25"
+  },
+  {
+    "id": "SUB-3164",
+    "businessId": "BUS-1039",
+    "businessContactId": null,
+    "name": "Ash Hollow - Commercial Property (Renewal)",
+    "status": "Negotiating",
+    "effectiveDate": "2026-12-05"
+  },
+  {
+    "id": "SUB-3165",
+    "businessId": "BUS-1004",
+    "businessContactId": "BCT-2001",
+    "name": "Lamplight - Commercial Property (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 80500,
+    "effectiveDate": "2027-02-05"
+  },
+  {
+    "id": "SUB-3166",
+    "businessId": "BUS-1055",
+    "businessContactId": "BCT-2258",
+    "name": "Five Points - Workers Compensation (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 117000,
+    "effectiveDate": "2027-06-03"
+  },
+  {
+    "id": "SUB-3167",
+    "businessId": "BUS-1062",
+    "businessContactId": null,
+    "name": "Hometown - Cyber Liability (Remarket)",
+    "status": "Submitted",
+    "annualPremium": 21500,
+    "effectiveDate": "2027-01-17"
+  },
+  {
+    "id": "SUB-3168",
+    "businessId": "BUS-1009",
+    "businessContactId": null,
+    "name": "Evermore - Commercial Auto (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 80500,
+    "effectiveDate": "2027-04-07"
+  },
+  {
+    "id": "SUB-3169",
+    "businessId": "BUS-1051",
+    "businessContactId": "BCT-2094",
+    "name": "Valley - General Liability (New Business)",
+    "status": "quote issued",
+    "annualPremium": 49750,
+    "effectiveDate": "2027-03-04"
+  },
+  {
+    "id": "SUB-3170",
+    "businessId": "BUS-1052",
+    "businessContactId": "BCT-2016",
+    "name": "Junction - Cyber Liability (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 37000,
+    "effectiveDate": "2027-01-04"
+  },
+  {
+    "id": "SUB-3171",
+    "businessId": "BUS-1036",
+    "businessContactId": null,
+    "name": "Big Sky - Commercial Auto (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 62500,
+    "effectiveDate": "2027-01-30"
+  },
+  {
+    "id": "SUB-3172",
+    "businessId": "BUS-1010",
+    "businessContactId": "BCT-2048",
+    "name": "Eastside - Workers Compensation (New Business)",
+    "status": "Bound",
+    "annualPremium": 101250,
+    "effectiveDate": "2025-12-23"
+  },
+  {
+    "id": "SUB-3173",
+    "businessId": "BUS-1063",
+    "businessContactId": "BCT-2175",
+    "name": "Kingfield - Workers Compensation (New Business)",
+    "status": "Declined",
+    "annualPremium": 123000,
+    "effectiveDate": "2026-05-11"
+  },
+  {
+    "id": "SUB-3174",
+    "businessId": "BUS-1063",
+    "businessContactId": "BCT-2075",
+    "name": "Kingfield - Commercial Property (Renewal)",
+    "status": "Declined",
+    "annualPremium": 35500,
+    "effectiveDate": "2026-02-20"
+  },
+  {
+    "id": "SUB-3175",
+    "businessId": "BUS-1046",
+    "businessContactId": "BCT-2243",
+    "name": "Crossroads - General Liability (New Business)",
+    "status": "Bound",
+    "annualPremium": 48250,
+    "effectiveDate": "2026-05-28"
+  },
+  {
+    "id": "SUB-3176",
+    "businessId": "BUS-1012",
+    "businessContactId": "BCT-2023",
+    "name": "Riverside - Workers Compensation (Renewal)",
+    "status": "Declined",
+    "annualPremium": 100000,
+    "effectiveDate": "2026-08-28"
+  },
+  {
+    "id": "SUB-3177",
+    "businessId": "BUS-1064",
+    "businessContactId": "BCT-2219",
+    "name": "Lamplight - Cyber Liability (Remarket)",
+    "status": "Bound",
+    "annualPremium": 23000,
+    "effectiveDate": "2026-07-19"
+  },
+  {
+    "id": "SUB-3178",
+    "businessId": "BUS-1008",
+    "businessContactId": "BCT-2062",
+    "name": "Union Hill - General Liability (Renewal)",
+    "status": "Bound",
+    "annualPremium": 32000,
+    "effectiveDate": "2026-11-08"
+  },
+  {
+    "id": "SUB-3179",
+    "businessId": "BUS-1040",
+    "businessContactId": "BCT-2019",
+    "name": "Oakdale - Cyber Liability (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 24000,
+    "effectiveDate": "2027-06-02"
+  },
+  {
+    "id": "SUB-3180",
+    "businessId": "BUS-1060",
+    "businessContactId": "BCT-2012",
+    "name": "Old Town - General Liability (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 45000,
+    "effectiveDate": "2027-05-21"
+  },
+  {
+    "id": "SUB-3181",
+    "businessId": "BUS-1050",
+    "businessContactId": null,
+    "name": "Millpond - Commercial Auto (New Business)",
+    "status": "Declined",
+    "annualPremium": 39000,
+    "effectiveDate": "2026-02-06"
+  },
+  {
+    "id": "SUB-3182",
+    "businessId": "BUS-1042",
+    "businessContactId": "BCT-2031",
+    "name": "Goldleaf - Umbrella (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 15000,
+    "effectiveDate": "2027-05-24T00:00:00.000Z"
+  },
+  {
+    "id": "SUB-3183",
+    "businessId": "BUS-1058",
+    "businessContactId": "BCT-2229",
+    "name": "Knollwood - Umbrella (Renewal)",
+    "status": "Bound",
+    "annualPremium": 16500,
+    "effectiveDate": "2025-09-27"
+  },
+  {
+    "id": "SUB-3184",
+    "businessId": "BUS-1050",
+    "businessContactId": null,
+    "name": "Millpond - Workers Compensation (New Business)",
+    "status": "negotiating",
+    "annualPremium": 94250,
+    "effectiveDate": "2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "SUB-3185",
+    "businessId": "BUS-1052",
+    "businessContactId": "BCT-2122",
+    "name": "Junction - Commercial Property (Renewal)",
+    "status": "in_underwriting",
+    "annualPremium": 54250,
+    "effectiveDate": "2027-01-20"
+  },
+  {
+    "id": "SUB-3186",
+    "businessId": "BUS-1077",
+    "businessContactId": "BCT-2125",
+    "name": "Elm Street - Cyber Liability (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 10000,
+    "effectiveDate": "2026-12-24"
+  },
+  {
+    "id": "SUB-3187",
+    "businessId": "BUS-1006",
+    "businessContactId": "BCT-2165",
+    "name": "Hearthside - Workers Compensation (New Business)",
+    "status": "Bound",
+    "annualPremium": 10750,
+    "effectiveDate": "2026-05-26"
+  },
+  {
+    "id": "SUB-3188",
+    "businessId": "BUS-1039",
+    "businessContactId": null,
+    "name": "Ash Hollow - General Liability (Renewal)",
+    "status": "Negotiating",
+    "annualPremium": 39500,
+    "effectiveDate": "2026-12-04"
+  },
+  {
+    "id": "SUB-3189",
+    "businessId": "BUS-1019",
+    "businessContactId": "BCT-2223",
+    "name": "Village - Umbrella (Renewal)",
+    "status": "Declined",
+    "annualPremium": 18250,
+    "effectiveDate": "2025-07-23"
+  },
+  {
+    "id": "SUB-3190",
+    "businessId": "BUS-1025",
+    "businessContactId": "BCT-2234",
+    "name": "Landmark - Cyber Liability (Renewal)",
+    "status": "Bound",
+    "annualPremium": 15500,
+    "effectiveDate": "2026-09-26"
+  },
+  {
+    "id": "SUB-3191",
+    "businessId": "BUS-1026",
+    "businessContactId": "BCT-2250",
+    "name": "Dockside - Cyber Liability (Renewal)",
+    "status": "Bound",
+    "annualPremium": 21750
+  },
+  {
+    "id": "SUB-3192",
+    "businessId": "BUS-1043",
+    "businessContactId": "BCT-2107",
+    "name": "Newmarket - Umbrella (Renewal)",
+    "status": "Submitted",
+    "annualPremium": 31750,
+    "effectiveDate": "05/18/2027"
+  },
+  {
+    "id": "SUB-3193",
+    "businessId": "BUS-1048",
+    "businessContactId": "BCT-2077",
+    "name": "Ironworks - Workers Compensation (Renewal)",
+    "status": "Bound",
+    "annualPremium": 97750,
+    "effectiveDate": "2025-10-10"
+  },
+  {
+    "id": "SUB-3194",
+    "businessId": "BUS-1060",
+    "businessContactId": "BCT-2228",
+    "name": "Old Town - Umbrella (New Business)",
+    "status": "Declined",
+    "annualPremium": 21250,
+    "effectiveDate": "2026-05-23"
+  },
+  {
+    "id": "SUB-3195",
+    "businessId": "BUS-1009",
+    "businessContactId": "BCT-2057",
+    "name": "Evermore - Umbrella (Renewal)",
+    "status": "Quote Issued",
+    "annualPremium": 27500,
+    "effectiveDate": "2027-01-04"
+  },
+  {
+    "id": "SUB-3196",
+    "businessId": "BUS-1039",
+    "businessContactId": "BCT-2043",
+    "name": "Ash Hollow - Cyber Liability (Remarket)",
+    "status": "Quote Issued",
+    "annualPremium": 34000,
+    "effectiveDate": "2026-12-31"
+  },
+  {
+    "id": "SUB-3197",
+    "businessId": "BUS-1061",
+    "businessContactId": "BCT-2085",
+    "name": "Big Sky - Workers Compensation (Remarket)",
+    "status": "Negotiating",
+    "annualPremium": 124000,
+    "effectiveDate": "2027-02-18"
+  },
+  {
+    "id": "SUB-3198",
+    "businessId": "BUS-1001",
+    "businessContactId": "BCT-2089",
+    "name": "Gateway - Workers Compensation (Remarket)",
+    "status": "In Underwriting",
+    "annualPremium": 48000,
+    "effectiveDate": "2027-05-31"
+  },
+  {
+    "id": "SUB-3199",
+    "businessId": "BUS-1033",
+    "businessContactId": null,
+    "name": "Main Street - Commercial Auto (New Business) ",
+    "status": "bound",
+    "annualPremium": 90000,
+    "effectiveDate": "2026-02-26"
+  },
+  {
+    "id": "SUB-3200",
+    "businessId": "BUS-1042",
+    "businessContactId": null,
+    "name": "Goldleaf - Umbrella (Renewal)",
+    "status": "Declined",
+    "annualPremium": 15250,
+    "effectiveDate": "2025-11-02"
+  },
+  {
+    "id": "SUB-3201",
+    "businessId": "BUS-1015",
+    "businessContactId": "BCT-2002",
+    "name": "Foothill - Umbrella (Renewal)",
+    "status": "Bound",
+    "annualPremium": 2500,
+    "effectiveDate": "2026-07-11"
+  },
+  {
+    "id": "SUB-3202",
+    "businessId": "BUS-1002",
+    "businessContactId": null,
+    "name": "Dunes - Umbrella (New Business)",
+    "status": "In Underwriting",
+    "annualPremium": 23250,
+    "effectiveDate": "2027-02-18"
+  },
+  {
+    "id": "SUB-3203",
+    "businessId": "BUS-1024",
+    "businessContactId": "BCT-2068",
+    "name": "Southgate - Commercial Property (New Business)",
+    "status": "Negotiating",
+    "annualPremium": 70000,
+    "effectiveDate": "2027-06-11"
+  }
+]

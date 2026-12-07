@@ -1,0 +1,1746 @@
+[
+  {
+    "id": "MTR-3001",
+    "clientId": "CLI-1064",
+    "clientContactId": "CCT-2127",
+    "name": "Obsidian - Commercial Lease Dispute (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 66000,
+    "targetCloseDate": "2026-12-16"
+  },
+  {
+    "id": "MTR-3002",
+    "clientId": "CLI-1053",
+    "clientContactId": "CCT-2105",
+    "name": "Keel - Employment Claim (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 74500,
+    "targetCloseDate": "2027-03-13"
+  },
+  {
+    "id": "MTR-3003",
+    "clientId": "CLI-1051",
+    "clientContactId": "CCT-2091",
+    "name": "Falconer - Regulatory Investigation (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 78000,
+    "targetCloseDate": "2027-05-05"
+  },
+  {
+    "id": "MTR-3004",
+    "clientId": "CLI-1052",
+    "clientContactId": "CCT-2012",
+    "name": "Bastion - Acquisition Due Diligence (Litigation)",
+    "status": "Declined",
+    "feesBilled": 122250,
+    "targetCloseDate": "2026-03-28"
+  },
+  {
+    "id": "MTR-3005",
+    "clientId": "CLI-1053",
+    "clientContactId": "CCT-2217",
+    "name": "Keel - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 10250,
+    "targetCloseDate": "2027-04-04"
+  },
+  {
+    "id": "MTR-3006",
+    "clientId": "CLI-1045",
+    "clientContactId": null,
+    "name": "Marbury - Commercial Lease Dispute (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 98250,
+    "targetCloseDate": "2026-02-25"
+  },
+  {
+    "id": "MTR-3007",
+    "clientId": "CLI-1040",
+    "clientContactId": "CCT-2206",
+    "name": "Sentry Hill - Employment Claim (Litigation)",
+    "status": "Intake",
+    "feesBilled": 35000,
+    "targetCloseDate": "2027-03-25"
+  },
+  {
+    "id": "MTR-3008",
+    "clientId": "CLI-1032",
+    "clientContactId": "CCT-2170",
+    "name": "Draycott - Acquisition Due Diligence (Litigation)",
+    "status": "Intake",
+    "feesBilled": 0,
+    "targetCloseDate": "03/28/2027"
+  },
+  {
+    "id": "MTR-3009",
+    "clientId": "CLI-1048",
+    "clientContactId": "CCT-2048",
+    "name": "Jessamy - Employment Claim (Litigation)",
+    "status": "Retainer Sent",
+    "feesBilled": "34750",
+    "targetCloseDate": "2027-03-01"
+  },
+  {
+    "id": "MTR-3010",
+    "clientId": "CLI-1034",
+    "clientContactId": null,
+    "name": "Talisman - Regulatory Investigation (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 175000,
+    "targetCloseDate": "2025-12-15"
+  },
+  {
+    "id": "MTR-3011",
+    "clientId": "CLI-1004",
+    "clientContactId": "CCT-2077",
+    "name": "Warden - Regulatory Investigation (Advisory)",
+    "status": " Concluded",
+    "feesBilled": 125500,
+    "targetCloseDate": "2026-10-26"
+  },
+  {
+    "id": "MTR-3012",
+    "clientId": "CLI-1012",
+    "clientContactId": "CCT-2160",
+    "name": "Yeoman - Regulatory Investigation (Advisory)",
+    "status": "Intake",
+    "feesBilled": 82500,
+    "targetCloseDate": "2027-03-13"
+  },
+  {
+    "id": "MTR-3013",
+    "clientId": "CLI-1042",
+    "clientContactId": "CCT-2011",
+    "name": "Fieldstone - Commercial Lease Dispute (Advisory)",
+    "status": "Intake",
+    "feesBilled": 32000,
+    "targetCloseDate": "2027-01-26"
+  },
+  {
+    "id": "MTR-3014",
+    "clientId": "CLI-1010",
+    "clientContactId": "CCT-2275",
+    "name": "Zenon - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 48500,
+    "targetCloseDate": "2026-05-16"
+  },
+  {
+    "id": "MTR-3015",
+    "clientId": "CLI-1028",
+    "clientContactId": "CCT-2113",
+    "name": "Vantage Rock - Contract Review (Advisory)",
+    "status": "Active",
+    "feesBilled": 13250,
+    "targetCloseDate": "2027-01-30"
+  },
+  {
+    "id": "MTR-3016",
+    "clientId": "CLI-1026",
+    "clientContactId": "CCT-2006",
+    "name": "Bellhaven - Regulatory Investigation (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 138250,
+    "targetCloseDate": "2027-01-10"
+  },
+  {
+    "id": "MTR-3017",
+    "clientId": "CLI-1029",
+    "clientContactId": null,
+    "name": "Invergold - Commercial Lease Dispute (Litigation)",
+    "status": "Intake",
+    "feesBilled": 49250,
+    "targetCloseDate": "2027-02-21T00:00:00.000Z"
+  },
+  {
+    "id": "MTR-3018",
+    "clientId": "CLI-1031",
+    "clientContactId": null,
+    "name": "Oakbridge - Employment Claim (Transactional)",
+    "status": "Active",
+    "feesBilled": 85500,
+    "targetCloseDate": "2027-06-02"
+  },
+  {
+    "id": "MTR-3019",
+    "clientId": "CLI-1063",
+    "clientContactId": "CCT-2242",
+    "name": "Parapet - Regulatory Investigation (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 171750,
+    "targetCloseDate": "2026-05-01"
+  },
+  {
+    "id": "MTR-3020",
+    "clientId": "CLI-1044",
+    "clientContactId": "CCT-2050",
+    "name": "Cloister - Trademark Registration (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": "$6,000.00",
+    "targetCloseDate": "2027-06-19"
+  },
+  {
+    "id": "MTR-3021",
+    "clientId": "CLI-1015",
+    "clientContactId": null,
+    "name": "Ardent - Commercial Lease Dispute (Transactional)",
+    "status": "CONFLICT CHECK",
+    "feesBilled": 118500,
+    "targetCloseDate": "2027-01-01"
+  },
+  {
+    "id": "MTR-3022",
+    "clientId": "CLI-1009",
+    "clientContactId": "CCT-2194",
+    "name": "Dunstan - Commercial Lease Dispute (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 100000,
+    "targetCloseDate": "2026-06-27"
+  },
+  {
+    "id": "MTR-3023",
+    "clientId": "CLI-1025",
+    "clientContactId": "CCT-2117",
+    "name": "Ravelin - Contract Review (Transactional)",
+    "status": "Declined",
+    "feesBilled": 3250,
+    "targetCloseDate": "2025-10-28"
+  },
+  {
+    "id": "MTR-3024",
+    "clientId": "CLI-1047",
+    "clientContactId": "CCT-2257",
+    "name": "Gatehouse - Employment Claim (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 41500,
+    "targetCloseDate": "2026-08-06"
+  },
+  {
+    "id": "MTR-3025",
+    "clientId": "CLI-1030",
+    "clientContactId": "CCT-2278",
+    "name": "Kingsbridge - Contract Review (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 20500,
+    "targetCloseDate": "2027-06-14"
+  },
+  {
+    "id": "MTR-3026",
+    "clientId": "CLI-1050",
+    "clientContactId": "CCT-2241",
+    "name": "Quarterline - Contract Review (Advisory)",
+    "status": "concluded",
+    "feesBilled": 15250,
+    "targetCloseDate": "2025-10-26"
+  },
+  {
+    "id": "MTR-3027",
+    "clientId": "CLI-1009",
+    "clientContactId": "CCT-2228",
+    "name": "Dunstan - Commercial Lease Dispute (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 33250,
+    "targetCloseDate": "2027-06-21"
+  },
+  {
+    "id": "MTR-3028",
+    "clientId": "CLI-1005",
+    "clientContactId": "CCT-2071",
+    "name": "Sandringham - Commercial Lease Dispute (Advisory)",
+    "status": "Declined",
+    "feesBilled": 71000,
+    "targetCloseDate": "2026-11-18"
+  },
+  {
+    "id": "MTR-3029",
+    "clientId": "CLI-1056",
+    "clientContactId": null,
+    "name": "Jarrow - Regulatory Investigation (Litigation)",
+    "status": "Declined",
+    "feesBilled": 56250,
+    "targetCloseDate": "2025-07-21"
+  },
+  {
+    "id": "MTR-3030",
+    "clientId": "CLI-1009",
+    "clientContactId": "CCT-2194",
+    "name": "Dunstan - Regulatory Investigation (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 54750,
+    "targetCloseDate": "2026-04-11"
+  },
+  {
+    "id": "MTR-3031",
+    "clientId": "CLI-1024",
+    "clientContactId": "CCT-2999",
+    "name": "Easterly - Contract Review (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 13000,
+    "targetCloseDate": "2026-12-17"
+  },
+  {
+    "id": "MTR-3032",
+    "clientId": "CLI-1056",
+    "clientContactId": null,
+    "name": "Jarrow - Acquisition Due Diligence (Transactional)",
+    "status": "Intake",
+    "feesBilled": null,
+    "targetCloseDate": "2027-04-10"
+  },
+  {
+    "id": "MTR-3033",
+    "clientId": "CLI-1031",
+    "clientContactId": "CCT-2136",
+    "name": "Oakbridge - Commercial Lease Dispute (Advisory)",
+    "status": "Concluded",
+    "feesBilled": "76000",
+    "targetCloseDate": "2026-08-24"
+  },
+  {
+    "id": "MTR-3034",
+    "clientId": "CLI-1012",
+    "clientContactId": "CCT-2084",
+    "name": "Yeoman - Commercial Lease Dispute (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 43250,
+    "targetCloseDate": "2026-06-13"
+  },
+  {
+    "id": "MTR-3035",
+    "clientId": "CLI-1048",
+    "clientContactId": "CCT-2083",
+    "name": "Jessamy - Acquisition Due Diligence (Litigation)",
+    "status": "Concluded",
+    "feesBilled": -157750,
+    "targetCloseDate": "2025-10-11"
+  },
+  {
+    "id": "MTR-3036",
+    "clientId": "CLI-1054",
+    "clientContactId": null,
+    "name": "Longbow - Employment Claim (Advisory)",
+    "status": "Declined",
+    "feesBilled": 80750,
+    "targetCloseDate": "2025-09-01"
+  },
+  {
+    "id": "MTR-3037",
+    "clientId": "CLI-1056",
+    "clientContactId": null,
+    "name": "Jarrow - Trademark Registration (Advisory)",
+    "status": "Intake",
+    "feesBilled": 4750,
+    "targetCloseDate": "2027-04-13"
+  },
+  {
+    "id": "MTR-3038",
+    "clientId": "CLI-1019",
+    "clientContactId": null,
+    "name": "Portcullis - Employment Claim (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 55750,
+    "targetCloseDate": "2027-01-21"
+  },
+  {
+    "id": "MTR-3039",
+    "clientId": "CLI-1006",
+    "clientContactId": "CCT-2142",
+    "name": "Uplands - Employment Claim (Advisory)",
+    "status": "Declined",
+    "feesBilled": 10750,
+    "targetCloseDate": "2026-10-31"
+  },
+  {
+    "id": "MTR-3040",
+    "clientId": "CLI-1008",
+    "clientContactId": "CCT-2249",
+    "name": "Embry - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 9750,
+    "targetCloseDate": "2027-01-26"
+  },
+  {
+    "id": "MTR-3041",
+    "clientId": "CLI-1015",
+    "clientContactId": "CCT-2060",
+    "name": "Ardent - Regulatory Investigation (Transactional)",
+    "status": "Declined",
+    "feesBilled": 78500,
+    "targetCloseDate": "2026-11-09"
+  },
+  {
+    "id": "MTR-3042",
+    "clientId": "CLI-1061",
+    "clientContactId": "CCT-2223",
+    "name": "Crestmark - Regulatory Investigation (Advisory)",
+    "status": "Active",
+    "feesBilled": 87000,
+    "targetCloseDate": "2027-01-22"
+  },
+  {
+    "id": "MTR-3043",
+    "clientId": "CLI-1039",
+    "clientContactId": "CCT-2031",
+    "name": "Umbra - Commercial Lease Dispute (Litigation)",
+    "status": "Retainer Sent",
+    "feesBilled": 111500,
+    "targetCloseDate": "2026-12-06"
+  },
+  {
+    "id": "MTR-3044",
+    "clientId": "CLI-1042",
+    "clientContactId": null,
+    "name": "Fieldstone - Regulatory Investigation (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 179500,
+    "targetCloseDate": "2027-02-24"
+  },
+  {
+    "id": "MTR-3045",
+    "clientId": "CLI-1041",
+    "clientContactId": "CCT-2204",
+    "name": "Lodestar - Trademark Registration (Advisory)",
+    "status": "Intake",
+    "feesBilled": 10500,
+    "targetCloseDate": "2027-04-15"
+  },
+  {
+    "id": "MTR-3046",
+    "clientId": "CLI-1013",
+    "clientContactId": "CCT-2192",
+    "name": "Anchorstone - Commercial Lease Dispute (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 101250,
+    "targetCloseDate": "2026-06-25"
+  },
+  {
+    "id": "MTR-3047",
+    "clientId": "CLI-1006",
+    "clientContactId": "CCT-2229",
+    "name": "Uplands - Regulatory Investigation (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 100000,
+    "targetCloseDate": "2027-04-01"
+  },
+  {
+    "id": "MTR-3048",
+    "clientId": "CLI-1061",
+    "clientContactId": "CCT-2158",
+    "name": "Crestmark - Acquisition Due Diligence (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 136250,
+    "targetCloseDate": "2027-02-01"
+  },
+  {
+    "id": "MTR-3049",
+    "clientId": "CLI-1058",
+    "clientContactId": "CCT-2151",
+    "name": "Eldridge - Employment Claim (Litigation)",
+    "status": "Declined",
+    "feesBilled": 31500,
+    "targetCloseDate": "2026-01-02"
+  },
+  {
+    "id": "MTR-3050",
+    "clientId": "CLI-1039",
+    "clientContactId": null,
+    "name": "Umbra - Trademark Registration (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 12500,
+    "targetCloseDate": "2026-07-16"
+  },
+  {
+    "id": "MTR-3051",
+    "clientId": "CLI-1057",
+    "clientContactId": "CCT-2078",
+    "name": "Garrison - Trademark Registration (Advisory)",
+    "status": "Declined",
+    "feesBilled": 4000,
+    "targetCloseDate": "2025-11-02"
+  },
+  {
+    "id": "MTR-3052",
+    "clientId": "CLI-1059",
+    "clientContactId": "CCT-2207",
+    "name": "Dorset - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 11750,
+    "targetCloseDate": "2025-08-23"
+  },
+  {
+    "id": "MTR-3053",
+    "clientId": "CLI-1032",
+    "clientContactId": "CCT-2243",
+    "name": "Draycott - Commercial Lease Dispute (Advisory)",
+    "status": "Active",
+    "feesBilled": 100750,
+    "targetCloseDate": "2027-01-20"
+  },
+  {
+    "id": "MTR-3054",
+    "clientId": "CLI-1047",
+    "clientContactId": "CCT-2257",
+    "name": "Gatehouse - Regulatory Investigation (Advisory)",
+    "status": "Active",
+    "feesBilled": 135250,
+    "targetCloseDate": "2027-01-23"
+  },
+  {
+    "id": "MTR-3055",
+    "clientId": "CLI-1058",
+    "clientContactId": "CCT-2179",
+    "name": "Eldridge - Commercial Lease Dispute (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 100250,
+    "targetCloseDate": "03/17/2027"
+  },
+  {
+    "id": "MTR-3056",
+    "clientId": "CLI-1037",
+    "clientContactId": "CCT-2189",
+    "name": "Highgate - Commercial Lease Dispute (Advisory)",
+    "status": "Intake",
+    "feesBilled": 55250,
+    "targetCloseDate": "2026-12-05"
+  },
+  {
+    "id": "MTR-3057",
+    "clientId": "CLI-1016",
+    "clientContactId": "CCT-2090",
+    "name": "Juniper Hall - Employment Claim (Litigation)",
+    "status": "Retainer Sent",
+    "feesBilled": 47250,
+    "targetCloseDate": "01/24/2027"
+  },
+  {
+    "id": "MTR-3058",
+    "clientId": "CLI-1033",
+    "clientContactId": "CCT-2111",
+    "name": "Westgate - Contract Review (Advisory)",
+    "status": "INTAKE",
+    "feesBilled": 14750,
+    "targetCloseDate": "2027-04-09"
+  },
+  {
+    "id": "MTR-3059",
+    "clientId": "CLI-1037",
+    "clientContactId": null,
+    "name": "Highgate - Contract Review (Advisory)",
+    "status": "Active",
+    "feesBilled": "$8,250.00",
+    "targetCloseDate": "2027-01-21"
+  },
+  {
+    "id": "MTR-3060",
+    "clientId": "CLI-1057",
+    "clientContactId": null,
+    "name": "Garrison - Contract Review (Transactional)",
+    "status": "Active",
+    "feesBilled": 14500,
+    "targetCloseDate": "2027-05-28"
+  },
+  {
+    "id": "MTR-3061",
+    "clientId": "CLI-1051",
+    "clientContactId": "CCT-2271",
+    "name": "Falconer - Commercial Lease Dispute (Advisory)",
+    "status": "Active",
+    "feesBilled": 39500,
+    "targetCloseDate": "2026-12-06"
+  },
+  {
+    "id": "MTR-3062",
+    "clientId": "CLI-1049",
+    "clientContactId": null,
+    "name": "Mariner - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 145250,
+    "targetCloseDate": "2026-11-13"
+  },
+  {
+    "id": "MTR-3063",
+    "clientId": "CLI-1022",
+    "clientContactId": "CCT-2126",
+    "name": "Vellum - Acquisition Due Diligence (Transactional)",
+    "status": "Active",
+    "feesBilled": 59250,
+    "targetCloseDate": "06/16/2027"
+  },
+  {
+    "id": "MTR-3064",
+    "clientId": "CLI-1060",
+    "clientContactId": "CCT-2222",
+    "name": "Kirkwood - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 12250,
+    "targetCloseDate": "2026-04-02"
+  },
+  {
+    "id": "MTR-3065",
+    "clientId": "CLI-1051",
+    "clientContactId": "CCT-2161",
+    "name": "Falconer - Acquisition Due Diligence (Advisory)",
+    "status": "DECLINED",
+    "feesBilled": 186500,
+    "targetCloseDate": "2026-01-10"
+  },
+  {
+    "id": "MTR-3066",
+    "clientId": "CLI-1038",
+    "clientContactId": "CCT-2022",
+    "name": "Obsidian - Trademark Registration (Advisory)",
+    "status": "Declined",
+    "feesBilled": 12000,
+    "targetCloseDate": "2026-06-10"
+  },
+  {
+    "id": "MTR-3067",
+    "clientId": "CLI-1017",
+    "clientContactId": "CCT-2053",
+    "name": "Glencoe - Employment Claim (Advisory)",
+    "status": "Declined",
+    "feesBilled": 38000,
+    "targetCloseDate": "2025-09-24"
+  },
+  {
+    "id": "MTR-3068",
+    "clientId": "CLI-1042",
+    "clientContactId": null,
+    "name": "Fieldstone - Trademark Registration (Litigation)",
+    "status": "Retainer Sent",
+    "feesBilled": 14750,
+    "targetCloseDate": "2027-03-01"
+  },
+  {
+    "id": "MTR-3069",
+    "clientId": "CLI-1027",
+    "clientContactId": "CCT-2067",
+    "name": "Tollgate - Trademark Registration (Transactional)",
+    "status": "Intake",
+    "feesBilled": 4500,
+    "targetCloseDate": "2027-02-15"
+  },
+  {
+    "id": "MTR-3070",
+    "clientId": "CLI-1023",
+    "clientContactId": "CCT-2076",
+    "name": "Halberd - Employment Claim (Litigation)",
+    "status": "Declined",
+    "feesBilled": 35500,
+    "targetCloseDate": "2025-12-15"
+  },
+  {
+    "id": "MTR-3071",
+    "clientId": "CLI-1051",
+    "clientContactId": "CCT-2161",
+    "name": "Falconer - Regulatory Investigation (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 109250,
+    "targetCloseDate": "2027-01-13"
+  },
+  {
+    "id": "MTR-3072",
+    "clientId": "CLI-1025",
+    "clientContactId": "CCT-2117",
+    "name": "Ravelin - Acquisition Due Diligence (Advisory)",
+    "status": "Declined",
+    "feesBilled": 41250,
+    "targetCloseDate": "2025-09-05"
+  },
+  {
+    "id": "MTR-3073",
+    "clientId": "CLI-1056",
+    "clientContactId": null,
+    "name": "Jarrow - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": -247000,
+    "targetCloseDate": "2026-01-05"
+  },
+  {
+    "id": "MTR-3074",
+    "clientId": "CLI-1025",
+    "clientContactId": null,
+    "name": "Ravelin - Trademark Registration (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 11250,
+    "targetCloseDate": "2026-05-26"
+  },
+  {
+    "id": "MTR-3075",
+    "clientId": "CLI-1023",
+    "clientContactId": "CCT-2280",
+    "name": "Halberd - Regulatory Investigation (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 42000,
+    "targetCloseDate": "2027-02-07"
+  },
+  {
+    "id": "MTR-3076",
+    "clientId": "CLI-1063",
+    "clientContactId": "CCT-2242",
+    "name": "Parapet - Commercial Lease Dispute (Advisory)",
+    "status": "Active",
+    "feesBilled": 90250,
+    "targetCloseDate": "2027-04-12"
+  },
+  {
+    "id": "MTR-3077",
+    "clientId": "CLI-1009",
+    "clientContactId": null,
+    "name": "Dunstan - Trademark Registration (Advisory)",
+    "status": "Active",
+    "feesBilled": 10000,
+    "targetCloseDate": "2027-05-27"
+  },
+  {
+    "id": "MTR-3078",
+    "clientId": "CLI-1055",
+    "clientContactId": null,
+    "name": "Bridgemoor - Regulatory Investigation (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 112500,
+    "targetCloseDate": "2027-05-18"
+  },
+  {
+    "id": "MTR-3079",
+    "clientId": "CLI-1020",
+    "clientContactId": "CCT-2183",
+    "name": "Ironmark - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 8000,
+    "targetCloseDate": "2027-01-30"
+  },
+  {
+    "id": "MTR-3080",
+    "clientId": "CLI-1021",
+    "clientContactId": "CCT-2024",
+    "name": "Parapet - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 3000,
+    "targetCloseDate": "2026-01-11"
+  },
+  {
+    "id": "MTR-3081",
+    "clientId": "CLI-1007",
+    "clientContactId": "CCT-2143",
+    "name": "Hatherley - Employment Claim (Transactional)",
+    "status": "conflict_check",
+    "feesBilled": 62000,
+    "targetCloseDate": "2026-12-06"
+  },
+  {
+    "id": "MTR-3082",
+    "clientId": "CLI-1022",
+    "clientContactId": "CCT-2068",
+    "name": "Vellum - Employment Claim (Advisory)",
+    "status": "Active",
+    "feesBilled": 64250,
+    "targetCloseDate": "2027-06-06"
+  },
+  {
+    "id": "MTR-3083",
+    "clientId": "CLI-1058",
+    "clientContactId": null,
+    "name": "Eldridge - Commercial Lease Dispute (Litigation)",
+    "status": "Intake",
+    "targetCloseDate": "2027-04-23"
+  },
+  {
+    "id": "MTR-3084",
+    "clientId": "CLI-1062",
+    "clientContactId": null,
+    "name": "Rampart - Commercial Lease Dispute (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 112500,
+    "targetCloseDate": "2025-08-25"
+  },
+  {
+    "id": "MTR-3085",
+    "clientId": "CLI-1058",
+    "clientContactId": null,
+    "name": "Eldridge - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 14500,
+    "targetCloseDate": "2026-05-15"
+  },
+  {
+    "id": "MTR-3086",
+    "clientId": "CLI-1059",
+    "clientContactId": "CCT-2147",
+    "name": "Dorset - Regulatory Investigation (Transactional)",
+    "status": "Conflict-Check",
+    "feesBilled": 158250,
+    "targetCloseDate": "2027-02-27"
+  },
+  {
+    "id": "MTR-3087",
+    "clientId": "CLI-1012",
+    "clientContactId": "CCT-2273",
+    "name": "Yeoman - Employment Claim (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 51000,
+    "targetCloseDate": "2025-10-06"
+  },
+  {
+    "id": "MTR-3088",
+    "clientId": "CLI-1064",
+    "clientContactId": "CCT-2046",
+    "name": "Obsidian - Employment Claim (Transactional)",
+    "status": "Conflict Check",
+    "feesBilled": 74250,
+    "targetCloseDate": "2027-03-01"
+  },
+  {
+    "id": "MTR-3089",
+    "clientId": "CLI-1039",
+    "clientContactId": "CCT-2171",
+    "name": "Umbra - Trademark Registration (Litigation)",
+    "status": "Intake",
+    "feesBilled": 0,
+    "targetCloseDate": "2026-12-01"
+  },
+  {
+    "id": "MTR-3090",
+    "clientId": "CLI-1045",
+    "clientContactId": "CCT-2219",
+    "name": "Marbury - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 8750,
+    "targetCloseDate": "2027-01-08"
+  },
+  {
+    "id": "MTR-3091",
+    "clientId": "CLI-1039",
+    "clientContactId": "CCT-2171",
+    "name": "Umbra - Acquisition Due Diligence (Advisory)",
+    "status": "Active",
+    "feesBilled": 249750,
+    "targetCloseDate": "2027-01-18"
+  },
+  {
+    "id": "MTR-3092",
+    "clientId": "CLI-1049",
+    "clientContactId": "CCT-2210",
+    "name": "Mariner - Contract Review (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 9750,
+    "targetCloseDate": "2027-06-14T00:00:00.000Z"
+  },
+  {
+    "id": "MTR-3093",
+    "clientId": "CLI-1005",
+    "clientContactId": null,
+    "name": "Sandringham - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 223500,
+    "targetCloseDate": "2026-05-30"
+  },
+  {
+    "id": "MTR-3094",
+    "clientId": "CLI-1025",
+    "clientContactId": null,
+    "name": "Ravelin - Acquisition Due Diligence (Advisory) ",
+    "status": "Active",
+    "feesBilled": 231000,
+    "targetCloseDate": "2027-03-24"
+  },
+  {
+    "id": "MTR-3095",
+    "clientId": "CLI-1052",
+    "clientContactId": "CCT-2086",
+    "name": "Bastion - Employment Claim (Litigation)",
+    "status": "On Hold",
+    "feesBilled": 29750,
+    "targetCloseDate": "2027-03-07"
+  },
+  {
+    "id": "MTR-3096",
+    "clientId": "CLI-1005",
+    "clientContactId": "CCT-2052",
+    "name": "Sandringham - Commercial Lease Dispute (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 116000,
+    "targetCloseDate": "2027-04-30"
+  },
+  {
+    "id": "MTR-3097",
+    "clientId": "CLI-1057",
+    "clientContactId": null,
+    "name": "Garrison - Acquisition Due Diligence (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 246250,
+    "targetCloseDate": "2025-11-17"
+  },
+  {
+    "id": "MTR-3098",
+    "clientId": "CLI-1042",
+    "clientContactId": "CCT-2037",
+    "name": "Fieldstone - Employment Claim (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 54000,
+    "targetCloseDate": "2026-08-22"
+  },
+  {
+    "id": "MTR-3099",
+    "clientId": "CLI-1041",
+    "clientContactId": "CCT-2204",
+    "name": "Lodestar - Contract Review (Advisory) ",
+    "status": "Declined",
+    "feesBilled": 24500,
+    "targetCloseDate": "2025-09-04"
+  },
+  {
+    "id": "MTR-3100",
+    "clientId": "CLI-1055",
+    "clientContactId": "CCT-2252",
+    "name": "Bridgemoor - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 6000,
+    "targetCloseDate": "2025-08-27"
+  },
+  {
+    "id": "MTR-3101",
+    "clientId": "CLI-1026",
+    "clientContactId": null,
+    "name": "Bellhaven - Commercial Lease Dispute (Advisory)",
+    "status": "retainer_sent",
+    "feesBilled": 102750,
+    "targetCloseDate": "2027-02-04"
+  },
+  {
+    "id": "MTR-3102",
+    "clientId": "CLI-1044",
+    "clientContactId": "CCT-2050",
+    "name": "Cloister - Contract Review (Advisory)",
+    "status": "Declined",
+    "feesBilled": -15750,
+    "targetCloseDate": "2026-02-14"
+  },
+  {
+    "id": "MTR-3103",
+    "clientId": "CLI-1037",
+    "clientContactId": "CCT-2109",
+    "name": "Highgate - Regulatory Investigation (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 137750,
+    "targetCloseDate": "2027-06-09"
+  },
+  {
+    "id": "MTR-3104",
+    "clientId": "CLI-1077",
+    "clientContactId": null,
+    "name": "Foxmoor - Contract Review (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 16250,
+    "targetCloseDate": "2027-02-03"
+  },
+  {
+    "id": "MTR-3105",
+    "clientId": "CLI-1003",
+    "clientContactId": "CCT-2007",
+    "name": "Ironside - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 5000,
+    "targetCloseDate": "2025-08-02"
+  },
+  {
+    "id": "MTR-3106",
+    "clientId": "CLI-1015",
+    "clientContactId": "CCT-2042",
+    "name": "Ardent - Acquisition Due Diligence (Advisory)",
+    "status": "Declined",
+    "feesBilled": 221000,
+    "targetCloseDate": "2026-06-30"
+  },
+  {
+    "id": "MTR-3107",
+    "clientId": "CLI-1051",
+    "clientContactId": "CCT-2168",
+    "name": "Falconer - Commercial Lease Dispute (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 95750,
+    "targetCloseDate": "2027-06-28"
+  },
+  {
+    "id": "MTR-3108",
+    "clientId": "CLI-1004",
+    "clientContactId": "CCT-2077",
+    "name": "Warden - Commercial Lease Dispute (Advisory)",
+    "status": "Declined",
+    "feesBilled": 24750,
+    "targetCloseDate": "2026-10-08"
+  },
+  {
+    "id": "MTR-3109",
+    "clientId": "CLI-1057",
+    "clientContactId": "CCT-2163",
+    "name": "Garrison - Commercial Lease Dispute (Transactional)",
+    "status": "Dormant",
+    "feesBilled": 19000,
+    "targetCloseDate": "2027-01-18"
+  },
+  {
+    "id": "MTR-3110",
+    "clientId": "CLI-1059",
+    "clientContactId": null,
+    "name": "Dorset - Employment Claim (Transactional)",
+    "status": "intake ",
+    "feesBilled": 65500,
+    "targetCloseDate": "2027-04-06"
+  },
+  {
+    "id": "MTR-3111",
+    "clientId": "CLI-1032",
+    "clientContactId": null,
+    "name": "Draycott - Employment Claim (Advisory)",
+    "status": "Intake",
+    "feesBilled": 49000,
+    "targetCloseDate": "2027-03-11"
+  },
+  {
+    "id": "MTR-3112",
+    "clientId": "CLI-1016",
+    "clientContactId": "CCT-2149",
+    "name": "Juniper Hall - Trademark Registration (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 5500,
+    "targetCloseDate": "2026-06-06"
+  },
+  {
+    "id": "MTR-3113",
+    "clientId": "CLI-0042",
+    "clientContactId": null,
+    "name": "Foxmoor - Trademark Registration (Advisory)",
+    "status": "Intake",
+    "feesBilled": 14500,
+    "targetCloseDate": "2027-01-21"
+  },
+  {
+    "id": "MTR-3114",
+    "clientId": "CLI-1044",
+    "clientContactId": "CCT-2050",
+    "name": "Cloister - Contract Review (Transactional)",
+    "status": "conflict check",
+    "feesBilled": 18000,
+    "targetCloseDate": "2027-06-18"
+  },
+  {
+    "id": "MTR-3115",
+    "clientId": "CLI-1015",
+    "clientContactId": "CCT-2240",
+    "name": "Ardent - Employment Claim (Litigation)",
+    "status": "Intake",
+    "feesBilled": "$48,750.00",
+    "targetCloseDate": "2027-01-05"
+  },
+  {
+    "id": "MTR-3116",
+    "clientId": "CLI-1020",
+    "clientContactId": null,
+    "name": "Ironmark - Contract Review (Advisory)",
+    "status": "Intake",
+    "feesBilled": 13000,
+    "targetCloseDate": "2027-03-05"
+  },
+  {
+    "id": "MTR-3117",
+    "clientId": "CLI-1020",
+    "clientContactId": "CCT-2183",
+    "name": "Ironmark - Employment Claim (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 89750,
+    "targetCloseDate": "2025-09-03"
+  },
+  {
+    "id": "MTR-3118",
+    "clientId": "CLI-1001",
+    "clientContactId": null,
+    "name": "Nimbus - Regulatory Investigation (Litigation)",
+    "status": "Declined",
+    "feesBilled": 173500,
+    "targetCloseDate": "2025-11-15"
+  },
+  {
+    "id": "MTR-3119",
+    "clientId": "CLI-1014",
+    "clientContactId": "CCT-2103",
+    "name": "Foxmoor - Acquisition Due Diligence (Transactional)",
+    "status": "Declined",
+    "feesBilled": 58500,
+    "targetCloseDate": "2026-07-22"
+  },
+  {
+    "id": "MTR-3120",
+    "clientId": "CLI-1052",
+    "clientContactId": "CCT-2012",
+    "name": "Bastion - Acquisition Due Diligence (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 75500,
+    "targetCloseDate": "2027-02-11"
+  },
+  {
+    "id": "MTR-3121",
+    "clientId": "CLI-1046",
+    "clientContactId": "CCT-2130",
+    "name": "Rampart - Employment Claim (Transactional)",
+    "status": "Intake",
+    "feesBilled": 31750
+  },
+  {
+    "id": "MTR-3122",
+    "clientId": "CLI-1034",
+    "clientContactId": "CCT-2244",
+    "name": "Talisman - Acquisition Due Diligence (Advisory)",
+    "status": "Intake",
+    "feesBilled": 220750,
+    "targetCloseDate": "2027-04-29"
+  },
+  {
+    "id": "MTR-3123",
+    "clientId": "CLI-1010",
+    "clientContactId": "CCT-2215",
+    "name": "Zenon - Acquisition Due Diligence (Advisory)",
+    "status": "Intake",
+    "feesBilled": 155000,
+    "targetCloseDate": "2027-02-25"
+  },
+  {
+    "id": "MTR-3124",
+    "clientId": "CLI-1014",
+    "clientContactId": "CCT-2020",
+    "name": "Foxmoor - Contract Review (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 12250,
+    "targetCloseDate": "2026-04-24T00:00:00.000Z"
+  },
+  {
+    "id": "MTR-3125",
+    "clientId": "CLI-1011",
+    "clientContactId": "CCT-2190",
+    "name": "Albion - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 7250,
+    "targetCloseDate": "2027-06-29"
+  },
+  {
+    "id": "MTR-3126",
+    "clientId": "CLI-1055",
+    "clientContactId": "CCT-2085",
+    "name": "Bridgemoor - Contract Review (Transactional)",
+    "status": "Active",
+    "feesBilled": 19250,
+    "targetCloseDate": "2027-02-04"
+  },
+  {
+    "id": "MTR-3127",
+    "clientId": "CLI-1023",
+    "clientContactId": null,
+    "name": "Halberd - Trademark Registration (Litigation)",
+    "status": "Active",
+    "feesBilled": 10250,
+    "targetCloseDate": "2026-12-14"
+  },
+  {
+    "id": "MTR-3128",
+    "clientId": "CLI-1009",
+    "clientContactId": "CCT-2201",
+    "name": "Dunstan - Contract Review (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 15000,
+    "targetCloseDate": "2026-09-30"
+  },
+  {
+    "id": "MTR-3129",
+    "clientId": "CLI-1022",
+    "clientContactId": "CCT-2121",
+    "name": "Vellum - Commercial Lease Dispute (Litigation)",
+    "status": "Retainer-Sent",
+    "feesBilled": 29750,
+    "targetCloseDate": "2027-03-03"
+  },
+  {
+    "id": "MTR-3130",
+    "clientId": "CLI-1032",
+    "clientContactId": "CCT-2004",
+    "name": "Draycott - Trademark Registration (Litigation)",
+    "status": "Intake",
+    "feesBilled": 14000,
+    "targetCloseDate": "2027-03-26"
+  },
+  {
+    "id": "MTR-3131",
+    "clientId": "CLI-1027",
+    "clientContactId": "CCT-2237",
+    "name": "Tollgate - Commercial Lease Dispute (Transactional)",
+    "status": "Concluded",
+    "feesBilled": 85000,
+    "targetCloseDate": "2025-07-07"
+  },
+  {
+    "id": "MTR-3132",
+    "clientId": "CLI-1058",
+    "clientContactId": "CCT-2151",
+    "name": "Eldridge - Employment Claim (Advisory)",
+    "status": "Declined",
+    "feesBilled": 34250,
+    "targetCloseDate": "2025-10-03"
+  },
+  {
+    "id": "MTR-3133",
+    "clientId": "CLI-1045",
+    "clientContactId": "CCT-2220",
+    "name": "Marbury - Contract Review (Transactional)",
+    "status": "Declined",
+    "feesBilled": 7750,
+    "targetCloseDate": "2025-11-11"
+  },
+  {
+    "id": "MTR-3134",
+    "clientId": "CLI-1050",
+    "clientContactId": "CCT-2260",
+    "name": "Quarterline - Contract Review (Advisory)",
+    "status": "retainer sent",
+    "feesBilled": 7250,
+    "targetCloseDate": "2027-03-13"
+  },
+  {
+    "id": "MTR-3135",
+    "clientId": "CLI-1039",
+    "clientContactId": null,
+    "name": "Umbra - Acquisition Due Diligence (Transactional)",
+    "status": "Declined",
+    "feesBilled": 85750,
+    "targetCloseDate": "2025-08-29"
+  },
+  {
+    "id": "MTR-3136",
+    "clientId": "CLI-1058",
+    "clientContactId": "CCT-2120",
+    "name": "Eldridge - Regulatory Investigation (Transactional)",
+    "status": "Intake",
+    "feesBilled": 115750,
+    "targetCloseDate": "2027-05-11"
+  },
+  {
+    "id": "MTR-3137",
+    "clientId": "CLI-1015",
+    "clientContactId": "CCT-2185",
+    "name": "Ardent - Regulatory Investigation (Transactional)",
+    "status": "Conflict Check",
+    "feesBilled": 89750,
+    "targetCloseDate": "2027-05-13T00:00:00.000Z"
+  },
+  {
+    "id": "MTR-3138",
+    "clientId": "CLI-1040",
+    "clientContactId": "CCT-2034",
+    "name": "Sentry Hill - Commercial Lease Dispute (Transactional)",
+    "status": "Active",
+    "feesBilled": 45250,
+    "targetCloseDate": "2027-06-28"
+  },
+  {
+    "id": "MTR-3139",
+    "clientId": "CLI-1036",
+    "clientContactId": "CCT-2197",
+    "name": "Cairn - Trademark Registration (Advisory)",
+    "status": "Declined",
+    "feesBilled": 10500,
+    "targetCloseDate": "2026-06-30"
+  },
+  {
+    "id": "MTR-3140",
+    "clientId": "CLI-1002",
+    "clientContactId": "CCT-2108",
+    "name": "Yorkfield - Regulatory Investigation (Transactional)",
+    "status": "Intake",
+    "feesBilled": 136500,
+    "targetCloseDate": "2027-02-03"
+  },
+  {
+    "id": "MTR-3141",
+    "clientId": "CLI-1055",
+    "clientContactId": null,
+    "name": "Bridgemoor - Employment Claim (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 72750,
+    "targetCloseDate": "2027-04-11"
+  },
+  {
+    "id": "MTR-3142",
+    "clientId": "CLI-1025",
+    "clientContactId": null,
+    "name": "Ravelin - Trademark Registration (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 3000,
+    "targetCloseDate": "2026-05-28"
+  },
+  {
+    "id": "MTR-3143",
+    "clientId": "CLI-1013",
+    "clientContactId": "CCT-2019",
+    "name": "Anchorstone - Regulatory Investigation (Litigation)",
+    "status": "Conflict Check",
+    "feesBilled": 35000,
+    "targetCloseDate": "2027-03-13"
+  },
+  {
+    "id": "MTR-3144",
+    "clientId": "CLI-1010",
+    "clientContactId": "CCT-2259",
+    "name": "Zenon - Regulatory Investigation (Advisory)",
+    "status": "Active",
+    "feesBilled": 67500,
+    "targetCloseDate": "2027-06-06"
+  },
+  {
+    "id": "MTR-3145",
+    "clientId": "CLI-1017",
+    "clientContactId": "CCT-2070",
+    "name": "Glencoe - Commercial Lease Dispute (Advisory)",
+    "status": "Declined",
+    "feesBilled": 35750,
+    "targetCloseDate": "2026-06-02"
+  },
+  {
+    "id": "MTR-3146",
+    "clientId": "CLI-1045",
+    "clientContactId": "CCT-2031",
+    "name": "Marbury - Commercial Lease Dispute (Transactional)",
+    "status": "Conflict Check",
+    "feesBilled": 114000,
+    "targetCloseDate": "2027-06-29"
+  },
+  {
+    "id": "MTR-3147",
+    "clientId": "CLI-1039",
+    "clientContactId": "CCT-2172",
+    "name": "Umbra - Regulatory Investigation (Litigation)",
+    "status": "Declined",
+    "feesBilled": 84500,
+    "targetCloseDate": "2025-11-01"
+  },
+  {
+    "id": "MTR-3148",
+    "clientId": "CLI-1008",
+    "clientContactId": "CCT-2075",
+    "name": "Embry - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 67750,
+    "targetCloseDate": "2026-10-01"
+  },
+  {
+    "id": "MTR-3149",
+    "clientId": "CLI-1002",
+    "clientContactId": "CCT-2108",
+    "name": "Yorkfield - Commercial Lease Dispute (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 109500,
+    "targetCloseDate": "2027-05-31"
+  },
+  {
+    "id": "MTR-3150",
+    "clientId": "CLI-1008",
+    "clientContactId": "CCT-2095",
+    "name": "Embry - Contract Review (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 11750,
+    "targetCloseDate": "2027-02-06"
+  },
+  {
+    "id": "MTR-3151",
+    "clientId": "CLI-1053",
+    "clientContactId": "CCT-2058",
+    "name": "Keel - Acquisition Due Diligence (Litigation)",
+    "status": "Intake",
+    "feesBilled": 155250,
+    "targetCloseDate": "2026-12-06"
+  },
+  {
+    "id": "MTR-3152",
+    "clientId": "CLI-1032",
+    "clientContactId": null,
+    "name": "Draycott - Employment Claim (Transactional)",
+    "status": "Declined",
+    "feesBilled": 14250,
+    "targetCloseDate": "2025-11-28"
+  },
+  {
+    "id": "MTR-3153",
+    "clientId": "CLI-1024",
+    "clientContactId": "CCT-2167",
+    "name": "  ",
+    "status": "Intake",
+    "feesBilled": 7250,
+    "targetCloseDate": "2026-12-14"
+  },
+  {
+    "id": "MTR-3154",
+    "clientId": "CLI-1012",
+    "clientContactId": "CCT-2273",
+    "name": "Yeoman - Employment Claim (Litigation)",
+    "status": "Concluded",
+    "feesBilled": 88750,
+    "targetCloseDate": "2025-12-28"
+  },
+  {
+    "id": "MTR-3155",
+    "clientId": "CLI-1013",
+    "clientContactId": "CCT-2019",
+    "name": "Anchorstone - Trademark Registration (Transactional)",
+    "status": "Intake",
+    "feesBilled": 14250,
+    "targetCloseDate": "2027-04-10"
+  },
+  {
+    "id": "MTR-3156",
+    "clientId": "CLI-1099",
+    "clientContactId": "CCT-2142",
+    "name": "Uplands - Trademark Registration (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 3500,
+    "targetCloseDate": "2027-04-18"
+  },
+  {
+    "id": "MTR-3157",
+    "clientId": "CLI-1022",
+    "clientContactId": null,
+    "name": "Vellum - Contract Review (Transactional)",
+    "status": "Intake",
+    "feesBilled": 9000,
+    "targetCloseDate": "2027-05-16"
+  },
+  {
+    "id": "MTR-3158",
+    "clientId": "CLI-1001",
+    "clientContactId": "CCT-2001",
+    "name": "Nimbus - Trademark Registration (Transactional)",
+    "status": "Concluded",
+    "feesBilled": 5250,
+    "targetCloseDate": "2026-03-16"
+  },
+  {
+    "id": "MTR-3159",
+    "clientId": "CLI-1007",
+    "clientContactId": "CCT-2143",
+    "name": "Hatherley - Acquisition Due Diligence (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 139500,
+    "targetCloseDate": "2027-06-02"
+  },
+  {
+    "id": "MTR-3160",
+    "clientId": "CLI-1060",
+    "clientContactId": "CCT-2187",
+    "name": "Kirkwood - Commercial Lease Dispute (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 44750,
+    "targetCloseDate": "2025-11-29"
+  },
+  {
+    "id": "MTR-3161",
+    "clientId": "CLI-1047",
+    "clientContactId": "CCT-2257",
+    "name": "Gatehouse - Commercial Lease Dispute (Advisory)",
+    "status": "Intake",
+    "feesBilled": 108750,
+    "targetCloseDate": "2027-03-21"
+  },
+  {
+    "id": "MTR-3162",
+    "clientId": "CLI-1029",
+    "clientContactId": "CCT-2097",
+    "name": "Invergold - Employment Claim (Advisory)",
+    "status": "Declined",
+    "feesBilled": 14000,
+    "targetCloseDate": "2026-07-20"
+  },
+  {
+    "id": "MTR-3163",
+    "clientId": "CLI-1014",
+    "clientContactId": null,
+    "name": "Foxmoor - Trademark Registration (Transactional)",
+    "status": "Declined",
+    "feesBilled": 4000,
+    "targetCloseDate": "2026-06-02"
+  },
+  {
+    "id": "MTR-3164",
+    "clientId": "CLI-1001",
+    "clientContactId": "CCT-2258",
+    "name": "Nimbus - Regulatory Investigation (Litigation)",
+    "status": "Declined",
+    "feesBilled": 70000,
+    "targetCloseDate": "2026-06-12"
+  },
+  {
+    "id": "MTR-3165",
+    "clientId": "CLI-1057",
+    "clientContactId": "CCT-2218",
+    "name": "Garrison - Acquisition Due Diligence (Advisory)",
+    "status": "Declined",
+    "feesBilled": 245250,
+    "targetCloseDate": "2026-01-07"
+  },
+  {
+    "id": "MTR-3166",
+    "clientId": "CLI-1028",
+    "clientContactId": "CCT-2118",
+    "name": "Vantage Rock - Trademark Registration (Advisory)",
+    "status": "Intake",
+    "feesBilled": "$9,500.00",
+    "targetCloseDate": "2027-04-09"
+  },
+  {
+    "id": "MTR-3167",
+    "clientId": "CLI-1048",
+    "clientContactId": null,
+    "name": "Jessamy - Contract Review (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 9500,
+    "targetCloseDate": "2026-03-03"
+  },
+  {
+    "id": "MTR-3168",
+    "clientId": "CLI-1029",
+    "clientContactId": null,
+    "name": "Invergold - Acquisition Due Diligence (Advisory)",
+    "status": "Declined",
+    "feesBilled": 100500,
+    "targetCloseDate": "2025-11-23"
+  },
+  {
+    "id": "MTR-3169",
+    "clientId": "CLI-1016",
+    "clientContactId": "CCT-2057",
+    "name": "Juniper Hall - Regulatory Investigation (Litigation)",
+    "status": "Intake",
+    "feesBilled": 66000,
+    "targetCloseDate": "2027-04-01"
+  },
+  {
+    "id": "MTR-3170",
+    "clientId": "CLI-1024",
+    "clientContactId": "CCT-2154",
+    "name": "Easterly - Trademark Registration (Transactional)",
+    "status": "Concluded",
+    "feesBilled": "3750",
+    "targetCloseDate": "2026-04-04"
+  },
+  {
+    "id": "MTR-3171",
+    "clientId": "CLI-1057",
+    "clientContactId": null,
+    "name": "Garrison - Acquisition Due Diligence (Transactional)",
+    "status": "Intake",
+    "feesBilled": 172000,
+    "targetCloseDate": "2026-12-28"
+  },
+  {
+    "id": "MTR-3172",
+    "clientId": "CLI-1046",
+    "clientContactId": null,
+    "name": "Rampart - Acquisition Due Diligence (Transactional)",
+    "status": "Concluded",
+    "feesBilled": 111750,
+    "targetCloseDate": "2025-11-26"
+  },
+  {
+    "id": "MTR-3173",
+    "clientId": "CLI-1010",
+    "clientContactId": null,
+    "name": "Zenon - Contract Review (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 18250,
+    "targetCloseDate": "2027-06-21"
+  },
+  {
+    "id": "MTR-3174",
+    "clientId": "CLI-1013",
+    "clientContactId": "CCT-2192",
+    "name": "Anchorstone - Employment Claim (Litigation)",
+    "status": "Declined",
+    "feesBilled": 16750,
+    "targetCloseDate": "2025-07-05"
+  },
+  {
+    "id": "MTR-3175",
+    "clientId": "CLI-1011",
+    "clientContactId": null,
+    "name": "Albion - Contract Review (Advisory)",
+    "status": "Retainer Sent",
+    "feesBilled": 12500,
+    "targetCloseDate": "2026-12-25"
+  },
+  {
+    "id": "MTR-3176",
+    "clientId": "CLI-1035",
+    "clientContactId": null,
+    "name": "Northmoor - Acquisition Due Diligence (Advisory)",
+    "status": "Declined",
+    "feesBilled": 187750,
+    "targetCloseDate": "2025-09-14"
+  },
+  {
+    "id": "MTR-3177",
+    "clientId": "CLI-1002",
+    "clientContactId": "CCT-2236",
+    "name": "Yorkfield - Commercial Lease Dispute (Advisory)",
+    "status": "Active",
+    "feesBilled": 15500,
+    "targetCloseDate": "04/23/2027"
+  },
+  {
+    "id": "MTR-3178",
+    "clientId": "CLI-1027",
+    "clientContactId": "CCT-2028",
+    "name": "Tollgate - Employment Claim (Transactional)",
+    "status": "active",
+    "feesBilled": 52500,
+    "targetCloseDate": "2027-01-17"
+  },
+  {
+    "id": "MTR-3179",
+    "clientId": "CLI-1019",
+    "clientContactId": null,
+    "name": "Portcullis - Commercial Lease Dispute (Advisory)",
+    "status": "Intake",
+    "feesBilled": 94500,
+    "targetCloseDate": "2027-02-07"
+  },
+  {
+    "id": "MTR-3180",
+    "clientId": "CLI-1008",
+    "clientContactId": null,
+    "name": "Embry - Commercial Lease Dispute (Litigation) ",
+    "status": "Retainer Sent",
+    "feesBilled": 73000,
+    "targetCloseDate": "2027-04-26"
+  },
+  {
+    "id": "MTR-3181",
+    "clientId": "CLI-1019",
+    "clientContactId": "CCT-2059",
+    "name": "Portcullis - Regulatory Investigation (Advisory)",
+    "status": "Conflict Check",
+    "feesBilled": 108000,
+    "targetCloseDate": "12/14/2026"
+  },
+  {
+    "id": "MTR-3182",
+    "clientId": "CLI-1007",
+    "clientContactId": "CCT-2047",
+    "name": "Hatherley - Trademark Registration (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 4750,
+    "targetCloseDate": "2026-07-10"
+  },
+  {
+    "id": "MTR-3183",
+    "clientId": "CLI-1040",
+    "clientContactId": "CCT-2034",
+    "name": "Sentry Hill - Acquisition Due Diligence (Litigation)",
+    "status": "Declined",
+    "feesBilled": 41750,
+    "targetCloseDate": "2025-12-24"
+  },
+  {
+    "id": "MTR-3184",
+    "clientId": "CLI-1027",
+    "clientContactId": "CCT-2237",
+    "name": "Tollgate - Contract Review (Transactional)",
+    "status": "Intake",
+    "feesBilled": 13000,
+    "targetCloseDate": "12/08/2026"
+  },
+  {
+    "id": "MTR-3185",
+    "clientId": "CLI-1044",
+    "clientContactId": "CCT-2207",
+    "name": "Cloister - Employment Claim (Litigation)",
+    "status": "Active",
+    "feesBilled": 76250,
+    "targetCloseDate": "2027-04-24"
+  },
+  {
+    "id": "MTR-3186",
+    "clientId": "CLI-1018",
+    "clientContactId": "CCT-2247",
+    "name": "Queensbury - Acquisition Due Diligence (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 127000,
+    "targetCloseDate": "2026-10-18"
+  },
+  {
+    "id": "MTR-3187",
+    "clientId": "CLI-1042",
+    "clientContactId": "CCT-2265",
+    "name": "Fieldstone - Commercial Lease Dispute (Transactional)",
+    "status": "Intake",
+    "feesBilled": 76750,
+    "targetCloseDate": "2026-12-07"
+  },
+  {
+    "id": "MTR-3188",
+    "clientId": "CLI-1052",
+    "clientContactId": null,
+    "name": "Bastion - Commercial Lease Dispute (Advisory)",
+    "status": "Declined",
+    "feesBilled": 104000,
+    "targetCloseDate": "2025-07-05"
+  },
+  {
+    "id": "MTR-3189",
+    "clientId": "CLI-1008",
+    "clientContactId": null,
+    "name": "Embry - Acquisition Due Diligence (Litigation)",
+    "status": "Intake",
+    "feesBilled": 192250,
+    "targetCloseDate": "2027-06-21"
+  },
+  {
+    "id": "MTR-3190",
+    "clientId": "CLI-1055",
+    "clientContactId": "CCT-2178",
+    "name": "Bridgemoor - Acquisition Due Diligence (Litigation)",
+    "status": "Retainer Sent",
+    "feesBilled": 71750,
+    "targetCloseDate": "2027-04-13"
+  },
+  {
+    "id": "MTR-3191",
+    "clientId": "CLI-1029",
+    "clientContactId": "CCT-2153",
+    "name": "Invergold - Regulatory Investigation (Transactional)",
+    "status": "Retainer Sent",
+    "feesBilled": 163750,
+    "targetCloseDate": "2027-01-28"
+  },
+  {
+    "id": "MTR-3192",
+    "clientId": "CLI-1052",
+    "clientContactId": "CCT-2030",
+    "name": "Bastion - Commercial Lease Dispute (Litigation)",
+    "status": "Declined",
+    "feesBilled": 44250,
+    "targetCloseDate": "11/17/2026"
+  },
+  {
+    "id": "MTR-3193",
+    "clientId": "CLI-1022",
+    "clientContactId": null,
+    "name": "Vellum - Commercial Lease Dispute (Advisory)",
+    "status": "Concluded",
+    "feesBilled": 94000,
+    "targetCloseDate": "2026-04-24"
+  },
+  {
+    "id": "MTR-3194",
+    "clientId": "CLI-1045",
+    "clientContactId": "CCT-2082",
+    "name": "Marbury - Trademark Registration (Transactional)",
+    "status": "Declined",
+    "feesBilled": 10500,
+    "targetCloseDate": "2025-10-04"
+  }
+]

@@ -1,0 +1,574 @@
+[
+  {
+    "id": "CLI-1001",
+    "name": "Hargrove Design Studio",
+    "industry": "Architecture",
+    "type": "Break-Fix",
+    "website": "https://www.hargrove-design-studio.example",
+    "phone": "617-555-0104",
+    "monthlyRetainer": 10250
+  },
+  {
+    "id": "CLI-1002",
+    "name": "Jennings & Associates",
+    "industry": null,
+    "type": "Managed Services",
+    "website": "https://www.jennings-associates.example",
+    "phone": "4045550145",
+    "monthlyRetainer": 20250
+  },
+  {
+    "id": "CLI-1003",
+    "name": "Lowell Architects",
+    "industry": "Architecture",
+    "type": "Co-Managed",
+    "website": "https://www.lowell-architects.example",
+    "phone": "702.555.0114",
+    "monthlyRetainer": 30000
+  },
+  {
+    "id": "CLI-1004",
+    "name": "Jardin Fabrication",
+    "industry": "manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.jardin-fabrication.example",
+    "phone": "303-555-0140",
+    "monthlyRetainer": 17000
+  },
+  {
+    "id": "CLI-1005",
+    "name": "Galloway Machine Works",
+    "industry": "Manufacturing",
+    "type": "Co-Managed",
+    "website": "https://www.galloway-machine-works.example",
+    "phone": "555-0194",
+    "monthlyRetainer": 39250
+  },
+  {
+    "id": "CLI-1006",
+    "name": "Brightwater Design Studio",
+    "industry": "Architecture",
+    "type": "BREAK-FIX",
+    "website": "https://www.brightwater-design-studio.example",
+    "phone": "206-555-0110",
+    "monthlyRetainer": 55000
+  },
+  {
+    "id": "CLI-1007",
+    "name": "Ashby Fabrication",
+    "industry": "Manufacturing",
+    "type": "Break-Fix",
+    "website": "https://www.ashby-fabrication.example",
+    "phone": "617-555-0164",
+    "monthlyRetainer": 2000
+  },
+  {
+    "id": "CLI-1008",
+    "name": "Keller Commercial Partners  ",
+    "industry": "Real Estate",
+    "type": "Managed Services",
+    "website": "https://www.keller-commercial-partners.example",
+    "phone": "617-555-0140",
+    "monthlyRetainer": 30250
+  },
+  {
+    "id": "CLI-1009",
+    "name": "Ivers Community Services",
+    "industry": "Nonprofit",
+    "type": "Managed Services",
+    "website": "https://www.ivers-community-services.example",
+    "phone": "415-555-0180",
+    "monthlyRetainer": 33000
+  },
+  {
+    "id": "CLI-1010",
+    "name": "Morrow Realty",
+    "industry": "Real Estate",
+    "type": "Managed Services",
+    "website": "https://www.morrow-realty.example",
+    "phone": "206-555-0190",
+    "monthlyRetainer": 30000
+  },
+  {
+    "id": "CLI-1011",
+    "name": "Daventry Hospitality Group",
+    "industry": "Hospitality",
+    "type": "Managed Services",
+    "website": "https://www.daventry-hospitality-group.example",
+    "phone": "617-555-0117",
+    "monthlyRetainer": 29250
+  },
+  {
+    "id": "CLI-1012",
+    "name": "Kincaid Alliance",
+    "industry": "Nonprofit",
+    "type": "Co-Managed",
+    "website": "https://www.kincaid-alliance.example",
+    "phone": "1-303-555-0157",
+    "monthlyRetainer": 20000
+  },
+  {
+    "id": "CLI-1013",
+    "name": "Delacroix CPAs",
+    "industry": "Accounting",
+    "type": "Break-Fix",
+    "website": "https://www.delacroix-cpas.example",
+    "phone": "(512) 555-0118",
+    "monthlyRetainer": 36250
+  },
+  {
+    "id": "CLI-1014",
+    "name": "Vance Accounting",
+    "industry": "Accounting",
+    "type": "Break-Fix",
+    "website": "https://www.vance-accounting.example",
+    "phone": "415.555.0124",
+    "monthlyRetainer": 40000
+  },
+  {
+    "id": "CLI-1015",
+    "name": "Whitaker Law Group",
+    "industry": "Legal",
+    "type": "Managed Services",
+    "website": "https://www.whitaker-law-group.example",
+    "phone": "312-555-0179",
+    "monthlyRetainer": 4500
+  },
+  {
+    "id": "CLI-1016",
+    "name": "Birch Lane Inn",
+    "industry": "HOSPITALITY",
+    "type": "Break-Fix",
+    "website": "https://www.birch-lane-inn.example",
+    "phone": "+1 206 555 0173",
+    "monthlyRetainer": 5000
+  },
+  {
+    "id": "CLI-1017",
+    "name": "Ingersoll Commercial Partners",
+    "type": "Break-Fix",
+    "website": "https://www.ingersoll-commercial-partners.example",
+    "phone": "404-555-0129 x940",
+    "monthlyRetainer": 10750
+  },
+  {
+    "id": "CLI-1018",
+    "name": "Kenward Tax Advisors",
+    "industry": "Accounting ",
+    "type": "Break-Fix",
+    "website": "https://www.kenward-tax-advisors.example",
+    "phone": "(612) 555-0174",
+    "monthlyRetainer": 2750
+  },
+  {
+    "id": "CLI-1019",
+    "name": "Ulrich Hospitality Group",
+    "industry": "Hospitality",
+    "type": "Break-Fix",
+    "website": "https://www.ulrich-hospitality-group.example",
+    "phone": "312-555-0155",
+    "monthlyRetainer": 12000
+  },
+  {
+    "id": "CLI-1020",
+    "name": "Calloway Architects",
+    "industry": "Architecture",
+    "type": "Managed Services",
+    "website": "https://www.calloway-architects.example",
+    "phone": "206-555-0180",
+    "monthlyRetainer": 39000
+  },
+  {
+    "id": "CLI-1021",
+    "name": "  Sutter Outreach",
+    "industry": "Nonprofit",
+    "type": "Break-Fix",
+    "website": "https://www.sutter-outreach.example",
+    "phone": "+1 206 555 0105",
+    "monthlyRetainer": 57250
+  },
+  {
+    "id": "CLI-1022",
+    "name": "Hawthorne Family Dentistry",
+    "industry": "Dental",
+    "type": "Managed Services",
+    "website": "https://www.hawthorne-family-dentistry.example",
+    "phone": "(612) 555-0153",
+    "monthlyRetainer": 45250
+  },
+  {
+    "id": "CLI-1023",
+    "name": "Ellison Machine Works",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.ellison-machine-works.example",
+    "phone": "303-555-0193",
+    "monthlyRetainer": "$14,500"
+  },
+  {
+    "id": "CLI-1024",
+    "name": "Abernathy CPAs",
+    "industry": "Accounting",
+    "type": "Co-Managed",
+    "website": "https://www.abernathy-cpas.example",
+    "phone": "1-702-555-0176",
+    "monthlyRetainer": 56250
+  },
+  {
+    "id": "CLI-1025",
+    "name": "Quinlan Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.quinlan-manufacturing.example",
+    "phone": "(702) 555-0160",
+    "monthlyRetainer": 15500
+  },
+  {
+    "id": "CLI-1026",
+    "name": "Northcott Inn",
+    "industry": "Hospitality",
+    "type": "Managed Services",
+    "website": "https://www.northcott-inn.example",
+    "phone": "5125550151",
+    "monthlyRetainer": 17500
+  },
+  {
+    "id": "CLI-1027",
+    "name": "Ives Machine Works",
+    "industry": "Manufacturing",
+    "type": "Break-Fix",
+    "website": "https://www.ives-machine-works.example",
+    "phone": "612-555-0138",
+    "monthlyRetainer": "$31,500"
+  },
+  {
+    "id": "CLI-1028",
+    "name": "Underwood Center",
+    "industry": "Nonprofit",
+    "type": "co-managed",
+    "website": "https://www.underwood-center.example",
+    "phone": "2065550144",
+    "monthlyRetainer": 20250
+  },
+  {
+    "id": "CLI-1029",
+    "name": "Fontaine Planning Group",
+    "industry": "architecture",
+    "type": "Co-Managed",
+    "website": "https://www.fontaine-planning-group.example",
+    "phone": "415-555-0116",
+    "monthlyRetainer": 33250
+  },
+  {
+    "id": "CLI-1030",
+    "name": "Dunbar Alliance",
+    "industry": "Nonprofit",
+    "type": "Managed Services",
+    "website": "https://www.dunbar-alliance.example",
+    "phone": "4045550116",
+    "monthlyRetainer": 26500
+  },
+  {
+    "id": "CLI-1031",
+    "name": "Thorne Fabrication",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.thorne-fabrication.example",
+    "phone": "612.555.0114",
+    "monthlyRetainer": 49250
+  },
+  {
+    "id": "CLI-1032",
+    "name": "Hollister & Co. Accountants",
+    "industry": "Accounting",
+    "type": "Break-Fix",
+    "website": "https://www.hollister-co-accountants.example",
+    "phone": "919-555-0116",
+    "monthlyRetainer": 4000
+  },
+  {
+    "id": "CLI-1033",
+    "name": "Tremont & Co. Accountants",
+    "industry": "Accounting",
+    "type": "Break-Fix",
+    "website": "https://www.tremont-co-accountants.example",
+    "phone": "404-555-0170",
+    "monthlyRetainer": 24000
+  },
+  {
+    "id": "CLI-1034",
+    "name": "Voss Architects",
+    "industry": "Architecture",
+    "type": "Managed Services",
+    "website": "https://www.voss-architects.example",
+    "phone": "(512) 555-0137",
+    "monthlyRetainer": "$34,000"
+  },
+  {
+    "id": "CLI-1035",
+    "name": "Ostrander CPAs",
+    "industry": "Accounting",
+    "type": "Managed Services",
+    "website": "https://www.ostrander-cpas.example",
+    "phone": "1-415-555-0192",
+    "monthlyRetainer": 7750
+  },
+  {
+    "id": "CLI-1036",
+    "name": "Bellamy Fabrication",
+    "industry": "Manufacturing",
+    "type": "Co-Managed",
+    "website": "https://www.bellamy-fabrication.example",
+    "phone": "(512) 555-0168",
+    "monthlyRetainer": 56500
+  },
+  {
+    "id": "CLI-1037",
+    "name": "Jansen Fabrication",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.jansen-fabrication.example",
+    "phone": "702-555-0127",
+    "monthlyRetainer": 32000
+  },
+  {
+    "id": "CLI-1038",
+    "name": "Castellan Property Group",
+    "industry": "Real Estate",
+    "type": "Break-Fix",
+    "website": "https://www.castellan-property-group.example",
+    "phone": "702.555.0173",
+    "monthlyRetainer": 37000
+  },
+  {
+    "id": "CLI-1039",
+    "name": "Eastwood Family Dentistry",
+    "industry": "Dental",
+    "website": "https://www.eastwood-family-dentistry.example",
+    "phone": "617-555-0189",
+    "monthlyRetainer": 51750
+  },
+  {
+    "id": "CLI-1040",
+    "name": "Wendell Law Group",
+    "industry": "Legal",
+    "type": "Managed Services",
+    "website": "https://www.wendell-law-group.example",
+    "phone": "7025550170",
+    "monthlyRetainer": 13750
+  },
+  {
+    "id": "CLI-1041",
+    "name": "Rowan Property Group",
+    "industry": "Real Estate",
+    "type": "Managed Services",
+    "website": "https://www.rowan-property-group.example",
+    "phone": "612-555-0191",
+    "monthlyRetainer": null
+  },
+  {
+    "id": "CLI-1042",
+    "name": "Oakley Real Estate",
+    "industry": "Real Estate",
+    "type": "Break-Fix",
+    "website": "https://www.oakley-real-estate.example",
+    "phone": "919-555-0137",
+    "monthlyRetainer": 34250
+  },
+  {
+    "id": "CLI-1043",
+    "name": "Novak Law Offices",
+    "industry": "Legal",
+    "type": "Break-Fix",
+    "website": "https://www.novak-law-offices.example",
+    "phone": "(312) 555-0154",
+    "monthlyRetainer": 4500
+  },
+  {
+    "id": "CLI-1044",
+    "name": "Everly Suites  ",
+    "industry": "Hospitality",
+    "type": "Managed Services",
+    "website": "https://www.everly-suites.example",
+    "phone": "(702) 555-0102",
+    "monthlyRetainer": 17500
+  },
+  {
+    "id": "CLI-1045",
+    "name": "Greer Outreach",
+    "industry": "Agriculture",
+    "type": "Managed Services",
+    "website": "https://www.greer-outreach.example",
+    "phone": "512-555-0173",
+    "monthlyRetainer": 57500
+  },
+  {
+    "id": "CLI-1046",
+    "name": "Fairbanks Real Estate",
+    "industry": "Real Estate",
+    "type": " Break-Fix",
+    "website": "https://www.fairbanks-real-estate.example",
+    "phone": "919.555.0140",
+    "monthlyRetainer": 11500
+  },
+  {
+    "id": "CLI-1047",
+    "name": "Sterling Family Dentistry",
+    "industry": "Dental",
+    "type": "Managed Services",
+    "website": "https://www.sterling-family-dentistry.example",
+    "phone": "404-555-0151",
+    "monthlyRetainer": 34250
+  },
+  {
+    "id": "CLI-1048",
+    "name": "Marchetti Alliance",
+    "industry": "Nonprofit",
+    "type": "Managed Services",
+    "website": "https://www.marchetti-alliance.example ",
+    "phone": "(312) 555-0177",
+    "monthlyRetainer": 26250
+  },
+  {
+    "id": "CLI-1049",
+    "name": "Corliss Planning Group",
+    "industry": "Architecture",
+    "type": "Break-Fix",
+    "website": "https://www.corliss-planning-group.example",
+    "phone": "+1 404 555 0189",
+    "monthlyRetainer": 59750
+  },
+  {
+    "id": "CLI-1050",
+    "name": "Lindqvist Fabrication",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.lindqvist-fabrication.example",
+    "phone": "(303) 555-0123",
+    "monthlyRetainer": 56500
+  },
+  {
+    "id": "CLI-1051",
+    "name": "Langford Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Managed Services",
+    "website": "https://www.langford-manufacturing.example",
+    "phone": "612-555-0166",
+    "monthlyRetainer": 10750
+  },
+  {
+    "id": "CLI-1052",
+    "name": "Finch & Associates",
+    "industry": "Legal",
+    "type": "Managed Services",
+    "website": "https://www.finch-associates.example",
+    "phone": "1-303-555-0142",
+    "monthlyRetainer": 55250
+  },
+  {
+    "id": "CLI-1053",
+    "name": "Nyberg Legal",
+    "industry": "Legal",
+    "type": "Break-Fix",
+    "website": "https://www.nyberg-legal.example",
+    "phone": "(303) 555-0138"
+  },
+  {
+    "id": "CLI-1054",
+    "name": "Radcliffe Planning Group",
+    "industry": "Architecture",
+    "type": "Break-Fix",
+    "website": null,
+    "phone": "(206) 555-0191",
+    "monthlyRetainer": 8250
+  },
+  {
+    "id": "CLI-1055",
+    "name": "Prescott Outreach",
+    "industry": "Nonprofit",
+    "type": "Managed Services",
+    "website": "https://www.prescott-outreach.example",
+    "phone": "303-555-0124",
+    "monthlyRetainer": 5000
+  },
+  {
+    "id": "CLI-1056",
+    "name": "Alder Center",
+    "industry": "Nonprofit",
+    "type": "Managed Services",
+    "phone": "312-555-0123",
+    "monthlyRetainer": 43750
+  },
+  {
+    "id": "CLI-1057",
+    "name": "Pendleton Legal",
+    "industry": "Legal",
+    "type": "Co-Managed",
+    "website": "https://www.pendleton-legal.example",
+    "phone": "702-555-0184",
+    "monthlyRetainer": 27000
+  },
+  {
+    "id": "CLI-1058",
+    "name": "Garland Alliance",
+    "industry": "Nonprofit",
+    "type": "Break-Fix",
+    "website": "https://www.garland-alliance.example",
+    "phone": "404-555-0115",
+    "monthlyRetainer": null
+  },
+  {
+    "id": "CLI-1059",
+    "name": "Mercer Center",
+    "industry": "Nonprofit",
+    "type": "Break-Fix",
+    "website": "https://www.mercer-center.example",
+    "phone": "919-555-0154",
+    "monthlyRetainer": "10250"
+  },
+  {
+    "id": "CLI-1060",
+    "name": "Yeager Legal",
+    "industry": "Legal",
+    "type": "Managed Services",
+    "website": "https://www.yeager-legal.example",
+    "phone": "919-555-0186",
+    "monthlyRetainer": 35750
+  },
+  {
+    "id": "CLI-1061",
+    "name": "HARGROVE DESIGN STUDIO",
+    "industry": "Architecture",
+    "type": "Break-Fix",
+    "website": "https://www.hargrove-design-studio.example",
+    "phone": "919-555-0140",
+    "monthlyRetainer": 10250
+  },
+  {
+    "id": "CLI-1062",
+    "name": "ashby fabrication ",
+    "industry": "Manufacturing",
+    "type": "Break-Fix",
+    "website": null,
+    "phone": "612-555-0116",
+    "monthlyRetainer": null
+  },
+  {
+    "id": "CLI-1063",
+    "name": " Calloway Architects",
+    "industry": "Architecture",
+    "type": "Managed Services",
+    "website": "https://www.calloway-architects.example",
+    "phone": "404-555-0114",
+    "monthlyRetainer": 39000
+  },
+  {
+    "id": "CLI-1064",
+    "name": "kincaid alliance",
+    "industry": "Nonprofit",
+    "type": "Co-Managed",
+    "website": null,
+    "phone": "512-555-0157",
+    "monthlyRetainer": 20000
+  }
+]

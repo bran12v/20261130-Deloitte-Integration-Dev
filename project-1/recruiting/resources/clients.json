@@ -1,0 +1,574 @@
+[
+  {
+    "id": "CLT-1001",
+    "name": "Moonbrook Industries",
+    "industry": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.moonbrook-industries.example",
+    "phone": "206-555-0157",
+    "annualHiringBudget": 2155000
+  },
+  {
+    "id": "CLT-1002",
+    "name": "Amberline Brands",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.amberline-brands.example",
+    "phone": "3035550115",
+    "annualHiringBudget": 3655000
+  },
+  {
+    "id": "CLT-1003",
+    "name": "Redfern Industries",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.redfern-industries.example",
+    "phone": "617.555.0181",
+    "annualHiringBudget": 1660000
+  },
+  {
+    "id": "CLT-1004",
+    "name": "Highwater Power  ",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.highwater-power.example",
+    "phone": "1-919-555-0172",
+    "annualHiringBudget": 1165000
+  },
+  {
+    "id": "CLT-1005",
+    "name": "Northspire Energy",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.northspire-energy.example",
+    "phone": "612.555.0100",
+    "annualHiringBudget": 3975000
+  },
+  {
+    "id": "CLT-1006",
+    "name": "Kestrelwood Freight",
+    "industry": "Logistics",
+    "type": "Active",
+    "website": "https://www.kestrelwood-freight.example",
+    "phone": "617-555-0114",
+    "annualHiringBudget": 2460000
+  },
+  {
+    "id": "CLT-1007",
+    "name": "Maplecrest Brands",
+    "industry": "Retail ",
+    "type": "Strategic",
+    "website": "https://www.maplecrest-brands.example",
+    "phone": "303-555-0123",
+    "annualHiringBudget": 1975000
+  },
+  {
+    "id": "CLT-1008",
+    "name": "Glasswing Utilities",
+    "industry": "Entertainment",
+    "type": "Active",
+    "website": "https://www.glasswing-utilities.example",
+    "phone": "312-555-0186"
+  },
+  {
+    "id": "CLT-1009",
+    "name": "Hollowbrook Logistics",
+    "industry": "Logistics",
+    "type": "Strategic",
+    "website": "https://www.hollowbrook-logistics.example",
+    "phone": "617-555-0173",
+    "annualHiringBudget": 555000
+  },
+  {
+    "id": "CLT-1010",
+    "name": "Umbercrest Works",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.umbercrest-works.example",
+    "phone": "206-555-0106",
+    "annualHiringBudget": 1410000
+  },
+  {
+    "id": "CLT-1011",
+    "name": "Ashenford Components",
+    "industry": "manufacturing",
+    "type": "ACTIVE",
+    "website": "https://www.ashenford-components.example",
+    "phone": "312-555-0190",
+    "annualHiringBudget": 1900000
+  },
+  {
+    "id": "CLT-1012",
+    "name": "Thistledown Outfitters",
+    "industry": "Retail",
+    "website": "https://www.thistledown-outfitters.example",
+    "phone": "+1 919 555 0162",
+    "annualHiringBudget": null
+  },
+  {
+    "id": "CLT-1013",
+    "name": "Fernhill Power",
+    "industry": "Energy",
+    "type": "Prospect",
+    "website": "https://www.fernhill-power.example",
+    "phone": "+1 919 555 0149",
+    "annualHiringBudget": 1800000
+  },
+  {
+    "id": "CLT-1014",
+    "name": "Zinnia Data",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.zinnia-data.example",
+    "phone": "312-555-0163",
+    "annualHiringBudget": 785000
+  },
+  {
+    "id": "CLT-1015",
+    "name": "Nightjar Energy",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.nightjar-energy.example",
+    "phone": "303-555-0163",
+    "annualHiringBudget": 1940000
+  },
+  {
+    "id": "CLT-1016",
+    "name": "Jaybird Distribution",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.jaybird-distribution.example",
+    "phone": "404-555-0132",
+    "annualHiringBudget": 1165000
+  },
+  {
+    "id": "CLT-1017",
+    "name": "Evergrove Medical Center",
+    "industry": "Healthcare",
+    "type": "Active",
+    "website": "https://www.evergrove-medical-center.example",
+    "phone": "+1 512 555 0162",
+    "annualHiringBudget": "$1,785,000"
+  },
+  {
+    "id": "CLT-1018",
+    "name": "Bramblecove Data",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": null,
+    "phone": "303-555-0190",
+    "annualHiringBudget": 3090000
+  },
+  {
+    "id": "CLT-1019",
+    "name": "Opaline Solar",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.opaline-solar.example",
+    "phone": "617-555-0170",
+    "annualHiringBudget": 1070000
+  },
+  {
+    "id": "CLT-1020",
+    "name": "Tanager Systems",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.tanager-systems.example",
+    "phone": "404-555-0165",
+    "annualHiringBudget": 980000
+  },
+  {
+    "id": "CLT-1021",
+    "name": "Waxwing County",
+    "industry": "Public Sector",
+    "type": " Active",
+    "website": "https://www.waxwing-county.example",
+    "phone": "206-555-0145",
+    "annualHiringBudget": 2605000
+  },
+  {
+    "id": "CLT-1022",
+    "name": "Yellowpine Outfitters",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.yellowpine-outfitters.example",
+    "phone": "206-555-0183",
+    "annualHiringBudget": 2240000
+  },
+  {
+    "id": "CLT-1023",
+    "name": "Dovetail Bank",
+    "type": "Prospect",
+    "website": "https://www.dovetail-bank.example",
+    "phone": "(206) 555-0103",
+    "annualHiringBudget": 2355000
+  },
+  {
+    "id": "CLT-1024",
+    "name": "Clearbrook Industries",
+    "industry": "Manufacturing",
+    "type": "prospect",
+    "website": "https://www.clearbrook-industries.example",
+    "phone": "612-555-0106",
+    "annualHiringBudget": 2355000
+  },
+  {
+    "id": "CLT-1025",
+    "name": "Eastwind Fulfillment",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.eastwind-fulfillment.example",
+    "phone": "919-555-0164",
+    "annualHiringBudget": 1275000
+  },
+  {
+    "id": "CLT-1026",
+    "name": "Silverleaf Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.silverleaf-manufacturing.example",
+    "phone": "(415) 555-0156",
+    "annualHiringBudget": 1900000
+  },
+  {
+    "id": "CLT-1027",
+    "name": "Ironwood Clinics",
+    "industry": "Healthcare",
+    "type": "Strategic",
+    "website": "https://www.ironwood-clinics.example",
+    "phone": "617.555.0182",
+    "annualHiringBudget": 2645000
+  },
+  {
+    "id": "CLT-1028",
+    "name": "Jasperline Water District",
+    "industry": "Public Sector",
+    "type": "Strategic",
+    "website": "https://www.jasperline-water-district.example",
+    "phone": "312-555-0109",
+    "annualHiringBudget": 575000
+  },
+  {
+    "id": "CLT-1029",
+    "name": "Foxglove Care Network",
+    "industry": "Healthcare",
+    "type": "Active",
+    "website": "https://www.foxglove-care-network.example",
+    "phone": "303-555-0179",
+    "annualHiringBudget": 1755000
+  },
+  {
+    "id": "CLT-1030",
+    "name": "Willowmere Bank",
+    "industry": "Finance",
+    "type": "Prospect",
+    "website": "https://www.willowmere-bank.example ",
+    "phone": "919-555-0151",
+    "annualHiringBudget": 3770000
+  },
+  {
+    "id": "CLT-1031",
+    "name": "Goldcrest Clinics",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.goldcrest-clinics.example",
+    "phone": "3035550116",
+    "annualHiringBudget": 850000
+  },
+  {
+    "id": "CLT-1032",
+    "name": "Lakeshore Financial  ",
+    "industry": "Finance",
+    "type": "Prospect",
+    "website": "https://www.lakeshore-financial.example",
+    "phone": "303-555-0120",
+    "annualHiringBudget": 1790000
+  },
+  {
+    "id": "CLT-1033",
+    "name": "Kingfisher Capital",
+    "industry": "Finance",
+    "type": "Active",
+    "website": "https://www.kingfisher-capital.example",
+    "phone": "702-555-0116",
+    "annualHiringBudget": 1870000
+  },
+  {
+    "id": "CLT-1034",
+    "name": "  Driftline Components",
+    "industry": "manufacturing",
+    "type": "Active",
+    "website": "https://www.driftline-components.example",
+    "phone": "415-555-0106",
+    "annualHiringBudget": 1810000
+  },
+  {
+    "id": "CLT-1035",
+    "name": "Bluewing Manufacturing",
+    "industry": null,
+    "type": "Strategic",
+    "phone": "312-555-0178",
+    "annualHiringBudget": "2295000"
+  },
+  {
+    "id": "CLT-1036",
+    "name": "Vireo Housing Authority",
+    "industry": "Public Sector",
+    "type": "Active",
+    "website": "https://www.vireo-housing-authority.example",
+    "phone": "1-206-555-0163",
+    "annualHiringBudget": 2820000
+  },
+  {
+    "id": "CLT-1037",
+    "name": "Flintlock Investments",
+    "industry": "Finance",
+    "type": "Active",
+    "website": "https://www.flintlock-investments.example",
+    "phone": "512-555-0156",
+    "annualHiringBudget": 830000
+  },
+  {
+    "id": "CLT-1038",
+    "name": "Dawnridge Power",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.dawnridge-power.example",
+    "phone": "612-555-0136",
+    "annualHiringBudget": 2285000
+  },
+  {
+    "id": "CLT-1039",
+    "name": "Kitefield Works",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.kitefield-works.example",
+    "phone": "(617) 555-0118",
+    "annualHiringBudget": 3185000
+  },
+  {
+    "id": "CLT-1040",
+    "name": "Oakmere Stores",
+    "industry": "Retail",
+    "type": "Strategic",
+    "website": "https://www.oakmere-stores.example",
+    "phone": "206-555-0180",
+    "annualHiringBudget": 3550000
+  },
+  {
+    "id": "CLT-1041",
+    "name": "Upwind Energy",
+    "industry": "Energy",
+    "type": "Active",
+    "website": "https://www.upwind-energy.example",
+    "phone": "617-555-0196",
+    "annualHiringBudget": 2240000
+  },
+  {
+    "id": "CLT-1042",
+    "name": "Brightpath Bank",
+    "industry": "FINANCE",
+    "type": "Prospect",
+    "website": "https://www.brightpath-bank.example",
+    "phone": "404-555-0175",
+    "annualHiringBudget": 1300000
+  },
+  {
+    "id": "CLT-1043",
+    "name": "Coralbay Retail",
+    "industry": "Retail",
+    "type": "Strategic",
+    "website": "https://www.coralbay-retail.example",
+    "phone": "415-555-0135",
+    "annualHiringBudget": 515000
+  },
+  {
+    "id": "CLT-1044",
+    "name": "Quarrybrook Cloud",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.quarrybrook-cloud.example",
+    "phone": "612.555.0169",
+    "annualHiringBudget": 265000
+  },
+  {
+    "id": "CLT-1045",
+    "name": "Inkwell Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.inkwell-manufacturing.example",
+    "phone": "512-555-0133",
+    "annualHiringBudget": 180000
+  },
+  {
+    "id": "CLT-1046",
+    "name": "Sablewood Utilities",
+    "industry": "Energy",
+    "type": "Prospect",
+    "website": "https://www.sablewood-utilities.example",
+    "phone": "303-555-0189",
+    "annualHiringBudget": null
+  },
+  {
+    "id": "CLT-1047",
+    "name": "Cinderfield Industries",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.cinderfield-industries.example",
+    "phone": "612-555-0153 x618",
+    "annualHiringBudget": 2500000
+  },
+  {
+    "id": "CLT-1048",
+    "name": "Xanthe Fulfillment",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.xanthe-fulfillment.example",
+    "phone": "(303) 555-0176",
+    "annualHiringBudget": 985000
+  },
+  {
+    "id": "CLT-1049",
+    "name": "Juniperline Stores",
+    "industry": "Retail",
+    "type": "Active",
+    "website": "https://www.juniperline-stores.example",
+    "phone": "415.555.0165",
+    "annualHiringBudget": "$1,845,000"
+  },
+  {
+    "id": "CLT-1050",
+    "name": "Greywater Water District",
+    "industry": "Public Sector",
+    "type": "Active",
+    "website": "https://www.greywater-water-district.example",
+    "phone": "617-555-0184",
+    "annualHiringBudget": "$3,155,000"
+  },
+  {
+    "id": "CLT-1051",
+    "name": "Ivyhill Distribution",
+    "industry": "Logistics",
+    "type": "Strategic",
+    "website": "https://www.ivyhill-distribution.example",
+    "phone": "312-555-0119",
+    "annualHiringBudget": 1830000
+  },
+  {
+    "id": "CLT-1052",
+    "name": "Yarrowmere Logistics",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.yarrowmere-logistics.example",
+    "phone": "617.555.0133",
+    "annualHiringBudget": 2105000
+  },
+  {
+    "id": "CLT-1053",
+    "name": "Riverbend Capital",
+    "industry": "Finance",
+    "type": "Active",
+    "website": "https://www.riverbend-capital.example",
+    "phone": "555-0189",
+    "annualHiringBudget": 820000
+  },
+  {
+    "id": "CLT-1054",
+    "name": "Lumenridge Water District",
+    "industry": "Public Sector",
+    "type": "Active",
+    "website": "https://www.lumenridge-water-district.example",
+    "phone": "206-555-0183",
+    "annualHiringBudget": 3665000
+  },
+  {
+    "id": "CLT-1055",
+    "name": "Violetta Systems",
+    "industry": "Technology",
+    "type": "Active",
+    "website": "https://www.violetta-systems.example",
+    "phone": "612-555-0110",
+    "annualHiringBudget": 1885000
+  },
+  {
+    "id": "CLT-1056",
+    "name": "Hazelwood Bank",
+    "industry": "Finance",
+    "type": "Active",
+    "website": "https://www.hazelwood-bank.example",
+    "phone": "415-555-0119",
+    "annualHiringBudget": 75000
+  },
+  {
+    "id": "CLT-1057",
+    "name": "Elderglen Cloud",
+    "industry": "Technology",
+    "type": "Active",
+    "website": "https://www.elderglen-cloud.example",
+    "phone": "(303) 555-0188",
+    "annualHiringBudget": 2955000
+  },
+  {
+    "id": "CLT-1058",
+    "name": "Peregrine Care Network",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.peregrine-care-network.example",
+    "phone": "617-555-0137",
+    "annualHiringBudget": 1460000
+  },
+  {
+    "id": "CLT-1059",
+    "name": "Quillfeather Health",
+    "industry": "Healthcare",
+    "type": "Active",
+    "website": "https://www.quillfeather-health.example",
+    "phone": "9195550140",
+    "annualHiringBudget": 3565000
+  },
+  {
+    "id": "CLT-1060",
+    "name": "Pinecrest Industries",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": "https://www.pinecrest-industries.example",
+    "phone": "404-555-0181",
+    "annualHiringBudget": 575000
+  },
+  {
+    "id": "CLT-1061",
+    "name": "VIREO HOUSING AUTHORITY",
+    "industry": "Public Sector",
+    "type": "Active",
+    "website": "https://www.vireo-housing-authority.example",
+    "phone": "303-555-0141",
+    "annualHiringBudget": 2820000
+  },
+  {
+    "id": "CLT-1062",
+    "name": "goldcrest clinics ",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": null,
+    "phone": "512-555-0110",
+    "annualHiringBudget": null
+  },
+  {
+    "id": "CLT-1063",
+    "name": " Peregrine Care Network",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.peregrine-care-network.example",
+    "phone": "702-555-0182",
+    "annualHiringBudget": 1460000
+  },
+  {
+    "id": "CLT-1064",
+    "name": "redfern industries",
+    "industry": "Manufacturing",
+    "type": "Active",
+    "website": null,
+    "phone": "612-555-0132",
+    "annualHiringBudget": 1660000
+  }
+]

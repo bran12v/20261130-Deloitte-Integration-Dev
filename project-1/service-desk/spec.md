@@ -1,0 +1,358 @@
+# Project 1: Ticket Desk, a Service Desk System for Keystack Managed IT
+
+You will build a working service desk system on your own, from an empty folder to a demo, over three weeks: an Express API, a Postgres database, and an Angular client, all running on your laptop. It is the first time you design and ship a whole system instead of finishing exercises inside one.
+
+**What a service desk system is.** A service desk system is the system an IT support team lives in. It answers three questions: *who do we support* (clients), *who asks us for help* (requesters), and *what is broken, and where does the fix stand* (tickets moving from new through triage to resolved). Week 08 of this program is Salesforce development, and Salesforce's service product runs on this same model with standard objects: your client is a Salesforce Account, your requester is a Contact at that Account, and your ticket is a Case, which looks up both its Account and its Contact and carries a Status picklist. When you open a Salesforce org in Week 08, you will already know its data model.
+
+---
+
+## The Scenario
+
+Keystack Managed IT runs the computers, networks, and email for about sixty small offices: law firms, dental practices, accounting firms, architects, and others. Clients pay a monthly retainer, and Keystack bills each resolved ticket on top of it. Its service desk has tracked every client and ticket in a shared spreadsheet for six years. Leadership wants a real system: one place to see every client, the people there who ask for help, and every ticket in the queue, plus a ticket-status view that shows how much billable work sits at each status.
+
+You are the engineer. Service Desk Operations has handed you a full export of the old tracker (`resources/`), with a note warning that the data is messy. Your system must import that export, clean what can be cleaned, reject what cannot, and report exactly what it did.
+
+---
+
+## Prerequisites
+
+- **Tools:** Node.js 26 LTS (24.15 or later also works), Postgres 18, Postman, VS Code, Git, and a GitHub account. These are the tools you installed in Weeks 01 and 02.
+- **Pinned packages:** use exactly these versions, with `--save-exact`:
+
+| Where | Install command |
+|-------|-----------------|
+| `api/` | `npm install express@5.3.0 zod@4.6.7 pg@8.23.1 --save-exact` |
+| `api/` | `npm install prettier@3.10.1 --save-dev --save-exact` |
+| `web/` | `npx @angular/cli@22.2.7 new web --test-runner=karma --style=css --ssr=false --skip-install`, run from `service-desk-project/` |
+| `web/` | `npm install @angular/common@22.2.6 @angular/compiler@22.2.6 @angular/core@22.2.6 @angular/forms@22.2.6 @angular/platform-browser@22.2.6 @angular/router@22.2.6 @angular/build@22.2.7 @angular/cli@22.2.7 @angular/compiler-cli@22.2.6 --save-exact`, run from `web/`. This one command installs everything; do not run a plain `npm install` first |
+| `web/` | `npm install @angular/material@22.2.6 @angular/cdk@22.2.6 --save-exact`, then `npx ng add @angular/material@22.2.6 --theme=azure-blue --skip-confirmation` |
+
+> **Where to do this project.** Create a new **private** GitHub repository named `service-desk-project`, separate from `mean-labs`, and clone it **beside** your `mean-labs` folder, not inside it. It holds two projects, `api/` and `web/`, plus your `README.md` and `DESIGN.md` at the root. It becomes a portfolio piece, so commit early and often with meaningful messages.
+
+```
+service-desk-project/
+├── README.md          # how to run it from a clean clone
+├── DESIGN.md          # ERD, endpoint table, design decisions
+├── .gitignore         # node_modules/, .env, dist/, .angular/
+├── api/               # Express 5 + pg
+│   ├── data/          # the four export files, copied unchanged
+│   └── db/migrations/ # 001-..., 002-...
+└── web/               # Angular 22
+```
+
+Inside `api/` and `web/`, organize files the way the Week 01–03 lectures did (`app.js`, `server.js`, `routes/`, `lib/`, `middleware/`; Angular feature folders). You decide the details.
+
+---
+
+## The Data Model
+
+```
+┌──────────────────────┐ 1          * ┌──────────────────────┐
+│       clients        │─────────────▶│      requesters      │
+│  CLI-1001 ...        │              │  REQ-2001 ...        │
+└──────────────────────┘              └──────────────────────┘
+           │ 1                                   ▲ 0..1
+           │                                     │ requester
+           │ *                                   │
+┌──────────────────────┐                         │
+│       tickets        │─────────────────────────┘
+│  TKT-3001 ...        │ *
+└──────────────────────┘
+```
+
+- A **client** has many requesters and many tickets (two one-to-many relationships).
+- A **ticket** belongs to exactly one client, and may name one **requester** (a many-to-one relationship), who must work at that same client.
+
+### Data dictionary
+
+The JSON field names below are the API contract. Column names in Postgres are yours to choose (snake_case, as in Week 02). Every resource also has server-managed `createdAt` and `updatedAt` timestamps.
+
+**Client**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `CLI-` followed by 4 digits; issued by the database for new clients |
+| `name` | string | Required, 1–120 characters, trimmed; **unique ignoring case** (`Calloway Architects` and `calloway architects` are the same client) |
+| `industry` | string or null | One of `Legal`, `Dental`, `Accounting`, `Architecture`, `Real Estate`, `Nonprofit`, `Manufacturing`, `Hospitality` |
+| `type` | string | One of `Managed Services`, `Break-Fix`, `Co-Managed` |
+| `website` | string or null | Up to 200 characters |
+| `phone` | string or null | Stored as `NNN-NNN-NNNN` |
+| `monthlyRetainer` | number or null | Whole dollars, ≥ 0 |
+
+**Requester**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `REQ-` + 4 digits |
+| `clientId` | string | Required; must reference an existing client |
+| `firstName`, `lastName` | string | Required, 1–60 characters, trimmed |
+| `email` | string or null | Valid email, stored lowercase, **unique** when present |
+| `phone` | string or null | Stored as `NNN-NNN-NNNN` |
+| `title` | string or null | Up to 100 characters (the person's job title) |
+
+**Ticket**
+
+| Field | Type | Rules |
+|-------|------|-------|
+| `id` | string | `TKT-` + 4 digits |
+| `clientId` | string | Required; must reference an existing client |
+| `clientName` | string | Read-only; returned on every read (a join), ignored on writes |
+| `requesterId` | string or null | If present, must be a requester **at the same client** |
+| `title` | string | Required, 1–120 characters |
+| `status` | string | One of `New`, `Triaged`, `In Progress`, `Waiting on Client`, `Resolved`, `Cancelled`, in that order. The first four are **open** |
+| `billableAmount` | number | Required, ≥ 0, at most 2 decimal places; **`Resolved` requires `billableAmount > 0`** |
+| `dueDate` | string | `YYYY-MM-DD` |
+
+> **Aside — Why fix the contract before you write code.** In a real team, the API contract is what the front-end developer, the tester, and the integration partner build against while you are still writing the back end. Fixing field names on day one also means the instructor can test every trainee's API with the same requests. Inside that contract every decision is yours: table names, how you enforce "unique ignoring case", where each rule lives (zod, SQL constraint, or both), and how you structure the code.
+
+---
+
+## Importing the Legacy Export
+
+Your `npm run seed` script reads the four files from `api/data/`, normalizes every record, and inserts the survivors **in one transaction**. Either the whole import lands or none of it does. Running it twice must give the same result, so it deletes existing rows first (tickets, then requesters, then clients) inside the same transaction. Ticket interactions are imported only if you build that stretch goal.
+
+Process each file in order (clients, then requesters, then tickets) and each record in file order. Apply these rules exactly, because the expected counts below depend on them.
+
+**Every record:** trim every string; a string that is empty after trimming counts as missing.
+
+**Clients**
+1. `name` missing: reject as `missing_field`.
+2. Same name as a client already kept, ignoring case: **merge**. Do not insert it. Remember that its id now means the kept client's id, because requesters and tickets in the later files still point at the duplicate's id.
+3. `industry`: match the list ignoring case. Missing or unrecognized: `null`.
+4. `type`: match the list ignoring case. Missing or unrecognized: `Break-Fix`.
+5. `monthlyRetainer`: a number, or a string such as `"$14,500"`; strip `$` and `,` before converting. Missing: `null`.
+6. `phone`: keep only the digits. If 11 digits starting with `1`, drop the `1`. Exactly 10 digits: format as `NNN-NNN-NNNN`. Anything else: `null`.
+
+**Requesters**
+1. `firstName` or `lastName` missing: reject as `missing_field`.
+2. Replace a merged client id with the kept client's id. If the client still does not exist: reject as `unknown_client`.
+3. `email`: lowercase. Missing: `null`. Already used by a requester you kept: reject as `duplicate_email`.
+4. `phone`: the client phone rule.
+
+**Tickets**
+1. `title`, `status`, `billableAmount`, or `dueDate` missing: reject as `missing_field`.
+2. Replace a merged client id with the kept client's id. Unknown client: reject as `unknown_client`.
+3. `status`: replace `-` and `_` with spaces, collapse repeated spaces, then match the list ignoring case. No match: reject as `invalid_status`.
+4. `billableAmount`: the `monthlyRetainer` conversion. Negative: reject as `negative_amount`. `Resolved` with `0`: reject as `resolved_zero` (the export has none, but the rule exists).
+5. `dueDate`: accept `YYYY-MM-DD`, an ISO timestamp (keep the first 10 characters), or `MM/DD/YYYY`.
+6. `requesterId`: if it names a requester you did not keep, or a requester at a different client (after merging), set it to `null` and count it as **cleared**. The ticket itself still loads.
+
+### Expected result
+
+Your seed script prints a summary. The wording is yours, but the numbers must match:
+
+```
+clients:     64 read, 60 loaded, 4 merged into an existing client
+requesters: 275 read, 263 loaded, 12 rejected (missing_field 3, unknown_client 6, duplicate_email 3)
+tickets:    182 read, 170 loaded, 12 rejected (missing_field 4, unknown_client 3, invalid_status 2, negative_amount 3)
+            9 requesters cleared
+```
+
+Two more checks after seeding. The merged client `Calloway Architects` (`CLI-1020`) has **7** requesters and **4** tickets, including `REQ-2100` and `TKT-3122`, which the export filed under its duplicate `CLI-1063`. And `REQ-2231`, whose email is an uppercase copy of `REQ-2023`'s, is rejected.
+
+> **Aside — Merge, reject, or repair.** Each rule above is a business decision, made here on Service Desk Operations' behalf. Merging duplicates keeps the ticket history attached to both copies of a client. Rejecting an orphan requester loses a person, but inventing a client for them would be worse. Clearing a bad requester keeps a real, billable ticket in the queue. Real migrations always produce a list like this, and the engineer who writes it down, and prints counts that prove it ran, is the one people trust. In `DESIGN.md`, name one rule you would push back on and say why.
+
+> **Tip:** write the normalization as pure functions in their own module (`lib/normalize.js`) the first week, while the API still runs in memory. Your seed script imports the same module in Week 02 Friday. This is the move Week 01's `lib/normalize.js` and Week 02's Postgres store made: the rules stay put, only the storage changes.
+
+---
+
+## API Requirements (`api/`)
+
+Use the Week 01–02 architecture: an app factory (`createApp`) that does not listen, a `server.js` that does, one router per resource, async store classes with the same method names in memory and in Postgres, zod schemas shared by `POST` and `PUT`, custom error classes, and one error-handling middleware. Configuration comes from `.env` through `node --env-file` (`PORT`, `DATABASE_URL`, `CORS_ORIGIN`); commit `.env.example`, never `.env`.
+
+### Endpoints
+
+| Method and path | Success | Notes |
+|-----------------|---------|-------|
+| `GET /health` | 200 | `{ "status": "ok" }` |
+| `GET /clients` | 200 | `?q=` (case-insensitive name contains), `?industry=`, `?type=`, `?limit=`, `?offset=` |
+| `GET /clients/:id` | 200 | |
+| `GET /clients/:id/requesters` | 200 | `{ count, items }` for one client |
+| `GET /clients/:id/tickets` | 200 | `{ count, items }` for one client |
+| `POST /clients` | 201 | `Location` header |
+| `PUT /clients/:id` | 200 | Full replace |
+| `DELETE /clients/:id` | 204 | **409** while the client has requesters or tickets |
+| `GET /requesters` | 200 | `?clientId=`, `?q=` (first or last name contains), `?limit=`, `?offset=` |
+| `GET /requesters/:id`, `POST /requesters`, `PUT /requesters/:id` | 200 / 201 / 200 | |
+| `DELETE /requesters/:id` | 204 | Tickets that named this requester keep loading, with `requesterId: null` |
+| `GET /tickets` | 200 | `?status=`, `?clientId=`, `?limit=`, `?offset=` |
+| `GET /tickets/:id`, `POST /tickets`, `PUT /tickets/:id`, `DELETE /tickets/:id` | 200 / 201 / 200 / 204 | |
+| `GET /reports/ticket-status` | 200 | See below |
+
+**Pagination.** Paged lists return `{ count, total, limit, offset, items }`, as in Week 01. Default `limit` 20, maximum 200, minimum 1; `offset` ≥ 0; anything else is a 400. Sort by a stable order (name then id for clients and requesters, `dueDate` then id for tickets) so paging never repeats or skips a row.
+
+**Status codes.** Use the Week 01 contract: 400 for any bad input (`{ "error": "validation_failed", "field": "...", "message": "..." }`), 404 for an unknown id, 409 when the request is well-formed but breaks a business rule or a uniqueness rule, 500 only for bugs. Specifically:
+
+| Situation | Status | `field` |
+|-----------|--------|---------|
+| `clientId` that does not exist on a requester or ticket | 400 | `clientId` |
+| `requesterId` that does not exist, or works at another client | 400 | `requesterId` |
+| Client name already taken (ignoring case) | 409 | |
+| Requester email already taken | 409 | |
+| `Resolved` with `billableAmount` 0 | 409 | |
+| Deleting a client that still has requesters or tickets | 409 | |
+| A query parameter repeated (`?status=a&status=b`) | 400 | the parameter |
+
+### The ticket-status report
+
+`GET /reports/ticket-status` is computed in SQL with `GROUP BY`, not in JavaScript. It returns all six statuses in order, **including statuses with no tickets** (count 0, amount 0), plus open totals:
+
+```json
+{
+  "statuses": [
+    { "status": "New", "count": 35, "amount": 23225 },
+    { "status": "Triaged", "count": 19, "amount": 17500 },
+    { "status": "In Progress", "count": 26, "amount": 21025 },
+    { "status": "Waiting on Client", "count": 13, "amount": 6825 },
+    { "status": "Resolved", "count": 43, "amount": 34600 },
+    { "status": "Cancelled", "count": 34, "amount": 28575 }
+  ],
+  "open": { "count": 93, "amount": 68575 }
+}
+```
+
+These are the numbers for a freshly seeded database. `count` and `amount` are JSON numbers, not strings. `amount` is the sum of `billableAmount`.
+
+> **Aside — Why the report belongs in SQL.** You could fetch 170 rows and `reduce` them in JavaScript, and with 170 rows it would even be fast. But the database already has the rows, an index, and an engine built for set-based aggregation. Week 02 Thursday rebuilt the billing report as one query for the same reason. The hard part is the zero rows: `GROUP BY` only produces groups for values that exist. A small list of the six statuses, `LEFT JOIN`ed to tickets, is one way to solve it.
+
+### Database
+
+- Database `service_desk`, owned by the `mean` role from Week 02. Create it once with `psql -U postgres -c "CREATE DATABASE service_desk OWNER mean"`. `DATABASE_URL=postgres://mean:mean@localhost:5432/service_desk`.
+- Schema changes live in numbered migration files run by your own runner (`npm run migrate`), as in Week 02 Friday: `001-...sql` for tables, keys, `CHECK`, `UNIQUE`, and foreign keys; `002-...sql` for indexes on every foreign-key column.
+- New ids come from sequences, as Week 02 did with `TE-` ids. Start each sequence above the highest id in the export (clients 1101, requesters 2301, tickets 3201) so new rows never collide with imported ones.
+- Every query is parameterized (`$1`, `$2`). No string-built SQL anywhere.
+- Enforce every rule you can in the schema as well as in zod. The database is the last line of defense when someone bypasses the API.
+
+> **Tip:** two constraints in this schema go beyond Week 02's examples. "Unique ignoring case" is a unique index on an expression: `CREATE UNIQUE INDEX clients_name_lower_key ON clients (lower(name));`. "Clear the requester when the requester is deleted" is a foreign-key action: `REFERENCES requesters (id) ON DELETE SET NULL`. "The requester works at the same client" cannot be a simple `CHECK`, because it involves two tables, so the API enforces it.
+
+---
+
+## Front-End Requirements (`web/`)
+
+An Angular 22 standalone application, built the Week 03 way: signals for component state, `inject()` for services, typed models in a `models.ts`, `HttpClient` services, typed reactive forms, the built-in control flow (`@if`, `@for`), Angular Material, and `environment.ts` holding `apiBaseUrl: 'http://localhost:3000'`.
+
+### Pages
+
+| Route | Page | Must do |
+|-------|------|---------|
+| `/` | Redirect | To `/dashboard` |
+| `/dashboard` | Ticket-status dashboard (**lazy-loaded**) | One card per status with count and billable amount (`currency` pipe), open totals; each card links to the tickets list filtered by that status |
+| `/clients` | Clients list | Material table with sort and paginator; name search; industry filter; row click opens the detail; "New client" button |
+| `/clients/new`, `/clients/:id/edit` | Client form | Create and edit; native `<select>` for industry and type |
+| `/clients/:id` | Client detail | Client fields; **its requesters** and **its tickets** in two tables; Edit, Delete, Add requester, Add ticket |
+| `/clients/:id/requesters/new`, `/requesters/:id/edit` | Requester form | Create (client pre-filled from the route) and edit |
+| `/tickets` | Tickets list | Material table with sort and paginator; status filter that also reads `?status=` from the URL; client name links to the client |
+| `/tickets/new`, `/tickets/:id/edit` | Ticket form | Client `<select>`; a requester `<select>` that **reloads with the chosen client's requesters** whenever the client changes; native `<input type="date">` for the due date |
+| `**` | Not found | |
+
+### Behavior
+
+- **Forms.** Client-side validators mirror the data dictionary (required, lengths, `billableAmount ≥ 0`, phone pattern). When the API answers 400 or 409, the message appears on the matching control (`setErrors`), not only in a banner. A form with unsaved changes asks before navigating away (`canDeactivate`).
+- **Deletes.** Confirm in a `MatDialog`. A 409 (a client that still has requesters) appears as a readable `MatSnackBar` message, not as a silent failure.
+- **States.** Every list shows a loading state, an empty state ("No tickets waiting on the client"), and an error state. Rendering never throws on a `null` phone, a `null` industry, or a missing requester.
+- **Interceptor.** One functional interceptor prefixes `apiBaseUrl` onto relative URLs and shows a snackbar when the API is unreachable (status 0) or answers 5xx.
+- **Formatting.** Money with the `currency` pipe, dates with the `date` pipe.
+
+> **Aside — The dependent dropdown.** The requester list depends on the client. Every time the client control changes, fetch that client's requesters and drop any response still in flight for the previous client. Week 03 Wednesday taught the operator built for exactly this: `switchMap`. Also clear the selected requester when the client changes, or you will file a ticket for someone at the wrong office and meet your own 400.
+
+---
+
+## Testing Requirements
+
+- **API: checked by hand in Postman.** Against a freshly seeded database, send at least one request to every endpoint and one for every row of the status-code table above, and confirm the status code and body. Nothing from Postman is submitted; the instructor repeats a sample of these requests when grading.
+- **Web: Jasmine specs** that pass with `npx ng test --watch=false --browsers=ChromeHeadless`: at least **8** `it` blocks across at least **3** spec files, covering all three styles from Week 03 Thursday:
+  1. a pure function, tested as a function (for example, a helper that totals open statuses or picks a status's badge color);
+  2. a component with `TestBed` (for example, the dashboard renders one card per status from a stubbed service);
+  3. a service with `HttpTestingController` (for example, `list({ q: 'calloway' })` sends `GET /clients?q=calloway`).
+- Name every `it` as a full sentence. Edge cases first.
+
+---
+
+## Documentation Requirements
+
+**`README.md`** at the repo root: what the system is, prerequisites with versions, and the exact steps from a clean clone to a running app: create the database, copy `.env.example` to `.env`, `npm install`, `npm run migrate`, `npm run seed`, start the API, start the web app. A reviewer follows it word for word on demo day.
+
+**`DESIGN.md`** at the repo root:
+1. An ASCII diagram of your tables, keys, and foreign keys.
+2. Your endpoint table.
+3. At least **six design decisions**, each stated in one sentence with a one-sentence justification. Choose from these or add your own:
+   - Where each business rule is enforced (zod, SQL, or both), and why.
+   - `ON DELETE SET NULL` versus blocking the delete of a requester who is named on a ticket.
+   - What happens to a requester's tickets when the requester moves to another client (`PUT` with a new `clientId`).
+   - Filtering in SQL versus in JavaScript, for one specific endpoint.
+   - Client-side versus server-side sorting and paging in the Material tables.
+   - Signal versus observable for one specific piece of state in the Angular app.
+   - One import rule you would push back on with Service Desk Operations.
+
+---
+
+## Common Gotchas
+
+| Symptom | Fix |
+|---------|-----|
+| `billableAmount` comes back as `"475.00"` and the dashboard total reads `023225.00…` | `pg` returns `numeric` as a string. Convert in your row mapper with `Number(...)`, as Week 02 Friday did for hours. |
+| A due date comes back one day earlier than you stored | The `DATE` time-zone trap. Register the `DATE` type parser that returns the raw string, as in Week 02 Friday. |
+| `total` or `count` is a string | `count(*)` is `bigint`. Cast in SQL: `count(*)::int`. |
+| Seed fails with `23503` on requesters | Insert clients before requesters, and requesters before tickets, and merge duplicate client ids *before* checking that the client exists. |
+| Seed reports 13 requesters cleared instead of 9 | You compared the requester's client with the ticket's client *before* replacing the ticket's merged client id. Replace first, then compare. |
+| `duplicate key value violates unique constraint "clients_name_lower_key"` reaches the caller as 500 | Map Postgres error code `23505` to a 409 in your error handler, alongside the `23503` mapping from Week 02. |
+| New client ids skip a number (`CLI-1102` after a failed insert) | Normal. Sequences are not rolled back with a failed transaction. Ids are identifiers, not counters. |
+| Browser console: `blocked by CORS policy` | `CORS_ORIGIN=http://localhost:4200` in the API's `.env`, and the middleware answers `OPTIONS` with 204. Postman works either way, because only browsers enforce CORS. |
+| `?status=New&status=Triaged` returns 500 | Express 5 parses a repeated key into an array. Reject anything that is not a single string with a 400. |
+| The requester dropdown shows the previous client's people | Use `switchMap` on the client control's `valueChanges`, and reset the requester control. |
+| Material table does not sort or page | Assign `dataSource.sort` and `dataSource.paginator` in `ngAfterViewInit`, from `viewChild.required(MatSort)` and `viewChild.required(MatPaginator)`, as in Week 03 Friday. In the constructor the template does not exist yet. |
+| `npm install` after `ng new` fails with `ERESOLVE` | Pin the Angular packages right after `ng new --skip-install`, before the first plain `npm install`, exactly in the order shown under Prerequisites. |
+| A `POST /clients` that returned 201 earlier now returns 409 | You sent the same client name twice, and names are unique ignoring case. Change the name, or run `npm run seed` to start from clean data. |
+
+---
+
+## Stretch Goals
+
+None of these is required to pass. Each is genuinely hard and can lift a rubric band to Exceeds.
+
+1. **Ticket interactions.** Import `ticket-interactions.json`. Reject an interaction whose requester was not kept (`unknown_requester`), clear a `ticketId` that was not kept, match `type` (`Phone`, `Email`, `Remote Session`) ignoring case, and accept `occurredAt` as an ISO timestamp or as `YYYY-MM-DD HH:mm` in UTC. Expect 420 read, 397 loaded, 23 rejected, 5 ticket links cleared. Then add `/requesters/:id/ticket-interactions` and `POST /ticket-interactions`, and build a requester detail page with a timeline.
+2. **Kanban ticket board.** Tickets as cards in status columns, moved with buttons or drag-and-drop, with an optimistic update that rolls back when the API refuses (a `Resolved` with billable amount 0).
+3. **Optimistic concurrency.** `PUT` requires the `updatedAt` the caller last saw. If the row changed since, answer 409 and show "Someone else edited this ticket" in the form.
+4. **API specs with Jasmine and supertest.** Call `createApp` with an in-memory store and cover the status-code table.
+5. **Server-side paging and sorting** for tickets, driven by the Material paginator and sort events.
+6. **Run it in containers.** After Week 04 Tuesday, a `compose.yaml` that starts Postgres, runs migrations and the seed, and serves the API and the built Angular app behind nginx.
+
+---
+
+## What to Turn In
+
+- **Deliverables:**
+  1. The `service-desk-project` GitHub repository, with `api/`, `web/`, `README.md`, and `DESIGN.md`.
+  2. A 10-minute live demo on Week 04 Friday afternoon (see [rubric.md](../rubric.md) for the demo script).
+- **Submission:** add your instructor as a collaborator on the private repository and submit its URL. The commit at the code-freeze time your instructor announces is the one graded.
+- **Done when:**
+  - [ ] Following `README.md` from a clean clone produces a running API and web app.
+  - [ ] `npm run seed` prints the expected counts.
+  - [ ] `GET /reports/ticket-status` matches the numbers above on a fresh seed.
+  - [ ] `npx ng test --watch=false --browsers=ChromeHeadless` passes with at least 8 specs.
+  - [ ] Every page in the Pages table works, including delete with a 409, a server error shown on a form field, and the dependent requester dropdown.
+  - [ ] `DESIGN.md` states at least six decisions with justifications.
+
+---
+
+## Quick Command Reference
+
+| Command (directory) | What it does |
+|---------------------|--------------|
+| `npm run dev` (`api/`) | Start the API with `--watch` and `--env-file=.env` |
+| `npm run migrate` (`api/`) | Apply pending migrations |
+| `npm run seed` (`api/`) | Reload the export into a clean database |
+| `psql -U mean -d service_desk` | Open a SQL prompt on the project database |
+| `npx ng serve` (`web/`) | Serve the Angular app on `http://localhost:4200` |
+| `npx ng test --watch=false --browsers=ChromeHeadless` (`web/`) | Run the Jasmine specs once in headless Chrome |
+| `npx ng build` (`web/`) | Production build; catches template type errors `serve` may let slide |
+
+---
+
+## Troubleshooting
+
+- **The API starts, then exits with `ECONNREFUSED 127.0.0.1:5432`.** Postgres is not running, or `DATABASE_URL` points at the wrong port. Start the Postgres service, and check `.env`.
+- **`password authentication failed for user "mean"`.** The role exists with a different password, or not at all. Recreate it as the Week 02 Thursday lecture did, then `CREATE DATABASE service_desk OWNER mean`.
+- **`relation "clients" does not exist`.** You seeded before migrating, or migrated a different database. Run `npm run migrate`, then `npm run seed`.
+- **The Angular app shows the error snackbar on every page.** The API is not running on the port in `environment.ts`, or CORS is refusing the request. Open the browser's Network tab: a request with status 0 and a CORS message in the Console means CORS; `ERR_CONNECTION_REFUSED` means the API is down.
+- **Stuck for more than 30 minutes on one thing.** Write down what you expected, what happened, and what you tried, then ask. That habit is part of the job, not a failure.

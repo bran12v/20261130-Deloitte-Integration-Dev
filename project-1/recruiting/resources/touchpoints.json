@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "TPT-40001",
+    "hiringManagerId": "HMG-2227",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-01T16:16:51Z"
+  },
+  {
+    "id": "TPT-40002",
+    "hiringManagerId": "HMG-2037",
+    "requisitionId": "REQ-3038",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-02T10:50:42Z"
+  },
+  {
+    "id": "TPT-40003",
+    "hiringManagerId": "HMG-2066",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-05-02T12:28:46Z"
+  },
+  {
+    "id": "TPT-40004",
+    "hiringManagerId": "HMG-2285",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-05-02T18:05:26Z"
+  },
+  {
+    "id": "TPT-40005",
+    "hiringManagerId": "HMG-2035",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-03T13:53:58Z"
+  },
+  {
+    "id": "TPT-40006",
+    "hiringManagerId": "HMG-2188",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-05-03T23:11:09Z"
+  },
+  {
+    "id": "TPT-40007",
+    "hiringManagerId": "HMG-2155",
+    "requisitionId": "REQ-3153",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-04T18:55:28Z"
+  },
+  {
+    "id": "TPT-40008",
+    "hiringManagerId": "HMG-2246",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-05-05T02:43:57Z"
+  },
+  {
+    "id": "TPT-40009",
+    "hiringManagerId": "HMG-2223",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-05-05T09:26:31Z"
+  },
+  {
+    "id": "TPT-40010",
+    "hiringManagerId": "HMG-2130",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-05-05T20:21:39Z"
+  },
+  {
+    "id": "TPT-40011",
+    "hiringManagerId": "HMG-2204",
+    "requisitionId": "REQ-3069",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-06T03:15:00Z"
+  },
+  {
+    "id": "TPT-40012",
+    "hiringManagerId": "HMG-2045",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-06T06:30:55Z"
+  },
+  {
+    "id": "TPT-40013",
+    "hiringManagerId": "HMG-2007",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-06T10:44:23Z"
+  },
+  {
+    "id": "TPT-40014",
+    "hiringManagerId": "HMG-2231",
+    "requisitionId": "REQ-3029",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-07 06:33"
+  },
+  {
+    "id": "TPT-40015",
+    "hiringManagerId": "HMG-2064",
+    "requisitionId": "REQ-3158",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-05-08T12:58:02Z"
+  },
+  {
+    "id": "TPT-40016",
+    "hiringManagerId": "HMG-2078",
+    "requisitionId": "REQ-3119",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-05-08T15:42:17Z"
+  },
+  {
+    "id": "TPT-40017",
+    "hiringManagerId": "HMG-2218",
+    "requisitionId": "REQ-3086",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-05-09T00:47:16Z"
+  },
+  {
+    "id": "TPT-40018",
+    "hiringManagerId": "HMG-2065",
+    "requisitionId": "REQ-3153",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-05-09T17:52:19Z"
+  },
+  {
+    "id": "TPT-40019",
+    "hiringManagerId": "HMG-2108",
+    "requisitionId": "REQ-3031",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-10T01:57:01Z"
+  },
+  {
+    "id": "TPT-40020",
+    "hiringManagerId": "HMG-2254",
+    "requisitionId": "REQ-3110",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-05-10T22:38:40Z"
+  },
+  {
+    "id": "TPT-40021",
+    "hiringManagerId": "HMG-2282",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-05-11T01:11:47Z"
+  },
+  {
+    "id": "TPT-40022",
+    "hiringManagerId": "HMG-2010",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-05-11T01:21:32Z"
+  },
+  {
+    "id": "TPT-40023",
+    "hiringManagerId": "HMG-2056",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-12T04:21:36Z"
+  },
+  {
+    "id": "TPT-40024",
+    "hiringManagerId": "HMG-2133",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-05-13T15:30:24Z"
+  },
+  {
+    "id": "TPT-40025",
+    "hiringManagerId": "HMG-2265",
+    "requisitionId": "REQ-3079",
+    "type": "call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-13T15:33:17Z"
+  },
+  {
+    "id": "TPT-40026",
+    "hiringManagerId": "HMG-2300",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-13T16:11:29Z"
+  },
+  {
+    "id": "TPT-40027",
+    "hiringManagerId": "HMG-2223",
+    "requisitionId": "REQ-3179",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-05-14T04:23:14Z"
+  },
+  {
+    "id": "TPT-40028",
+    "hiringManagerId": "HMG-2255",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-14T04:33:40Z"
+  },
+  {
+    "id": "TPT-40029",
+    "hiringManagerId": "HMG-2040",
+    "requisitionId": "REQ-3056",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-05-14T05:41:00Z"
+  },
+  {
+    "id": "TPT-40030",
+    "hiringManagerId": "HMG-2196",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-14T19:01:58Z"
+  },
+  {
+    "id": "TPT-40031",
+    "hiringManagerId": "HMG-2160",
+    "requisitionId": "REQ-3163",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-14T20:32:51Z"
+  },
+  {
+    "id": "TPT-40032",
+    "hiringManagerId": "HMG-2220",
+    "requisitionId": null,
+    "type": "EMAIL ",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-15T01:58:37Z"
+  },
+  {
+    "id": "TPT-40033",
+    "hiringManagerId": "HMG-2103",
+    "requisitionId": "REQ-3056",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-15T12:10:08Z"
+  },
+  {
+    "id": "TPT-40034",
+    "hiringManagerId": "HMG-2266",
+    "requisitionId": "REQ-3036",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-05-15T12:33:37Z"
+  },
+  {
+    "id": "TPT-40035",
+    "hiringManagerId": "HMG-2019",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-15T13:47:47Z"
+  },
+  {
+    "id": "TPT-40036",
+    "hiringManagerId": "HMG-2097",
+    "requisitionId": "REQ-3058",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-05-16T00:13:36Z"
+  },
+  {
+    "id": "TPT-40037",
+    "hiringManagerId": "HMG-2205",
+    "requisitionId": null,
+    "type": "call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-17T20:03:45Z"
+  },
+  {
+    "id": "TPT-40038",
+    "hiringManagerId": "HMG-2108",
+    "requisitionId": "REQ-3031",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-18T15:47:53Z"
+  },
+  {
+    "id": "TPT-40039",
+    "hiringManagerId": "HMG-2133",
+    "requisitionId": "REQ-3145",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-05-18T23:53:46Z"
+  },
+  {
+    "id": "TPT-40040",
+    "hiringManagerId": "HMG-2177",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-05-19T00:25:29Z"
+  },
+  {
+    "id": "TPT-40041",
+    "hiringManagerId": "HMG-2263",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-05-19T03:00:41Z"
+  },
+  {
+    "id": "TPT-40042",
+    "hiringManagerId": "HMG-2155",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-05-19T14:26:12Z"
+  },
+  {
+    "id": "TPT-40043",
+    "hiringManagerId": "HMG-2080",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-05-19T14:38:34Z"
+  },
+  {
+    "id": "TPT-40044",
+    "hiringManagerId": "HMG-2263",
+    "requisitionId": "REQ-3052",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-05-19T16:14:20Z"
+  },
+  {
+    "id": "TPT-40045",
+    "hiringManagerId": "HMG-2218",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-05-20T11:23:52Z"
+  },
+  {
+    "id": "TPT-40046",
+    "hiringManagerId": "HMG-2179",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-05-20T13:01:49Z"
+  },
+  {
+    "id": "TPT-40047",
+    "hiringManagerId": "HMG-2153",
+    "requisitionId": "REQ-3172",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-05-20T14:07:17Z"
+  },
+  {
+    "id": "TPT-40048",
+    "hiringManagerId": "HMG-2014",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-05-20T18:25:23Z"
+  },
+  {
+    "id": "TPT-40049",
+    "hiringManagerId": "HMG-2157",
+    "requisitionId": "REQ-3181",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-05-22T21:14:18Z"
+  },
+  {
+    "id": "TPT-40050",
+    "hiringManagerId": "HMG-2235",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-05-23T02:37:09Z"
+  },
+  {
+    "id": "TPT-40051",
+    "hiringManagerId": "HMG-2250",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-23T03:37:01Z"
+  },
+  {
+    "id": "TPT-40052",
+    "hiringManagerId": "HMG-2139",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-23T05:36:05Z"
+  },
+  {
+    "id": "TPT-40053",
+    "hiringManagerId": "HMG-2129",
+    "requisitionId": "REQ-3151",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-05-24T11:09:45Z"
+  },
+  {
+    "id": "TPT-40054",
+    "hiringManagerId": "HMG-2155",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-24T21:48:42Z"
+  },
+  {
+    "id": "TPT-40055",
+    "hiringManagerId": "HMG-2087",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-05-26T13:18:02Z"
+  },
+  {
+    "id": "TPT-40056",
+    "hiringManagerId": "HMG-2033",
+    "requisitionId": "REQ-3019",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-26T14:49:38Z"
+  },
+  {
+    "id": "TPT-40057",
+    "hiringManagerId": "HMG-2281",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-05-26T22:16:36Z"
+  },
+  {
+    "id": "TPT-40058",
+    "hiringManagerId": "HMG-2157",
+    "requisitionId": "REQ-3181",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-27T20:55:53Z"
+  },
+  {
+    "id": "TPT-40059",
+    "hiringManagerId": "HMG-2247",
+    "requisitionId": "REQ-3073",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-05-27T22:17:59Z"
+  },
+  {
+    "id": "TPT-40060",
+    "hiringManagerId": "HMG-2285",
+    "requisitionId": "REQ-3064",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-05-28T08:51:27Z"
+  },
+  {
+    "id": "TPT-40061",
+    "hiringManagerId": "HMG-2179",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-05-29T00:48:15Z"
+  },
+  {
+    "id": "TPT-40062",
+    "hiringManagerId": "HMG-2159",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-05-29T04:15:43Z"
+  },
+  {
+    "id": "TPT-40063",
+    "hiringManagerId": "HMG-2110",
+    "requisitionId": "REQ-3001",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-05-29 08:18"
+  },
+  {
+    "id": "TPT-40064",
+    "hiringManagerId": "HMG-2208",
+    "requisitionId": "REQ-3062",
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-05-29T11:28:53Z"
+  },
+  {
+    "id": "TPT-40065",
+    "hiringManagerId": "HMG-2088",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-05-30T09:32:26Z"
+  },
+  {
+    "id": "TPT-40066",
+    "hiringManagerId": "HMG-2246",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-05-30T22:20:30Z"
+  },
+  {
+    "id": "TPT-40067",
+    "hiringManagerId": "HMG-2215",
+    "requisitionId": "REQ-3115",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-01T14:20:33Z"
+  },
+  {
+    "id": "TPT-40068",
+    "hiringManagerId": "HMG-2044",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-06-01T15:45:14Z"
+  },
+  {
+    "id": "TPT-40069",
+    "hiringManagerId": "HMG-2228",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-06-02T00:35:24Z"
+  },
+  {
+    "id": "TPT-40070",
+    "hiringManagerId": "HMG-2079",
+    "requisitionId": "REQ-3131",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-02T04:08:29Z"
+  },
+  {
+    "id": "TPT-40071",
+    "hiringManagerId": "HMG-2138",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-02T10:53:12Z"
+  },
+  {
+    "id": "TPT-40072",
+    "hiringManagerId": "HMG-2102",
+    "requisitionId": "REQ-3007",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-06-03T00:17:40Z"
+  },
+  {
+    "id": "TPT-40073",
+    "hiringManagerId": "HMG-2039",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-04T13:36:59Z"
+  },
+  {
+    "id": "TPT-40074",
+    "hiringManagerId": "HMG-2019",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-06-04T17:38:41Z"
+  },
+  {
+    "id": "TPT-40075",
+    "hiringManagerId": "HMG-2284",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-06-05T13:07:33Z"
+  },
+  {
+    "id": "TPT-40076",
+    "hiringManagerId": "HMG-2262",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-05 13:13"
+  },
+  {
+    "id": "TPT-40077",
+    "hiringManagerId": "HMG-2125",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-05T19:57:11Z"
+  },
+  {
+    "id": "TPT-40078",
+    "hiringManagerId": "HMG-2021",
+    "requisitionId": "REQ-3099",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-06T17:00:14Z"
+  },
+  {
+    "id": "TPT-40079",
+    "hiringManagerId": "HMG-2194",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-06-07T10:24:19Z"
+  },
+  {
+    "id": "TPT-40080",
+    "hiringManagerId": "HMG-2071",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-06-08T07:14:58Z"
+  },
+  {
+    "id": "TPT-40081",
+    "hiringManagerId": "HMG-2057",
+    "requisitionId": "REQ-3029",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-09T06:14:38Z"
+  },
+  {
+    "id": "TPT-40082",
+    "hiringManagerId": "HMG-2191",
+    "requisitionId": "REQ-3132",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-06-09T08:12:33Z"
+  },
+  {
+    "id": "TPT-40083",
+    "hiringManagerId": "HMG-2216",
+    "requisitionId": "REQ-3192",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-09T15:08:02Z"
+  },
+  {
+    "id": "TPT-40084",
+    "hiringManagerId": "HMG-2265",
+    "requisitionId": "REQ-3079",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-06-09T20:09:45Z"
+  },
+  {
+    "id": "TPT-40085",
+    "hiringManagerId": "HMG-2217",
+    "requisitionId": "REQ-3088",
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-06-11T07:52:20Z"
+  },
+  {
+    "id": "TPT-40086",
+    "hiringManagerId": "HMG-2072",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-06-12T02:59:21Z"
+  },
+  {
+    "id": "TPT-40087",
+    "hiringManagerId": "HMG-2061",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-06-12T19:24:10Z"
+  },
+  {
+    "id": "TPT-40088",
+    "hiringManagerId": "HMG-2032",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-13T07:37:35Z"
+  },
+  {
+    "id": "TPT-40089",
+    "hiringManagerId": "HMG-2270",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-06-13T11:55:26Z"
+  },
+  {
+    "id": "TPT-40090",
+    "hiringManagerId": "HMG-2219",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-13T15:42:19Z"
+  },
+  {
+    "id": "TPT-40091",
+    "hiringManagerId": "HMG-2013",
+    "requisitionId": "REQ-3134",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-13T17:37:07Z"
+  },
+  {
+    "id": "TPT-40092",
+    "hiringManagerId": "HMG-2261",
+    "requisitionId": "REQ-3178",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-06-14T19:07:22Z"
+  },
+  {
+    "id": "TPT-40093",
+    "hiringManagerId": "HMG-2026",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-14T21:57:14Z"
+  },
+  {
+    "id": "TPT-40094",
+    "hiringManagerId": "HMG-2194",
+    "requisitionId": "REQ-3104",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-06-16T13:32:24Z"
+  },
+  {
+    "id": "TPT-40095",
+    "hiringManagerId": "HMG-2277",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-16T15:51:04Z"
+  },
+  {
+    "id": "TPT-40096",
+    "hiringManagerId": "HMG-2110",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-06-16T20:18:03Z"
+  },
+  {
+    "id": "TPT-40097",
+    "hiringManagerId": "HMG-2207",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-06-17T01:14:38Z"
+  },
+  {
+    "id": "TPT-40098",
+    "hiringManagerId": "HMG-2134",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-17T02:37:01Z"
+  },
+  {
+    "id": "TPT-40099",
+    "hiringManagerId": "HMG-2290",
+    "requisitionId": "REQ-3125",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-06-18T07:01:51Z"
+  },
+  {
+    "id": "TPT-40100",
+    "hiringManagerId": "HMG-2278",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-18T22:26:17Z"
+  },
+  {
+    "id": "TPT-40101",
+    "hiringManagerId": "HMG-2297",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-06-19T07:58:35Z"
+  },
+  {
+    "id": "TPT-40102",
+    "hiringManagerId": "HMG-2253",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-06-19T14:28:02Z"
+  },
+  {
+    "id": "TPT-40103",
+    "hiringManagerId": "HMG-2094",
+    "requisitionId": "REQ-3064",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-06-20T05:32:42Z"
+  },
+  {
+    "id": "TPT-40104",
+    "hiringManagerId": "HMG-2149",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-21T16:42:48Z"
+  },
+  {
+    "id": "TPT-40105",
+    "hiringManagerId": "HMG-2059",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-06-22T03:13:12Z"
+  },
+  {
+    "id": "TPT-40106",
+    "hiringManagerId": "HMG-2266",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-22 07:26"
+  },
+  {
+    "id": "TPT-40107",
+    "hiringManagerId": "HMG-2167",
+    "requisitionId": "REQ-3041",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-22T07:50:34Z"
+  },
+  {
+    "id": "TPT-40108",
+    "hiringManagerId": "HMG-2091",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-06-22T13:13:00Z"
+  },
+  {
+    "id": "TPT-40109",
+    "hiringManagerId": "HMG-2122",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-23T02:54:46Z"
+  },
+  {
+    "id": "TPT-40110",
+    "hiringManagerId": "HMG-2145",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-23T03:54:35Z"
+  },
+  {
+    "id": "TPT-40111",
+    "hiringManagerId": "HMG-2293",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-06-23T16:17:02Z"
+  },
+  {
+    "id": "TPT-40112",
+    "hiringManagerId": "HMG-2027",
+    "requisitionId": null,
+    "type": "CALL ",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-06-23T18:59:59Z"
+  },
+  {
+    "id": "TPT-40113",
+    "hiringManagerId": "HMG-2096",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-06-24T16:08:31Z"
+  },
+  {
+    "id": "TPT-40114",
+    "hiringManagerId": "HMG-2069",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-25T01:58:18Z"
+  },
+  {
+    "id": "TPT-40115",
+    "hiringManagerId": "HMG-2194",
+    "requisitionId": "REQ-3104",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-25T11:07:08Z"
+  },
+  {
+    "id": "TPT-40116",
+    "hiringManagerId": "HMG-2293",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-06-26T06:03:08Z"
+  },
+  {
+    "id": "TPT-40117",
+    "hiringManagerId": "HMG-2030",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-06-26T06:53:57Z"
+  },
+  {
+    "id": "TPT-40118",
+    "hiringManagerId": "HMG-2235",
+    "requisitionId": "REQ-3156",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-06-27T06:21:05Z"
+  },
+  {
+    "id": "TPT-40119",
+    "hiringManagerId": "HMG-2028",
+    "requisitionId": "REQ-3075",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-06-27T08:45:35Z"
+  },
+  {
+    "id": "TPT-40120",
+    "hiringManagerId": "HMG-2267",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-27T11:35:30Z"
+  },
+  {
+    "id": "TPT-40121",
+    "hiringManagerId": "HMG-2127",
+    "requisitionId": "REQ-3029",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-06-27T11:40:20Z"
+  },
+  {
+    "id": "TPT-40122",
+    "hiringManagerId": "HMG-2294",
+    "requisitionId": "REQ-3069",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-06-27T21:47:32Z"
+  },
+  {
+    "id": "TPT-40123",
+    "hiringManagerId": "HMG-2168",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-06-29T11:31:04Z"
+  },
+  {
+    "id": "TPT-40124",
+    "hiringManagerId": "HMG-2065",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-06-29T23:19:11Z"
+  },
+  {
+    "id": "TPT-40125",
+    "hiringManagerId": "HMG-2037",
+    "requisitionId": "REQ-3020",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-06-29T23:48:47Z"
+  },
+  {
+    "id": "TPT-40126",
+    "hiringManagerId": "HMG-2212",
+    "requisitionId": "REQ-3043",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-06-30T03:23:15Z"
+  },
+  {
+    "id": "TPT-40127",
+    "hiringManagerId": "HMG-2192",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-06-30T09:30:54Z"
+  },
+  {
+    "id": "TPT-40128",
+    "hiringManagerId": "HMG-2059",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-07-01T00:35:08Z"
+  },
+  {
+    "id": "TPT-40129",
+    "hiringManagerId": "HMG-2178",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-01T10:52:06Z"
+  },
+  {
+    "id": "TPT-40130",
+    "hiringManagerId": "HMG-2020",
+    "requisitionId": "REQ-3142",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-01T11:43:40Z"
+  },
+  {
+    "id": "TPT-40131",
+    "hiringManagerId": "HMG-2229",
+    "requisitionId": "REQ-3172",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-07-01T12:34:10Z"
+  },
+  {
+    "id": "TPT-40132",
+    "hiringManagerId": "HMG-2238",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-01T18:29:14Z"
+  },
+  {
+    "id": "TPT-40133",
+    "hiringManagerId": "HMG-2107",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-01T20:11:53Z"
+  },
+  {
+    "id": "TPT-40134",
+    "hiringManagerId": "HMG-2140",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-02T10:53:22Z"
+  },
+  {
+    "id": "TPT-40135",
+    "hiringManagerId": "HMG-2199",
+    "requisitionId": "REQ-3057",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-02T17:59:14Z"
+  },
+  {
+    "id": "TPT-40136",
+    "hiringManagerId": "HMG-2042",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-07-02T18:46:07Z"
+  },
+  {
+    "id": "TPT-40137",
+    "hiringManagerId": "HMG-2116",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-03T02:22:12Z"
+  },
+  {
+    "id": "TPT-40138",
+    "hiringManagerId": "HMG-2100",
+    "requisitionId": "REQ-3004",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-07-03T03:04:12Z"
+  },
+  {
+    "id": "TPT-40139",
+    "hiringManagerId": "HMG-2245",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-03T12:03:40Z"
+  },
+  {
+    "id": "TPT-40140",
+    "hiringManagerId": "HMG-2180",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-04T12:28:19Z"
+  },
+  {
+    "id": "TPT-40141",
+    "hiringManagerId": "HMG-2032",
+    "requisitionId": "REQ-3152",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-04T15:29:28Z"
+  },
+  {
+    "id": "TPT-40142",
+    "hiringManagerId": "HMG-2146",
+    "requisitionId": "REQ-3041",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-04T18:24:24Z"
+  },
+  {
+    "id": "TPT-40143",
+    "hiringManagerId": "HMG-2103",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-07-05T01:52:11Z"
+  },
+  {
+    "id": "TPT-40144",
+    "hiringManagerId": "HMG-2133",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-07-05T12:09:11Z"
+  },
+  {
+    "id": "TPT-40145",
+    "hiringManagerId": "HMG-2021",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-07-08T01:23:21Z"
+  },
+  {
+    "id": "TPT-40146",
+    "hiringManagerId": "HMG-2234",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-07-08T05:27:33Z"
+  },
+  {
+    "id": "TPT-40147",
+    "hiringManagerId": "HMG-2218",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-08T11:18:33Z"
+  },
+  {
+    "id": "TPT-40148",
+    "hiringManagerId": "HMG-2186",
+    "requisitionId": "REQ-3062",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-07-09T02:36:55Z"
+  },
+  {
+    "id": "TPT-40149",
+    "hiringManagerId": "HMG-2032",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-07-10T09:33:39Z"
+  },
+  {
+    "id": "TPT-40150",
+    "hiringManagerId": "HMG-2161",
+    "requisitionId": "REQ-3082",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-07-10T20:13:40Z"
+  },
+  {
+    "id": "TPT-40151",
+    "hiringManagerId": "HMG-2203",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-11T01:06:40Z"
+  },
+  {
+    "id": "TPT-40152",
+    "hiringManagerId": "HMG-2188",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-07-12T03:33:04Z"
+  },
+  {
+    "id": "TPT-40153",
+    "hiringManagerId": "HMG-2233",
+    "requisitionId": "REQ-3140",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-07-12T11:36:13Z"
+  },
+  {
+    "id": "TPT-40154",
+    "hiringManagerId": "HMG-2265",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-14T18:18:49Z"
+  },
+  {
+    "id": "TPT-40155",
+    "hiringManagerId": "HMG-2175",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-15T11:21:53Z"
+  },
+  {
+    "id": "TPT-40156",
+    "hiringManagerId": "HMG-2246",
+    "requisitionId": "REQ-3097",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-07-15T22:19:06Z"
+  },
+  {
+    "id": "TPT-40157",
+    "hiringManagerId": "HMG-2210",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-07-16T08:27:45Z"
+  },
+  {
+    "id": "TPT-40158",
+    "hiringManagerId": "HMG-2283",
+    "requisitionId": "REQ-3153",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-16T15:51:01Z"
+  },
+  {
+    "id": "TPT-40159",
+    "hiringManagerId": "HMG-2065",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-07-17T00:01:27Z"
+  },
+  {
+    "id": "TPT-40160",
+    "hiringManagerId": "HMG-2244",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-17T04:59:55Z"
+  },
+  {
+    "id": "TPT-40161",
+    "hiringManagerId": "HMG-2282",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-17T11:09:56Z"
+  },
+  {
+    "id": "TPT-40162",
+    "hiringManagerId": "HMG-2113",
+    "requisitionId": "REQ-3195",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-07-17T12:00:48Z"
+  },
+  {
+    "id": "TPT-40163",
+    "hiringManagerId": "HMG-2091",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-07-17T13:02:43Z"
+  },
+  {
+    "id": "TPT-40164",
+    "hiringManagerId": "HMG-2283",
+    "requisitionId": "REQ-3153",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-07-18T01:12:05Z"
+  },
+  {
+    "id": "TPT-40165",
+    "hiringManagerId": "HMG-2032",
+    "requisitionId": "REQ-3152",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-07-18T17:33:29Z"
+  },
+  {
+    "id": "TPT-40166",
+    "hiringManagerId": "HMG-2211",
+    "requisitionId": "REQ-3024",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-07-19T19:14:23Z"
+  },
+  {
+    "id": "TPT-40167",
+    "hiringManagerId": "HMG-2053",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-20T14:07:49Z"
+  },
+  {
+    "id": "TPT-40168",
+    "hiringManagerId": "HMG-2298",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-07-20T23:12:35Z"
+  },
+  {
+    "id": "TPT-40169",
+    "hiringManagerId": "HMG-2142",
+    "requisitionId": "REQ-3047",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-21T00:42:39Z"
+  },
+  {
+    "id": "TPT-40170",
+    "hiringManagerId": "HMG-2244",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-21T01:01:32Z"
+  },
+  {
+    "id": "TPT-40171",
+    "hiringManagerId": "HMG-2136",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-07-22T01:25:04Z"
+  },
+  {
+    "id": "TPT-40172",
+    "hiringManagerId": "HMG-2137",
+    "requisitionId": "REQ-3131",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-22T02:20:57Z"
+  },
+  {
+    "id": "TPT-40173",
+    "hiringManagerId": "HMG-2195",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-07-22T08:29:41Z"
+  },
+  {
+    "id": "TPT-40174",
+    "hiringManagerId": "HMG-2203",
+    "requisitionId": "REQ-3116",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-07-22T15:17:32Z"
+  },
+  {
+    "id": "TPT-40175",
+    "hiringManagerId": "HMG-2245",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-07-22T20:21:04Z"
+  },
+  {
+    "id": "TPT-40176",
+    "hiringManagerId": "HMG-2055",
+    "requisitionId": "REQ-3154",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-07-22T22:42:08Z"
+  },
+  {
+    "id": "TPT-40177",
+    "hiringManagerId": "HMG-2066",
+    "requisitionId": "REQ-3124",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-23T07:09:53Z"
+  },
+  {
+    "id": "TPT-40178",
+    "hiringManagerId": "HMG-2163",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-07-23T15:23:11Z"
+  },
+  {
+    "id": "TPT-40179",
+    "hiringManagerId": "HMG-2186",
+    "requisitionId": "REQ-3137",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-07-24T17:07:40Z"
+  },
+  {
+    "id": "TPT-40180",
+    "hiringManagerId": "HMG-2193",
+    "requisitionId": "REQ-3162",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-07-25T00:00:51Z"
+  },
+  {
+    "id": "TPT-40181",
+    "hiringManagerId": "HMG-2170",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-07-25T02:14:27Z"
+  },
+  {
+    "id": "TPT-40182",
+    "hiringManagerId": "HMG-2105",
+    "requisitionId": "REQ-3187",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-26T02:47:09Z"
+  },
+  {
+    "id": "TPT-40183",
+    "hiringManagerId": "HMG-2207",
+    "requisitionId": "REQ-3040",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-07-26T19:38:50Z"
+  },
+  {
+    "id": "TPT-40184",
+    "hiringManagerId": "HMG-2299",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-07-26T20:08:51Z"
+  },
+  {
+    "id": "TPT-40185",
+    "hiringManagerId": "HMG-2147",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-07-27T05:31:59Z"
+  },
+  {
+    "id": "TPT-40186",
+    "hiringManagerId": "HMG-2153",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-07-27T18:02:14Z"
+  },
+  {
+    "id": "TPT-40187",
+    "hiringManagerId": "HMG-2203",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-07-28T00:29:16Z"
+  },
+  {
+    "id": "TPT-40188",
+    "hiringManagerId": "HMG-2004",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-07-28T08:07:14Z"
+  },
+  {
+    "id": "TPT-40189",
+    "hiringManagerId": "HMG-2159",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-07-28T19:33:16Z"
+  },
+  {
+    "id": "TPT-40190",
+    "hiringManagerId": "HMG-2006",
+    "requisitionId": "REQ-3038",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-29T18:24:26Z"
+  },
+  {
+    "id": "TPT-40191",
+    "hiringManagerId": "HMG-2057",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-07-30T10:51:16Z"
+  },
+  {
+    "id": "TPT-40192",
+    "hiringManagerId": "HMG-2230",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-07-30T12:22:33Z"
+  },
+  {
+    "id": "TPT-40193",
+    "hiringManagerId": "HMG-2253",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-07-30T14:40:49Z"
+  },
+  {
+    "id": "TPT-40194",
+    "hiringManagerId": "HMG-2058",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-07-31T01:03:15Z"
+  },
+  {
+    "id": "TPT-40195",
+    "hiringManagerId": "HMG-2198",
+    "requisitionId": "REQ-3096",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-08-01T22:09:09Z"
+  },
+  {
+    "id": "TPT-40196",
+    "hiringManagerId": "HMG-2287",
+    "requisitionId": "REQ-3088",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-04T00:03:31Z"
+  },
+  {
+    "id": "TPT-40197",
+    "hiringManagerId": "HMG-2231",
+    "requisitionId": "REQ-3149",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-08-04T13:26:53Z"
+  },
+  {
+    "id": "TPT-40198",
+    "hiringManagerId": "HMG-2288",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-04T14:00:41Z"
+  },
+  {
+    "id": "TPT-40199",
+    "hiringManagerId": "HMG-2256",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-08-05T08:00:28Z"
+  },
+  {
+    "id": "TPT-40200",
+    "hiringManagerId": "HMG-2105",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-05T08:41:44Z"
+  },
+  {
+    "id": "TPT-40201",
+    "hiringManagerId": "HMG-2265",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-08-05T14:58:01Z"
+  },
+  {
+    "id": "TPT-40202",
+    "hiringManagerId": "HMG-2046",
+    "requisitionId": "REQ-3126",
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-08-05T17:24:02Z"
+  },
+  {
+    "id": "TPT-40203",
+    "hiringManagerId": "HMG-2297",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-08-05T22:39:44Z"
+  },
+  {
+    "id": "TPT-40204",
+    "hiringManagerId": "HMG-2285",
+    "requisitionId": "REQ-3064",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-06T00:07:24Z"
+  },
+  {
+    "id": "TPT-40205",
+    "hiringManagerId": "HMG-2158",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-08-07T04:41:51Z"
+  },
+  {
+    "id": "TPT-40206",
+    "hiringManagerId": "HMG-2220",
+    "requisitionId": "REQ-3133",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-08-07T20:02:24Z"
+  },
+  {
+    "id": "TPT-40207",
+    "hiringManagerId": "HMG-2253",
+    "requisitionId": "REQ-3084",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-08-08 14:57"
+  },
+  {
+    "id": "TPT-40208",
+    "hiringManagerId": "HMG-2012",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-08-08T17:14:33Z"
+  },
+  {
+    "id": "TPT-40209",
+    "hiringManagerId": "HMG-2014",
+    "requisitionId": "REQ-3145",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-09T11:50:47Z"
+  },
+  {
+    "id": "TPT-40210",
+    "hiringManagerId": "HMG-2087",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-09T18:29:52Z"
+  },
+  {
+    "id": "TPT-40211",
+    "hiringManagerId": "HMG-2111",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-08-11T00:01:34Z"
+  },
+  {
+    "id": "TPT-40212",
+    "hiringManagerId": "HMG-2248",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-11T01:23:31Z"
+  },
+  {
+    "id": "TPT-40213",
+    "hiringManagerId": "HMG-2075",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-08-11T20:44:41Z"
+  },
+  {
+    "id": "TPT-40214",
+    "hiringManagerId": "HMG-2065",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-08-12T02:26:05Z"
+  },
+  {
+    "id": "TPT-40215",
+    "hiringManagerId": "HMG-2117",
+    "requisitionId": "REQ-3115",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-08-12T19:52:57Z"
+  },
+  {
+    "id": "TPT-40216",
+    "hiringManagerId": "HMG-2055",
+    "requisitionId": "REQ-3154",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-08-13T12:11:41Z"
+  },
+  {
+    "id": "TPT-40217",
+    "hiringManagerId": "HMG-2184",
+    "requisitionId": "REQ-3026",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-13T19:03:40Z"
+  },
+  {
+    "id": "TPT-40218",
+    "hiringManagerId": "HMG-2133",
+    "requisitionId": "REQ-3145",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-16T03:40:32Z"
+  },
+  {
+    "id": "TPT-40219",
+    "hiringManagerId": "HMG-2092",
+    "requisitionId": "REQ-3060",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-16T08:35:59Z"
+  },
+  {
+    "id": "TPT-40220",
+    "hiringManagerId": "HMG-2159",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-16T09:19:01Z"
+  },
+  {
+    "id": "TPT-40221",
+    "hiringManagerId": "HMG-2090",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-08-16T17:24:13Z"
+  },
+  {
+    "id": "TPT-40222",
+    "hiringManagerId": "HMG-2267",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-08-16T17:36:18Z"
+  },
+  {
+    "id": "TPT-40223",
+    "hiringManagerId": "HMG-2176",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-08-17T13:16:19Z"
+  },
+  {
+    "id": "TPT-40224",
+    "hiringManagerId": "HMG-2164",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-17T13:24:48Z"
+  },
+  {
+    "id": "TPT-40225",
+    "hiringManagerId": "HMG-2227",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-17T14:30:13Z"
+  },
+  {
+    "id": "TPT-40226",
+    "hiringManagerId": "HMG-2273",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-17T20:08:18Z"
+  },
+  {
+    "id": "TPT-40227",
+    "hiringManagerId": "HMG-2021",
+    "requisitionId": "REQ-3099",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-08-18T10:51:08Z"
+  },
+  {
+    "id": "TPT-40228",
+    "hiringManagerId": "HMG-2040",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-08-18 14:30"
+  },
+  {
+    "id": "TPT-40229",
+    "hiringManagerId": "HMG-2238",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-19T04:23:27Z"
+  },
+  {
+    "id": "TPT-40230",
+    "hiringManagerId": "HMG-2292",
+    "requisitionId": "REQ-3098",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-08-19T16:30:58Z"
+  },
+  {
+    "id": "TPT-40231",
+    "hiringManagerId": "HMG-2090",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-08-21T10:16:54Z"
+  },
+  {
+    "id": "TPT-40232",
+    "hiringManagerId": "HMG-2234",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-08-22T09:15:35Z"
+  },
+  {
+    "id": "TPT-40233",
+    "hiringManagerId": "HMG-2121",
+    "requisitionId": "REQ-3081",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-08-22T13:06:28Z"
+  },
+  {
+    "id": "TPT-40234",
+    "hiringManagerId": "HMG-2164",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-08-22T18:41:06Z"
+  },
+  {
+    "id": "TPT-40235",
+    "hiringManagerId": "HMG-2161",
+    "requisitionId": "REQ-3082",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-08-23T05:03:27Z"
+  },
+  {
+    "id": "TPT-40236",
+    "hiringManagerId": "HMG-2138",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-24T07:49:35Z"
+  },
+  {
+    "id": "TPT-40237",
+    "hiringManagerId": "HMG-2014",
+    "requisitionId": "REQ-3157",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-08-24T19:08:29Z"
+  },
+  {
+    "id": "TPT-40238",
+    "hiringManagerId": "HMG-2180",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-08-26T10:20:36Z"
+  },
+  {
+    "id": "TPT-40239",
+    "hiringManagerId": "HMG-2290",
+    "requisitionId": "REQ-3007",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-26T14:08:10Z"
+  },
+  {
+    "id": "TPT-40240",
+    "hiringManagerId": "HMG-2049",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-08-27T03:13:18Z"
+  },
+  {
+    "id": "TPT-40241",
+    "hiringManagerId": "HMG-2030",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-08-27T06:11:43Z"
+  },
+  {
+    "id": "TPT-40242",
+    "hiringManagerId": "HMG-2057",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-08-28T01:06:18Z"
+  },
+  {
+    "id": "TPT-40243",
+    "hiringManagerId": "HMG-2279",
+    "requisitionId": "REQ-3092",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-28T09:26:16Z"
+  },
+  {
+    "id": "TPT-40244",
+    "hiringManagerId": "HMG-2041",
+    "requisitionId": "REQ-3055",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-08-28T14:01:50Z"
+  },
+  {
+    "id": "TPT-40245",
+    "hiringManagerId": "HMG-2287",
+    "requisitionId": "REQ-3027",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-28T22:35:07Z"
+  },
+  {
+    "id": "TPT-40246",
+    "hiringManagerId": "HMG-2242",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-08-30T00:25:17Z"
+  },
+  {
+    "id": "TPT-40247",
+    "hiringManagerId": "HMG-2049",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-30T23:19:48Z"
+  },
+  {
+    "id": "TPT-40248",
+    "hiringManagerId": "HMG-2081",
+    "requisitionId": "REQ-3181",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-08-31T03:04:07Z"
+  },
+  {
+    "id": "TPT-40249",
+    "hiringManagerId": "HMG-2214",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-08-31T19:48:20Z"
+  },
+  {
+    "id": "TPT-40250",
+    "hiringManagerId": "HMG-2085",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-08-31T22:51:48Z"
+  },
+  {
+    "id": "TPT-40251",
+    "hiringManagerId": "HMG-2113",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-09-01T03:10:28Z"
+  },
+  {
+    "id": "TPT-40252",
+    "hiringManagerId": "HMG-2068",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-09-01T09:29:35Z"
+  },
+  {
+    "id": "TPT-40253",
+    "hiringManagerId": "HMG-2291",
+    "requisitionId": "REQ-3078",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-09-02T05:48:55Z"
+  },
+  {
+    "id": "TPT-40254",
+    "hiringManagerId": "HMG-2201",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-02T10:43:11Z"
+  },
+  {
+    "id": "TPT-40255",
+    "hiringManagerId": "HMG-2183",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-09-03T11:31:25Z"
+  },
+  {
+    "id": "TPT-40256",
+    "hiringManagerId": "HMG-2188",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-09-04T12:07:26Z"
+  },
+  {
+    "id": "TPT-40257",
+    "hiringManagerId": "HMG-2080",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-09-05T15:27:09Z"
+  },
+  {
+    "id": "TPT-40258",
+    "hiringManagerId": "HMG-2269",
+    "requisitionId": "REQ-3057",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-09-05T21:51:58Z"
+  },
+  {
+    "id": "TPT-40259",
+    "hiringManagerId": "HMG-2004",
+    "requisitionId": "REQ-3067",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-06T11:00:44Z"
+  },
+  {
+    "id": "TPT-40260",
+    "hiringManagerId": "HMG-2099",
+    "requisitionId": "REQ-3158",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-09-07T20:56:59Z"
+  },
+  {
+    "id": "TPT-40261",
+    "hiringManagerId": "HMG-2116",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-08T00:09:22Z"
+  },
+  {
+    "id": "TPT-40262",
+    "hiringManagerId": "HMG-2199",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-09-08T19:05:02Z"
+  },
+  {
+    "id": "TPT-40263",
+    "hiringManagerId": "HMG-2025",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-08T23:25:35Z"
+  },
+  {
+    "id": "TPT-40264",
+    "hiringManagerId": "HMG-2174",
+    "requisitionId": null,
+    "type": "meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-09T01:53:58Z"
+  },
+  {
+    "id": "TPT-40265",
+    "hiringManagerId": "HMG-2208",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-09T08:19:46Z"
+  },
+  {
+    "id": "TPT-40266",
+    "hiringManagerId": "HMG-2235",
+    "requisitionId": "REQ-3087",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-11T08:16:37Z"
+  },
+  {
+    "id": "TPT-40267",
+    "hiringManagerId": "HMG-2243",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-11T13:38:00Z"
+  },
+  {
+    "id": "TPT-40268",
+    "hiringManagerId": "HMG-2039",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-12T07:39:31Z"
+  },
+  {
+    "id": "TPT-40269",
+    "hiringManagerId": "HMG-2040",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-09-12 12:07"
+  },
+  {
+    "id": "TPT-40270",
+    "hiringManagerId": "HMG-2029",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-12T16:38:45Z"
+  },
+  {
+    "id": "TPT-40271",
+    "hiringManagerId": "HMG-2301",
+    "requisitionId": "REQ-3161",
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-13T15:49:14Z"
+  },
+  {
+    "id": "TPT-40272",
+    "hiringManagerId": "HMG-2252",
+    "requisitionId": "REQ-3139",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-09-13T17:50:34Z"
+  },
+  {
+    "id": "TPT-40273",
+    "hiringManagerId": "HMG-2189",
+    "requisitionId": "REQ-3182",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-14T05:44:17Z"
+  },
+  {
+    "id": "TPT-40274",
+    "hiringManagerId": "HMG-2058",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-14T06:47:00Z"
+  },
+  {
+    "id": "TPT-40275",
+    "hiringManagerId": "HMG-2040",
+    "requisitionId": "REQ-3056",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-09-14T07:12:53Z"
+  },
+  {
+    "id": "TPT-40276",
+    "hiringManagerId": "HMG-2220",
+    "requisitionId": "REQ-3057",
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-14T17:25:45Z"
+  },
+  {
+    "id": "TPT-40277",
+    "hiringManagerId": "HMG-2218",
+    "requisitionId": "REQ-3021",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-09-14T20:25:05Z"
+  },
+  {
+    "id": "TPT-40278",
+    "hiringManagerId": "HMG-2258",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-15T05:59:13Z"
+  },
+  {
+    "id": "TPT-40279",
+    "hiringManagerId": "HMG-2099",
+    "requisitionId": "REQ-3158",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-09-15T14:17:32Z"
+  },
+  {
+    "id": "TPT-40280",
+    "hiringManagerId": "HMG-2275",
+    "requisitionId": "REQ-3169",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-16T05:41:27Z"
+  },
+  {
+    "id": "TPT-40281",
+    "hiringManagerId": "HMG-2207",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-16T14:19:04Z"
+  },
+  {
+    "id": "TPT-40282",
+    "hiringManagerId": "HMG-2117",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-09-17T13:20:52Z"
+  },
+  {
+    "id": "TPT-40283",
+    "hiringManagerId": "HMG-2148",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-17T22:57:31Z"
+  },
+  {
+    "id": "TPT-40284",
+    "hiringManagerId": "HMG-2160",
+    "requisitionId": "REQ-3184",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-09-18T13:43:46Z"
+  },
+  {
+    "id": "TPT-40285",
+    "hiringManagerId": "HMG-2135",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-18T20:50:16Z"
+  },
+  {
+    "id": "TPT-40286",
+    "hiringManagerId": "HMG-2237",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-19T04:40:05Z"
+  },
+  {
+    "id": "TPT-40287",
+    "hiringManagerId": "HMG-2045",
+    "requisitionId": "REQ-3086",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-09-19T06:13:32Z"
+  },
+  {
+    "id": "TPT-40288",
+    "hiringManagerId": "HMG-2283",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-19T09:57:25Z"
+  },
+  {
+    "id": "TPT-40289",
+    "hiringManagerId": "HMG-2131",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-20T09:49:33Z"
+  },
+  {
+    "id": "TPT-40290",
+    "hiringManagerId": "HMG-2106",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-09-23T01:05:02Z"
+  },
+  {
+    "id": "TPT-40291",
+    "hiringManagerId": "HMG-2163",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-09-23T06:41:34Z"
+  },
+  {
+    "id": "TPT-40292",
+    "hiringManagerId": "HMG-2160",
+    "requisitionId": "REQ-3184",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-23T13:32:38Z"
+  },
+  {
+    "id": "TPT-40293",
+    "hiringManagerId": "HMG-2199",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-09-24T07:10:01Z"
+  },
+  {
+    "id": "TPT-40294",
+    "hiringManagerId": "HMG-2200",
+    "requisitionId": "REQ-3030",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-09-25T04:37:32Z"
+  },
+  {
+    "id": "TPT-40295",
+    "hiringManagerId": "HMG-2277",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-26T05:35:36Z"
+  },
+  {
+    "id": "TPT-40296",
+    "hiringManagerId": "HMG-2048",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-09-26T16:33:15Z"
+  },
+  {
+    "id": "TPT-40297",
+    "hiringManagerId": "HMG-2049",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-09-27T06:52:36Z"
+  },
+  {
+    "id": "TPT-40298",
+    "hiringManagerId": "HMG-2109",
+    "requisitionId": "REQ-3062",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-27T15:51:09Z"
+  },
+  {
+    "id": "TPT-40299",
+    "hiringManagerId": "HMG-2300",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-27T22:44:01Z"
+  },
+  {
+    "id": "TPT-40300",
+    "hiringManagerId": "HMG-2077",
+    "requisitionId": "REQ-3048",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-09-28T08:37:49Z"
+  },
+  {
+    "id": "TPT-40301",
+    "hiringManagerId": "HMG-2181",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-09-28T10:58:00Z"
+  },
+  {
+    "id": "TPT-40302",
+    "hiringManagerId": "HMG-2145",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-09-29T18:47:47Z"
+  },
+  {
+    "id": "TPT-40303",
+    "hiringManagerId": "HMG-2233",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-09-30T14:15:34Z"
+  },
+  {
+    "id": "TPT-40304",
+    "hiringManagerId": "HMG-2278",
+    "requisitionId": "REQ-3124",
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-09-30T16:27:40Z"
+  },
+  {
+    "id": "TPT-40305",
+    "hiringManagerId": "HMG-2058",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-09-30T21:07:48Z"
+  },
+  {
+    "id": "TPT-40306",
+    "hiringManagerId": "HMG-2147",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-01T01:39:59Z"
+  },
+  {
+    "id": "TPT-40307",
+    "hiringManagerId": "HMG-2043",
+    "requisitionId": "REQ-3017",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-01T03:56:33Z"
+  },
+  {
+    "id": "TPT-40308",
+    "hiringManagerId": "HMG-2112",
+    "requisitionId": "REQ-3090",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-01T05:30:38Z"
+  },
+  {
+    "id": "TPT-40309",
+    "hiringManagerId": "HMG-2028",
+    "requisitionId": "REQ-3167",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-01T08:01:24Z"
+  },
+  {
+    "id": "TPT-40310",
+    "hiringManagerId": "HMG-2216",
+    "requisitionId": "REQ-3187",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-10-01T10:36:18Z"
+  },
+  {
+    "id": "TPT-40311",
+    "hiringManagerId": "HMG-2017",
+    "requisitionId": "REQ-3172",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-10-02T07:17:30Z"
+  },
+  {
+    "id": "TPT-40312",
+    "hiringManagerId": "HMG-2094",
+    "requisitionId": "REQ-3011",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-02T09:11:44Z"
+  },
+  {
+    "id": "TPT-40313",
+    "hiringManagerId": "HMG-2255",
+    "requisitionId": "REQ-3017",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-02T11:41:00Z"
+  },
+  {
+    "id": "TPT-40314",
+    "hiringManagerId": "HMG-2126",
+    "requisitionId": "REQ-3159",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-10-03T11:03:13Z"
+  },
+  {
+    "id": "TPT-40315",
+    "hiringManagerId": "HMG-2219",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-04T20:32:00Z"
+  },
+  {
+    "id": "TPT-40316",
+    "hiringManagerId": "HMG-2151",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-05T00:12:59Z"
+  },
+  {
+    "id": "TPT-40317",
+    "hiringManagerId": "HMG-2109",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-05T07:04:51Z"
+  },
+  {
+    "id": "TPT-40318",
+    "hiringManagerId": "HMG-2231",
+    "requisitionId": "REQ-3029",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-05T19:50:53Z"
+  },
+  {
+    "id": "TPT-40319",
+    "hiringManagerId": "HMG-2245",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-10-06T14:57:53Z"
+  },
+  {
+    "id": "TPT-40320",
+    "hiringManagerId": "HMG-2189",
+    "requisitionId": "REQ-3198",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-06T21:19:09Z"
+  },
+  {
+    "id": "TPT-40321",
+    "hiringManagerId": "HMG-2261",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-07T00:55:12Z"
+  },
+  {
+    "id": "TPT-40322",
+    "hiringManagerId": "HMG-2107",
+    "requisitionId": "REQ-3054",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-07T21:10:57Z"
+  },
+  {
+    "id": "TPT-40323",
+    "hiringManagerId": "HMG-2075",
+    "requisitionId": "REQ-3188",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-08T15:14:39Z"
+  },
+  {
+    "id": "TPT-40324",
+    "hiringManagerId": "HMG-2217",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-09T05:14:24Z"
+  },
+  {
+    "id": "TPT-40325",
+    "hiringManagerId": "HMG-2054",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-10-09T12:21:46Z"
+  },
+  {
+    "id": "TPT-40326",
+    "hiringManagerId": "HMG-2247",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-10T11:43:44Z"
+  },
+  {
+    "id": "TPT-40327",
+    "hiringManagerId": "HMG-2103",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-11T02:10:51Z"
+  },
+  {
+    "id": "TPT-40328",
+    "hiringManagerId": "HMG-2133",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-10-12T03:14:19Z"
+  },
+  {
+    "id": "TPT-40329",
+    "hiringManagerId": "HMG-2032",
+    "requisitionId": "REQ-3012",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-13T02:01:32Z"
+  },
+  {
+    "id": "TPT-40330",
+    "hiringManagerId": "HMG-2176",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-10-13T08:39:52Z"
+  },
+  {
+    "id": "TPT-40331",
+    "hiringManagerId": "HMG-2288",
+    "requisitionId": "REQ-3128",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-13T13:12:26Z"
+  },
+  {
+    "id": "TPT-40332",
+    "hiringManagerId": "HMG-2118",
+    "requisitionId": "REQ-3086",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-13T21:35:54Z"
+  },
+  {
+    "id": "TPT-40333",
+    "hiringManagerId": "HMG-2021",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-14T03:46:07Z"
+  },
+  {
+    "id": "TPT-40334",
+    "hiringManagerId": "HMG-2210",
+    "requisitionId": "REQ-3116",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-14T03:50:28Z"
+  },
+  {
+    "id": "TPT-40335",
+    "hiringManagerId": "HMG-2227",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-10-15T21:36:27Z"
+  },
+  {
+    "id": "TPT-40336",
+    "hiringManagerId": "HMG-2272",
+    "requisitionId": "REQ-3092",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-10-16T02:44:08Z"
+  },
+  {
+    "id": "TPT-40337",
+    "hiringManagerId": "HMG-2002",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-16T13:44:01Z"
+  },
+  {
+    "id": "TPT-40338",
+    "hiringManagerId": "HMG-2226",
+    "requisitionId": "REQ-3164",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-10-16T16:59:10Z"
+  },
+  {
+    "id": "TPT-40339",
+    "hiringManagerId": "HMG-2057",
+    "requisitionId": "REQ-3149",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-17T08:53:41Z"
+  },
+  {
+    "id": "TPT-40340",
+    "hiringManagerId": "HMG-2127",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-17T18:02:59Z"
+  },
+  {
+    "id": "TPT-40341",
+    "hiringManagerId": "HMG-2095",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-10-18T07:43:35Z"
+  },
+  {
+    "id": "TPT-40342",
+    "hiringManagerId": "HMG-2091",
+    "requisitionId": "REQ-3114",
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-10-18T18:36:23Z"
+  },
+  {
+    "id": "TPT-40343",
+    "hiringManagerId": "HMG-2067",
+    "requisitionId": null,
+    "type": "CALL ",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-19T03:05:49Z"
+  },
+  {
+    "id": "TPT-40344",
+    "hiringManagerId": "HMG-2079",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-19T11:51:18Z"
+  },
+  {
+    "id": "TPT-40345",
+    "hiringManagerId": "HMG-2088",
+    "requisitionId": "REQ-3178",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-20T16:46:31Z"
+  },
+  {
+    "id": "TPT-40346",
+    "hiringManagerId": "HMG-2187",
+    "requisitionId": "REQ-3039",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-10-20T20:56:01Z"
+  },
+  {
+    "id": "TPT-40347",
+    "hiringManagerId": "HMG-2028",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-10-21T01:16:56Z"
+  },
+  {
+    "id": "TPT-40348",
+    "hiringManagerId": "HMG-2079",
+    "requisitionId": "REQ-3105",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-21T08:10:59Z"
+  },
+  {
+    "id": "TPT-40349",
+    "hiringManagerId": "HMG-2196",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-21T12:07:10Z"
+  },
+  {
+    "id": "TPT-40350",
+    "hiringManagerId": "HMG-2266",
+    "requisitionId": "REQ-3085",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-21T13:01:28Z"
+  },
+  {
+    "id": "TPT-40351",
+    "hiringManagerId": "HMG-2123",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-21T18:56:52Z"
+  },
+  {
+    "id": "TPT-40352",
+    "hiringManagerId": "HMG-2241",
+    "requisitionId": "REQ-3056",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-22T06:21:17Z"
+  },
+  {
+    "id": "TPT-40353",
+    "hiringManagerId": "HMG-2083",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-10-22T14:01:11Z"
+  },
+  {
+    "id": "TPT-40354",
+    "hiringManagerId": "HMG-2096",
+    "requisitionId": "REQ-3128",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-10-22T16:58:14Z"
+  },
+  {
+    "id": "TPT-40355",
+    "hiringManagerId": "HMG-2101",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-23T03:43:55Z"
+  },
+  {
+    "id": "TPT-40356",
+    "hiringManagerId": "HMG-2077",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-23T04:09:01Z"
+  },
+  {
+    "id": "TPT-40357",
+    "hiringManagerId": "HMG-2019",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-23T13:16:03Z"
+  },
+  {
+    "id": "TPT-40358",
+    "hiringManagerId": "HMG-2102",
+    "requisitionId": "REQ-3013",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-23T22:15:12Z"
+  },
+  {
+    "id": "TPT-40359",
+    "hiringManagerId": "HMG-2298",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-24T03:43:07Z"
+  },
+  {
+    "id": "TPT-40360",
+    "hiringManagerId": "HMG-2003",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-10-24T09:26:13Z"
+  },
+  {
+    "id": "TPT-40361",
+    "hiringManagerId": "HMG-2068",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-24T14:56:48Z"
+  },
+  {
+    "id": "TPT-40362",
+    "hiringManagerId": "HMG-2138",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-10-24T18:32:58Z"
+  },
+  {
+    "id": "TPT-40363",
+    "hiringManagerId": "HMG-2261",
+    "requisitionId": "REQ-3178",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-10-25T10:58:55Z"
+  },
+  {
+    "id": "TPT-40364",
+    "hiringManagerId": "HMG-2033",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-10-25T14:45:58Z"
+  },
+  {
+    "id": "TPT-40365",
+    "hiringManagerId": "HMG-2214",
+    "requisitionId": "REQ-3190",
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-10-25T18:33:40Z"
+  },
+  {
+    "id": "TPT-40366",
+    "hiringManagerId": "HMG-2069",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Quarterly hiring plan",
+    "occurredAt": "2026-10-26T07:19:09Z"
+  },
+  {
+    "id": "TPT-40367",
+    "hiringManagerId": "HMG-2166",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Market rate briefing",
+    "occurredAt": "2026-10-26T08:03:24Z"
+  },
+  {
+    "id": "TPT-40368",
+    "hiringManagerId": "HMG-2101",
+    "requisitionId": "REQ-3005",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-26T21:57:18Z"
+  },
+  {
+    "id": "TPT-40369",
+    "hiringManagerId": "HMG-2037",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-27T01:49:59Z"
+  },
+  {
+    "id": "TPT-40370",
+    "hiringManagerId": "HMG-2151",
+    "requisitionId": "REQ-3122",
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-10-27T04:22:52Z"
+  },
+  {
+    "id": "TPT-40371",
+    "hiringManagerId": "HMG-2284",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-27T12:01:02Z"
+  },
+  {
+    "id": "TPT-40372",
+    "hiringManagerId": "HMG-2078",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-10-28T09:26:09Z"
+  },
+  {
+    "id": "TPT-40373",
+    "hiringManagerId": "HMG-2190",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-28T14:00:45Z"
+  },
+  {
+    "id": "TPT-40374",
+    "hiringManagerId": "HMG-2247",
+    "requisitionId": "REQ-3030",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-10-28T18:31:46Z"
+  },
+  {
+    "id": "TPT-40375",
+    "hiringManagerId": "HMG-2014",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-10-29T07:56:59Z"
+  },
+  {
+    "id": "TPT-40376",
+    "hiringManagerId": "HMG-2065",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-10-29T09:46:30Z"
+  },
+  {
+    "id": "TPT-40377",
+    "hiringManagerId": "HMG-2066",
+    "requisitionId": "REQ-3146",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-29T20:06:10Z"
+  },
+  {
+    "id": "TPT-40378",
+    "hiringManagerId": "HMG-2025",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-10-29T23:06:19Z"
+  },
+  {
+    "id": "TPT-40379",
+    "hiringManagerId": "HMG-2099",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-10-31T11:48:56Z"
+  },
+  {
+    "id": "TPT-40380",
+    "hiringManagerId": "HMG-2124",
+    "requisitionId": "REQ-3182",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-10-31T20:24:10Z"
+  },
+  {
+    "id": "TPT-40381",
+    "hiringManagerId": "HMG-2296",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-11-01T13:40:48Z"
+  },
+  {
+    "id": "TPT-40382",
+    "hiringManagerId": "HMG-2274",
+    "requisitionId": "REQ-3090",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-11-01T17:23:45Z"
+  },
+  {
+    "id": "TPT-40383",
+    "hiringManagerId": "HMG-2042",
+    "requisitionId": "REQ-3159",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-11-02T01:35:08Z"
+  },
+  {
+    "id": "TPT-40384",
+    "hiringManagerId": "HMG-2106",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-11-02T14:06:01Z"
+  },
+  {
+    "id": "TPT-40385",
+    "hiringManagerId": "HMG-2144",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-11-03T09:45:02Z"
+  },
+  {
+    "id": "TPT-40386",
+    "hiringManagerId": "HMG-2128",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-11-03T10:25:13Z"
+  },
+  {
+    "id": "TPT-40387",
+    "hiringManagerId": "HMG-2120",
+    "requisitionId": "REQ-3077",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-11-03T18:09:59Z"
+  },
+  {
+    "id": "TPT-40388",
+    "hiringManagerId": "HMG-2228",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-03T19:19:57Z"
+  },
+  {
+    "id": "TPT-40389",
+    "hiringManagerId": "HMG-2263",
+    "requisitionId": "REQ-3052",
+    "type": "Meeting",
+    "subject": "Onsite interviews",
+    "occurredAt": "2026-11-04T12:30:20Z"
+  },
+  {
+    "id": "TPT-40390",
+    "hiringManagerId": "HMG-2205",
+    "requisitionId": "REQ-3052",
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-11-04T21:58:41Z"
+  },
+  {
+    "id": "TPT-40391",
+    "hiringManagerId": "HMG-2122",
+    "requisitionId": "REQ-3182",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-11-05T06:31:46Z"
+  },
+  {
+    "id": "TPT-40392",
+    "hiringManagerId": "HMG-2272",
+    "requisitionId": "REQ-3092",
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-11-05T18:59:49Z"
+  },
+  {
+    "id": "TPT-40393",
+    "hiringManagerId": "HMG-2181",
+    "requisitionId": "REQ-3035",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-06T21:11:05Z"
+  },
+  {
+    "id": "TPT-40394",
+    "hiringManagerId": "HMG-2287",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-11-07T08:29:57Z"
+  },
+  {
+    "id": "TPT-40395",
+    "hiringManagerId": "HMG-2299",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-11-08T00:07:16Z"
+  },
+  {
+    "id": "TPT-40396",
+    "hiringManagerId": "HMG-2231",
+    "requisitionId": "REQ-3149",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-11-08T03:03:57Z"
+  },
+  {
+    "id": "TPT-40397",
+    "hiringManagerId": "HMG-2168",
+    "requisitionId": "REQ-3081",
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-11-09T20:59:34Z"
+  },
+  {
+    "id": "TPT-40398",
+    "hiringManagerId": "HMG-2054",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-10T09:19:51Z"
+  },
+  {
+    "id": "TPT-40399",
+    "hiringManagerId": "HMG-2025",
+    "requisitionId": "REQ-3139",
+    "type": "Meeting",
+    "subject": "Kickoff meeting",
+    "occurredAt": "2026-11-10T18:29:30Z"
+  },
+  {
+    "id": "TPT-40400",
+    "hiringManagerId": "HMG-2081",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-11T02:29:29Z"
+  },
+  {
+    "id": "TPT-40401",
+    "hiringManagerId": "HMG-2194",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-11-11T04:29:27Z"
+  },
+  {
+    "id": "TPT-40402",
+    "hiringManagerId": "HMG-2082",
+    "requisitionId": "REQ-3103",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-11-11T11:48:14Z"
+  },
+  {
+    "id": "TPT-40403",
+    "hiringManagerId": "HMG-2269",
+    "requisitionId": "REQ-3133",
+    "type": "Email",
+    "subject": "Sent fee agreement",
+    "occurredAt": "2026-11-11T16:31:48Z"
+  },
+  {
+    "id": "TPT-40404",
+    "hiringManagerId": "HMG-2272",
+    "requisitionId": "REQ-3092",
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-11-11T18:21:34Z"
+  },
+  {
+    "id": "TPT-40405",
+    "hiringManagerId": "HMG-2224",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-11-13T08:10:09Z"
+  },
+  {
+    "id": "TPT-40406",
+    "hiringManagerId": "HMG-2160",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-11-14T04:03:52Z"
+  },
+  {
+    "id": "TPT-40407",
+    "hiringManagerId": "HMG-2270",
+    "requisitionId": "REQ-3115",
+    "type": "Call",
+    "subject": "Intake call",
+    "occurredAt": "2026-11-14T11:08:42Z"
+  },
+  {
+    "id": "TPT-40408",
+    "hiringManagerId": "HMG-2206",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Requested job description",
+    "occurredAt": "2026-11-14T13:05:20Z"
+  },
+  {
+    "id": "TPT-40409",
+    "hiringManagerId": "HMG-2093",
+    "requisitionId": null,
+    "type": "Call",
+    "subject": "Candidate feedback",
+    "occurredAt": "2026-11-15T19:08:24Z"
+  },
+  {
+    "id": "TPT-40410",
+    "hiringManagerId": "HMG-2213",
+    "requisitionId": "REQ-3022",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-11-17T06:56:03Z"
+  },
+  {
+    "id": "TPT-40411",
+    "hiringManagerId": "HMG-2061",
+    "requisitionId": "REQ-3084",
+    "type": "Call",
+    "subject": "Offer debrief",
+    "occurredAt": "2026-11-17T07:04:13Z"
+  },
+  {
+    "id": "TPT-40412",
+    "hiringManagerId": "HMG-2004",
+    "requisitionId": "REQ-3067",
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-17T21:17:27Z"
+  },
+  {
+    "id": "TPT-40413",
+    "hiringManagerId": "HMG-2275",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-18T22:11:47Z"
+  },
+  {
+    "id": "TPT-40414",
+    "hiringManagerId": "HMG-2291",
+    "requisitionId": "REQ-3078",
+    "type": "Call",
+    "subject": "Salary band discussion",
+    "occurredAt": "2026-11-19T03:29:12Z"
+  },
+  {
+    "id": "TPT-40415",
+    "hiringManagerId": "HMG-2102",
+    "requisitionId": "REQ-3013",
+    "type": "Call",
+    "subject": "Pipeline review",
+    "occurredAt": "2026-11-19T04:25:15Z"
+  },
+  {
+    "id": "TPT-40416",
+    "hiringManagerId": "HMG-2154",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent interview schedule",
+    "occurredAt": "2026-11-19 04:35"
+  },
+  {
+    "id": "TPT-40417",
+    "hiringManagerId": "HMG-2201",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-19T06:48:45Z"
+  },
+  {
+    "id": "TPT-40418",
+    "hiringManagerId": "HMG-2246",
+    "requisitionId": null,
+    "type": "Meeting",
+    "subject": "Account review",
+    "occurredAt": "2026-11-19T09:23:53Z"
+  },
+  {
+    "id": "TPT-40419",
+    "hiringManagerId": "HMG-2168",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent candidate profile",
+    "occurredAt": "2026-11-19T21:07:29Z"
+  },
+  {
+    "id": "TPT-40420",
+    "hiringManagerId": "HMG-2206",
+    "requisitionId": null,
+    "type": "Email",
+    "subject": "Sent shortlist",
+    "occurredAt": "2026-11-20T16:40:22Z"
+  }
+]

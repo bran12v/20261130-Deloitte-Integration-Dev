@@ -1,0 +1,574 @@
+[
+  {
+    "id": "SHP-1001",
+    "name": "Juniper Flats Lumber",
+    "industry": "Building Materials",
+    "type": "Contract",
+    "website": "https://www.juniper-flats-lumber.example",
+    "phone": "(512) 555-0138",
+    "annualFreightSpend": 3205000
+  },
+  {
+    "id": "SHP-1002",
+    "name": "Jackrabbit Containers",
+    "industry": "Paper & Packaging",
+    "type": "Contract",
+    "website": "https://www.jackrabbit-containers.example",
+    "phone": "206-555-0152",
+    "annualFreightSpend": 2945000
+  },
+  {
+    "id": "SHP-1003",
+    "name": "Cottonwood Coatings",
+    "industry": "Chemicals",
+    "type": "Contract",
+    "website": null,
+    "phone": "303-555-0176",
+    "annualFreightSpend": 3562500
+  },
+  {
+    "id": "SHP-1004",
+    "name": "Ironhorse Brake Systems",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.ironhorse-brake-systems.example",
+    "phone": "702-555-0172",
+    "annualFreightSpend": 115000
+  },
+  {
+    "id": "SHP-1005",
+    "name": "Dry Creek Resins",
+    "industry": "Chemicals",
+    "type": "Contract",
+    "website": "https://www.dry-creek-resins.example",
+    "phone": "617-555-0121",
+    "annualFreightSpend": null
+  },
+  {
+    "id": "SHP-1006",
+    "name": "Quarry Road Grain",
+    "industry": "Agriculture",
+    "type": "Spot",
+    "website": "https://www.quarry-road-grain.example",
+    "phone": "312.555.0183",
+    "annualFreightSpend": 3637500
+  },
+  {
+    "id": "SHP-1007",
+    "name": "Mule Creek Grain",
+    "industry": "Pharmaceuticals",
+    "type": "Dedicated",
+    "website": "https://www.mule-creek-grain.example",
+    "phone": "1-617-555-0158",
+    "annualFreightSpend": 1050000
+  },
+  {
+    "id": "SHP-1008",
+    "name": "Hayloft Seating",
+    "industry": null,
+    "type": "Contract",
+    "website": "https://www.hayloft-seating.example",
+    "phone": "(919) 555-0148",
+    "annualFreightSpend": 865000
+  },
+  {
+    "id": "SHP-1009",
+    "name": "Lantern Ridge Home Furnishings",
+    "industry": "Furniture",
+    "type": "Spot",
+    "website": "https://www.lantern-ridge-home-furnishings.example",
+    "phone": "617-555-0125",
+    "annualFreightSpend": 3337500
+  },
+  {
+    "id": "SHP-1010",
+    "name": "Bitterroot Seating",
+    "industry": "Furniture",
+    "website": "https://www.bitterroot-seating.example",
+    "phone": "919.555.0177",
+    "annualFreightSpend": 2632500
+  },
+  {
+    "id": "SHP-1011",
+    "name": "Ironweed Drivetrain",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.ironweed-drivetrain.example",
+    "phone": "+1 312 555 0101",
+    "annualFreightSpend": 3755000
+  },
+  {
+    "id": "SHP-1012",
+    "name": "Red Clay Auto Parts",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.red-clay-auto-parts.example",
+    "phone": "702-555-0182"
+  },
+  {
+    "id": "SHP-1013",
+    "name": "Plowshare Resins",
+    "industry": "Chemicals",
+    "type": "Contract",
+    "website": "https://www.plowshare-resins.example",
+    "phone": "(303) 555-0107",
+    "annualFreightSpend": 3747500
+  },
+  {
+    "id": "SHP-1014",
+    "name": "Dusty Trail Polymers",
+    "industry": "Chemicals",
+    "type": "Spot",
+    "website": "https://www.dusty-trail-polymers.example",
+    "phone": "702-555-0110",
+    "annualFreightSpend": 3962500
+  },
+  {
+    "id": "SHP-1015",
+    "name": "Oxbow Drivetrain",
+    "industry": "Automotive Parts",
+    "type": "Spot",
+    "website": "https://www.oxbow-drivetrain.example",
+    "phone": "612.555.0198",
+    "annualFreightSpend": 1437500
+  },
+  {
+    "id": "SHP-1016",
+    "name": "Old Ferry Paper",
+    "industry": "Paper & Packaging",
+    "type": "spot",
+    "website": "https://www.old-ferry-paper.example",
+    "phone": "415-555-0158",
+    "annualFreightSpend": 1695000
+  },
+  {
+    "id": "SHP-1017",
+    "name": "Sawmill Devices",
+    "industry": "Consumer Electronics ",
+    "type": "Contract",
+    "phone": "702-555-0139",
+    "annualFreightSpend": 1727500
+  },
+  {
+    "id": "SHP-1018",
+    "name": "Cedar Ford Chemical",
+    "industry": "Chemicals",
+    "type": "Dedicated",
+    "website": "https://www.cedar-ford-chemical.example",
+    "phone": "919.555.0145",
+    "annualFreightSpend": 3532500
+  },
+  {
+    "id": "SHP-1019",
+    "name": "Millrace Building Supply",
+    "industry": "Building Materials",
+    "type": "Spot",
+    "website": "https://www.millrace-building-supply.example",
+    "phone": "1-919-555-0133",
+    "annualFreightSpend": 280000
+  },
+  {
+    "id": "SHP-1020",
+    "name": "Blue Silo Coatings",
+    "industry": "Chemicals",
+    "type": "Dedicated",
+    "website": "https://www.blue-silo-coatings.example",
+    "phone": "206-555-0107",
+    "annualFreightSpend": 195000
+  },
+  {
+    "id": "SHP-1021",
+    "name": "Wagon Wheel Woodcraft",
+    "industry": "Furniture",
+    "type": "Spot",
+    "website": "https://www.wagon-wheel-woodcraft.example",
+    "phone": "(415) 555-0117",
+    "annualFreightSpend": 877500
+  },
+  {
+    "id": "SHP-1022",
+    "name": "Pine Barrens Orchards",
+    "industry": "Agriculture",
+    "type": "Spot",
+    "website": "https://www.pine-barrens-orchards.example",
+    "phone": "312-555-0107",
+    "annualFreightSpend": 1930000
+  },
+  {
+    "id": "SHP-1023",
+    "name": "Dovecote Resins",
+    "industry": "Chemicals",
+    "type": "Spot",
+    "website": "https://www.dovecote-resins.example",
+    "phone": "919.555.0124",
+    "annualFreightSpend": 1522500
+  },
+  {
+    "id": "SHP-1024",
+    "name": "Iron Gate Orchards",
+    "industry": "Agriculture",
+    "type": "Spot",
+    "website": "https://www.iron-gate-orchards.example",
+    "phone": "919-555-0147",
+    "annualFreightSpend": 1025000
+  },
+  {
+    "id": "SHP-1025",
+    "name": "Furrow Brake Systems",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.furrow-brake-systems.example",
+    "phone": "612-555-0161",
+    "annualFreightSpend": 3630000
+  },
+  {
+    "id": "SHP-1026",
+    "name": "  Kestrel Plains Tech Goods",
+    "industry": "Consumer Electronics",
+    "type": "Spot",
+    "website": "https://www.kestrel-plains-tech-goods.example",
+    "phone": "312-555-0173 x757",
+    "annualFreightSpend": 2517500
+  },
+  {
+    "id": "SHP-1027",
+    "name": "Westfork Creamery",
+    "industry": "Food & Beverage",
+    "type": "Contract",
+    "website": "https://www.westfork-creamery.example",
+    "phone": "(415) 555-0152",
+    "annualFreightSpend": 3742500
+  },
+  {
+    "id": "SHP-1028",
+    "name": "Goldfield Building Supply",
+    "industry": "Building Materials",
+    "type": "Contract",
+    "website": "https://www.goldfield-building-supply.example",
+    "phone": "(404) 555-0111",
+    "annualFreightSpend": 1872500
+  },
+  {
+    "id": "SHP-1029",
+    "name": "Upper Fork Creamery  ",
+    "type": "Contract",
+    "website": "https://www.upper-fork-creamery.example",
+    "phone": "+1 617 555 0167",
+    "annualFreightSpend": 2250000
+  },
+  {
+    "id": "SHP-1030",
+    "name": "Pecan Grove Audio",
+    "industry": "Consumer Electronics",
+    "type": "Spot",
+    "website": "https://www.pecan-grove-audio.example",
+    "phone": "312-555-0146",
+    "annualFreightSpend": 3762500
+  },
+  {
+    "id": "SHP-1031",
+    "name": "Eastfield Audio",
+    "industry": "Consumer Electronics",
+    "type": "Contract",
+    "website": "https://www.eastfield-audio.example",
+    "phone": "612-555-0169",
+    "annualFreightSpend": 1765000
+  },
+  {
+    "id": "SHP-1032",
+    "name": "Kiln Creek Stoneworks",
+    "industry": "Building Materials",
+    "type": "Spot",
+    "website": "https://www.kiln-creek-stoneworks.example",
+    "phone": "617-555-0179",
+    "annualFreightSpend": 3380000
+  },
+  {
+    "id": "SHP-1033",
+    "name": "Hickory Hollow Chemical",
+    "industry": "Chemicals",
+    "type": " Dedicated",
+    "website": "https://www.hickory-hollow-chemical.example",
+    "phone": "702-555-0101",
+    "annualFreightSpend": 1615000
+  },
+  {
+    "id": "SHP-1034",
+    "name": "Stone Wagon Containers",
+    "industry": "Paper & Packaging",
+    "type": "Contract",
+    "website": "https://www.stone-wagon-containers.example",
+    "phone": "312-555-0175",
+    "annualFreightSpend": "2532500"
+  },
+  {
+    "id": "SHP-1035",
+    "name": "Valley Mill Roofing",
+    "industry": "Building Materials",
+    "type": "Contract",
+    "website": "https://www.valley-mill-roofing.example",
+    "phone": "612-555-0114",
+    "annualFreightSpend": 2635000
+  },
+  {
+    "id": "SHP-1036",
+    "name": "Union Mill Grain",
+    "industry": "Agriculture",
+    "type": "Dedicated",
+    "website": "https://www.union-mill-grain.example",
+    "phone": "919-555-0110",
+    "annualFreightSpend": 3800000
+  },
+  {
+    "id": "SHP-1037",
+    "name": "Amber Plains Stoneworks",
+    "industry": "Building Materials",
+    "type": "Spot",
+    "website": "https://www.amber-plains-stoneworks.example",
+    "phone": "+1 303 555 0180",
+    "annualFreightSpend": 1695000
+  },
+  {
+    "id": "SHP-1038",
+    "name": "Grainbelt Electronics",
+    "industry": "CONSUMER ELECTRONICS",
+    "type": "Spot",
+    "website": "https://www.grainbelt-electronics.example",
+    "phone": "312-555-0178",
+    "annualFreightSpend": 1127500
+  },
+  {
+    "id": "SHP-1039",
+    "name": "Junction Point Stoneworks",
+    "industry": "Building Materials",
+    "type": "Contract",
+    "website": "https://www.junction-point-stoneworks.example",
+    "phone": "1-512-555-0136",
+    "annualFreightSpend": "$1,652,500"
+  },
+  {
+    "id": "SHP-1040",
+    "name": "Windrow Electronics",
+    "industry": "Consumer Electronics",
+    "type": "Contract",
+    "website": "https://www.windrow-electronics.example",
+    "phone": "617-555-0117",
+    "annualFreightSpend": 1737500
+  },
+  {
+    "id": "SHP-1041",
+    "name": "Long Furrow Devices",
+    "industry": "Consumer Electronics",
+    "type": "Contract",
+    "website": "https://www.long-furrow-devices.example",
+    "phone": "+1 206 555 0122",
+    "annualFreightSpend": 1927500
+  },
+  {
+    "id": "SHP-1042",
+    "name": "Quillback Provisions",
+    "industry": "Food & Beverage",
+    "type": "Spot",
+    "website": "https://www.quillback-provisions.example",
+    "phone": "312.555.0155",
+    "annualFreightSpend": 795000
+  },
+  {
+    "id": "SHP-1043",
+    "name": "Kettle River Motor Supply",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.kettle-river-motor-supply.example",
+    "phone": "312-555-0122",
+    "annualFreightSpend": 2037500
+  },
+  {
+    "id": "SHP-1044",
+    "name": "Clover Ridge Drivetrain",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.clover-ridge-drivetrain.example",
+    "phone": "+1 404 555 0103",
+    "annualFreightSpend": 3972500
+  },
+  {
+    "id": "SHP-1045",
+    "name": "Echo Valley Beverage Co.",
+    "industry": "Food & Beverage",
+    "type": "Dedicated",
+    "website": "https://www.echo-valley-beverage-co.example",
+    "phone": "617-555-0118",
+    "annualFreightSpend": 2535000
+  },
+  {
+    "id": "SHP-1046",
+    "name": "Larkfield Containers",
+    "industry": "Paper & Packaging",
+    "type": "Spot",
+    "website": "https://www.larkfield-containers.example",
+    "phone": "415-555-0179",
+    "annualFreightSpend": 2470000
+  },
+  {
+    "id": "SHP-1047",
+    "name": "Tin Cup Chemical",
+    "industry": "Chemicals",
+    "type": "SPOT",
+    "website": "https://www.tin-cup-chemical.example",
+    "phone": "404-555-0190",
+    "annualFreightSpend": 1142500
+  },
+  {
+    "id": "SHP-1048",
+    "name": "Broad Acre Seating",
+    "industry": "Furniture",
+    "type": "Contract",
+    "website": "https://www.broad-acre-seating.example",
+    "phone": "1-312-555-0115",
+    "annualFreightSpend": 2787500
+  },
+  {
+    "id": "SHP-1049",
+    "name": "Thresher Polymers",
+    "industry": "Chemicals",
+    "type": "Spot",
+    "website": "https://www.thresher-polymers.example",
+    "phone": "312-555-0124",
+    "annualFreightSpend": 3272500
+  },
+  {
+    "id": "SHP-1050",
+    "name": "Yellow Bluff Brake Systems",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.yellow-bluff-brake-systems.example",
+    "phone": "(312) 555-0188",
+    "annualFreightSpend": 2552500
+  },
+  {
+    "id": "SHP-1051",
+    "name": "Railside Provisions",
+    "industry": "Food & Beverage",
+    "type": "Dedicated",
+    "website": "https://www.railside-provisions.example",
+    "phone": "(415) 555-0146",
+    "annualFreightSpend": 1687500
+  },
+  {
+    "id": "SHP-1052",
+    "name": "Fallow Field Packaging",
+    "industry": "Paper & Packaging",
+    "type": "Dedicated",
+    "website": "https://www.fallow-field-packaging.example",
+    "phone": "404-555-0177",
+    "annualFreightSpend": 832500
+  },
+  {
+    "id": "SHP-1053",
+    "name": "Gravel Bend Home Furnishings",
+    "industry": "Furniture",
+    "type": "Spot",
+    "website": "https://www.gravel-bend-home-furnishings.example",
+    "phone": "404.555.0143",
+    "annualFreightSpend": "$322,500"
+  },
+  {
+    "id": "SHP-1054",
+    "name": "Nine Mile Resins  ",
+    "industry": "chemicals",
+    "type": "Contract",
+    "website": "https://www.nine-mile-resins.example",
+    "phone": "9195550114",
+    "annualFreightSpend": 1772500
+  },
+  {
+    "id": "SHP-1055",
+    "name": "North Fork Farms",
+    "industry": "Agriculture",
+    "type": "Spot",
+    "website": "https://www.north-fork-farms.example",
+    "phone": "(919) 555-0136",
+    "annualFreightSpend": 2287500
+  },
+  {
+    "id": "SHP-1056",
+    "name": "Ashbury Home Furnishings",
+    "industry": "furniture",
+    "type": "Contract",
+    "website": "https://www.ashbury-home-furnishings.example",
+    "phone": "617-555-0178",
+    "annualFreightSpend": 2455000
+  },
+  {
+    "id": "SHP-1057",
+    "name": "Hollins Ford Farms",
+    "industry": "Agriculture",
+    "type": "Contract",
+    "website": "https://www.hollins-ford-farms.example ",
+    "phone": "+1 206 555 0156",
+    "annualFreightSpend": 3667500
+  },
+  {
+    "id": "SHP-1058",
+    "name": "Prairie Mill Box Co.",
+    "industry": "Paper & Packaging",
+    "type": "Spot",
+    "website": "https://www.prairie-mill-box-co.example",
+    "phone": "555-0184",
+    "annualFreightSpend": null
+  },
+  {
+    "id": "SHP-1059",
+    "name": "Sandhill Motor Supply",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.sandhill-motor-supply.example",
+    "phone": "512-555-0107",
+    "annualFreightSpend": 1560000
+  },
+  {
+    "id": "SHP-1060",
+    "name": "Elk Ridge Devices",
+    "industry": "Consumer Electronics",
+    "type": "Contract",
+    "website": "https://www.elk-ridge-devices.example",
+    "phone": "312-555-0151",
+    "annualFreightSpend": "$697,500"
+  },
+  {
+    "id": "SHP-1061",
+    "name": "PECAN GROVE AUDIO",
+    "industry": "Consumer Electronics",
+    "type": "Spot",
+    "website": "https://www.pecan-grove-audio.example",
+    "phone": "312-555-0101",
+    "annualFreightSpend": 3762500
+  },
+  {
+    "id": "SHP-1062",
+    "name": "thresher polymers ",
+    "industry": "Chemicals",
+    "type": "Spot",
+    "website": null,
+    "phone": "303-555-0110",
+    "annualFreightSpend": null
+  },
+  {
+    "id": "SHP-1063",
+    "name": " Ironweed Drivetrain",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": "https://www.ironweed-drivetrain.example",
+    "phone": "312-555-0117",
+    "annualFreightSpend": 3755000
+  },
+  {
+    "id": "SHP-1064",
+    "name": "sandhill motor supply",
+    "industry": "Automotive Parts",
+    "type": "Contract",
+    "website": null,
+    "phone": "512-555-0123",
+    "annualFreightSpend": 1560000
+  }
+]

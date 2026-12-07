@@ -1,0 +1,574 @@
+[
+  {
+    "id": "BUS-1001",
+    "name": "Gateway Hauling",
+    "businessClass": "Trucking",
+    "type": "Active Client",
+    "website": "https://www.gateway-hauling.example",
+    "phone": "415.555.0114",
+    "annualPayroll": 2155000
+  },
+  {
+    "id": "BUS-1002",
+    "name": "Dunes Pharmacy",
+    "businessClass": "Retail",
+    "type": "Prospect",
+    "website": "https://www.dunes-pharmacy.example",
+    "phone": "(312) 555-0116",
+    "annualPayroll": "$70,000"
+  },
+  {
+    "id": "BUS-1003",
+    "name": "  Downtown Dental",
+    "businessClass": "Healthcare",
+    "type": "Active Client",
+    "website": "https://www.downtown-dental.example",
+    "phone": "206-555-0198",
+    "annualPayroll": 3460000
+  },
+  {
+    "id": "BUS-1004",
+    "name": "Lamplight Fabrication",
+    "businessClass": "Manufacturing",
+    "type": "Active Client",
+    "website": "https://www.lamplight-fabrication.example",
+    "phone": "+1 617 555 0144",
+    "annualPayroll": 135000
+  },
+  {
+    "id": "BUS-1005",
+    "name": "Prairie Rose Builders",
+    "businessClass": "Contractors",
+    "type": "Prospect",
+    "website": "https://www.prairie-rose-builders.example",
+    "phone": "415-555-0106",
+    "annualPayroll": 4425000
+  },
+  {
+    "id": "BUS-1006",
+    "name": "Hearthside Consulting",
+    "businessClass": "Professional Services",
+    "type": "Active Client",
+    "website": "https://www.hearthside-consulting.example",
+    "phone": "1-612-555-0126",
+    "annualPayroll": 2870000
+  },
+  {
+    "id": "BUS-1007",
+    "name": "Tri-County Kitchen",
+    "businessClass": "Restaurants",
+    "type": "Active Client",
+    "website": "https://www.tri-county-kitchen.example",
+    "phone": "617-555-0149",
+    "annualPayroll": 375000
+  },
+  {
+    "id": "BUS-1008",
+    "name": "Union Hill Realty",
+    "businessClass": "Real Estate",
+    "type": "Active Client",
+    "website": "https://www.union-hill-realty.example",
+    "phone": "415-555-0140",
+    "annualPayroll": 3910000
+  },
+  {
+    "id": "BUS-1009",
+    "name": "Evermore Pharmacy  ",
+    "businessClass": "Retail",
+    "type": "Active Client",
+    "website": "https://www.evermore-pharmacy.example",
+    "phone": "702-555-0182",
+    "annualPayroll": 3125000
+  },
+  {
+    "id": "BUS-1010",
+    "name": "Eastside Kitchen",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.eastside-kitchen.example",
+    "phone": "415-555-0118",
+    "annualPayroll": 5065000
+  },
+  {
+    "id": "BUS-1011",
+    "name": "Kingfield Pharmacy",
+    "businessClass": "Retail",
+    "type": "Program Business",
+    "website": "https://www.kingfield-pharmacy.example",
+    "phone": "303-555-0171",
+    "annualPayroll": 2500000
+  },
+  {
+    "id": "BUS-1012",
+    "name": "Riverside Contracting",
+    "businessClass": "Contractors",
+    "website": "https://www.riverside-contracting.example",
+    "phone": "206-555-0157",
+    "annualPayroll": 1965000
+  },
+  {
+    "id": "BUS-1013",
+    "name": "Midtown Pizzeria",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.midtown-pizzeria.example",
+    "phone": "612-555-0102",
+    "annualPayroll": 5435000
+  },
+  {
+    "id": "BUS-1014",
+    "name": "Westside Transport",
+    "businessClass": "Trucking",
+    "type": "Program Business",
+    "website": "https://www.westside-transport.example",
+    "phone": "702-555-0112",
+    "annualPayroll": 3180000
+  },
+  {
+    "id": "BUS-1015",
+    "name": "Foothill Engineering",
+    "businessClass": "Professional Services",
+    "type": "Active Client",
+    "website": "https://www.foothill-engineering.example",
+    "phone": "3035550187",
+    "annualPayroll": "$3,445,000"
+  },
+  {
+    "id": "BUS-1016",
+    "name": "Anchor Bay Hardware",
+    "businessClass": "Retail",
+    "type": "Prospect",
+    "website": "https://www.anchor-bay-hardware.example",
+    "phone": "617-555-0116",
+    "annualPayroll": 5420000
+  },
+  {
+    "id": "BUS-1017",
+    "name": "Hometown Hardware",
+    "businessClass": "Retail",
+    "type": "Active Client",
+    "website": "https://www.hometown-hardware.example",
+    "phone": "1-303-555-0185",
+    "annualPayroll": 3010000
+  },
+  {
+    "id": "BUS-1018",
+    "name": "Yorktown Storage",
+    "businessClass": "Real Estate",
+    "type": "Prospect",
+    "website": "https://www.yorktown-storage.example",
+    "phone": "1-617-555-0169",
+    "annualPayroll": 3410000
+  },
+  {
+    "id": "BUS-1019",
+    "name": "Village Hardware",
+    "businessClass": "Retail",
+    "type": "Program Business",
+    "website": "https://www.village-hardware.example",
+    "phone": "(512) 555-0114",
+    "annualPayroll": "1345000"
+  },
+  {
+    "id": "BUS-1020",
+    "name": "Kingsway Trucking",
+    "businessClass": "Trucking",
+    "type": "Program Business",
+    "website": "https://www.kingsway-trucking.example",
+    "phone": "415-555-0149",
+    "annualPayroll": null
+  },
+  {
+    "id": "BUS-1021",
+    "name": "Cornerstone Storage",
+    "businessClass": "Aviation",
+    "type": "Active Client",
+    "website": "https://www.cornerstone-storage.example",
+    "phone": "415-555-0135"
+  },
+  {
+    "id": "BUS-1022",
+    "name": "Red Oak Family Practice",
+    "businessClass": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.red-oak-family-practice.example",
+    "phone": "(415) 555-0100",
+    "annualPayroll": 5470000
+  },
+  {
+    "id": "BUS-1023",
+    "name": "Uptown Plastics",
+    "businessClass": "Manufacturing",
+    "type": "Active Client",
+    "website": "https://www.uptown-plastics.example",
+    "phone": "612-555-0132",
+    "annualPayroll": 555000
+  },
+  {
+    "id": "BUS-1024",
+    "name": "Southgate Transport",
+    "businessClass": "Trucking",
+    "type": "Active Client",
+    "website": "https://www.southgate-transport.example",
+    "phone": "6175550102",
+    "annualPayroll": 3875000
+  },
+  {
+    "id": "BUS-1025",
+    "name": "Landmark Builders",
+    "businessClass": "Contractors ",
+    "type": "Active Client",
+    "website": "https://www.landmark-builders.example",
+    "phone": "617-555-0185",
+    "annualPayroll": 1205000
+  },
+  {
+    "id": "BUS-1026",
+    "name": "Dockside Dental",
+    "businessClass": "Healthcare",
+    "type": "ACTIVE CLIENT",
+    "website": "https://www.dockside-dental.example",
+    "phone": "206-555-0169",
+    "annualPayroll": 1505000
+  },
+  {
+    "id": "BUS-1027",
+    "name": "Iron Range Properties",
+    "businessClass": "real estate",
+    "type": "Active Client",
+    "website": "https://www.iron-range-properties.example",
+    "phone": "617-555-0143",
+    "annualPayroll": 3090000
+  },
+  {
+    "id": "BUS-1028",
+    "name": "Bridgeview Kitchen",
+    "type": "Prospect",
+    "website": "https://www.bridgeview-kitchen.example",
+    "phone": "617.555.0185",
+    "annualPayroll": 4675000
+  },
+  {
+    "id": "BUS-1029",
+    "name": "Bayside Pharmacy",
+    "businessClass": "Retail",
+    "type": "Program Business",
+    "website": "https://www.bayside-pharmacy.example",
+    "phone": "206-555-0114",
+    "annualPayroll": 1925000
+  },
+  {
+    "id": "BUS-1030",
+    "name": "Parkway Freight Lines  ",
+    "businessClass": "Trucking",
+    "type": "Prospect",
+    "website": "https://www.parkway-freight-lines.example",
+    "phone": "+1 415 555 0174",
+    "annualPayroll": 260000
+  },
+  {
+    "id": "BUS-1031",
+    "name": "Elm Street Realty",
+    "businessClass": null,
+    "type": "Active Client",
+    "phone": "555-0103",
+    "annualPayroll": 2310000
+  },
+  {
+    "id": "BUS-1032",
+    "name": "Interstate Fabrication",
+    "businessClass": "Manufacturing",
+    "type": " Prospect",
+    "website": "https://www.interstate-fabrication.example",
+    "phone": "1-312-555-0189",
+    "annualPayroll": 2400000
+  },
+  {
+    "id": "BUS-1033",
+    "name": "Main Street Diner",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.main-street-diner.example",
+    "phone": "(919) 555-0162",
+    "annualPayroll": 3465000
+  },
+  {
+    "id": "BUS-1034",
+    "name": "Canyon Kitchen",
+    "businessClass": "Restaurants",
+    "type": "Program Business",
+    "website": "https://www.canyon-kitchen.example",
+    "phone": "206.555.0160",
+    "annualPayroll": 4010000
+  },
+  {
+    "id": "BUS-1035",
+    "name": "Blue Ridge Hauling",
+    "businessClass": "Trucking",
+    "type": "Prospect",
+    "website": "https://www.blue-ridge-hauling.example",
+    "phone": "(404) 555-0171",
+    "annualPayroll": 2480000
+  },
+  {
+    "id": "BUS-1036",
+    "name": "Big Sky Builders",
+    "businessClass": "Contractors",
+    "type": "Active Client",
+    "website": "https://www.big-sky-builders.example",
+    "phone": "(702) 555-0185",
+    "annualPayroll": 5380000
+  },
+  {
+    "id": "BUS-1037",
+    "name": "Jetty Freight Lines",
+    "businessClass": "Trucking",
+    "type": "Prospect",
+    "website": "https://www.jetty-freight-lines.example",
+    "phone": "415-555-0191",
+    "annualPayroll": "$1,690,000"
+  },
+  {
+    "id": "BUS-1038",
+    "name": "Yarborough Kitchen",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.yarborough-kitchen.example",
+    "phone": "512-555-0136",
+    "annualPayroll": 955000
+  },
+  {
+    "id": "BUS-1039",
+    "name": "Ash Hollow Architects",
+    "businessClass": "Professional Services",
+    "type": "Active Client",
+    "website": "https://www.ash-hollow-architects.example",
+    "phone": "512-555-0125",
+    "annualPayroll": 4130000
+  },
+  {
+    "id": "BUS-1040",
+    "name": "Oakdale Architects",
+    "businessClass": "Professional Services",
+    "type": "Active Client",
+    "website": "https://www.oakdale-architects.example",
+    "phone": "(612) 555-0179",
+    "annualPayroll": 240000
+  },
+  {
+    "id": "BUS-1041",
+    "name": "Granite Pizzeria",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.granite-pizzeria.example",
+    "phone": "312-555-0122",
+    "annualPayroll": 2495000
+  },
+  {
+    "id": "BUS-1042",
+    "name": "Goldleaf Pharmacy",
+    "businessClass": "Retail",
+    "type": "active client",
+    "website": "https://www.goldleaf-pharmacy.example",
+    "phone": "512-555-0132",
+    "annualPayroll": 1670000
+  },
+  {
+    "id": "BUS-1043",
+    "name": "Newmarket Boutique",
+    "businessClass": "Retail",
+    "type": "Active Client",
+    "website": "https://www.newmarket-boutique.example",
+    "phone": "303-555-0109",
+    "annualPayroll": 5570000
+  },
+  {
+    "id": "BUS-1044",
+    "name": "Jefferson Roofing",
+    "businessClass": "Contractors",
+    "type": "Active Client",
+    "website": "https://www.jefferson-roofing.example",
+    "phone": "612-555-0165",
+    "annualPayroll": 5330000
+  },
+  {
+    "id": "BUS-1045",
+    "name": "Northside Fabrication",
+    "businessClass": "Manufacturing",
+    "type": "Active Client",
+    "website": "https://www.northside-fabrication.example",
+    "phone": "312-555-0188",
+    "annualPayroll": 2405000
+  },
+  {
+    "id": "BUS-1046",
+    "name": "Crossroads Grill",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.crossroads-grill.example",
+    "phone": "312-555-0104 x962",
+    "annualPayroll": 5655000
+  },
+  {
+    "id": "BUS-1047",
+    "name": "Fieldcrest Freight Lines",
+    "businessClass": "Trucking",
+    "type": "Prospect",
+    "website": "https://www.fieldcrest-freight-lines.example",
+    "phone": "702-555-0124",
+    "annualPayroll": 395000
+  },
+  {
+    "id": "BUS-1048",
+    "name": "Ironworks Garden Center",
+    "businessClass": "Retail",
+    "type": "Active Client",
+    "website": "https://www.ironworks-garden-center.example",
+    "phone": "(404) 555-0109",
+    "annualPayroll": 425000
+  },
+  {
+    "id": "BUS-1049",
+    "name": "Harbor Machining",
+    "businessClass": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.harbor-machining.example",
+    "phone": "(919) 555-0186",
+    "annualPayroll": 4205000
+  },
+  {
+    "id": "BUS-1050",
+    "name": "Millpond Manufacturing",
+    "businessClass": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.millpond-manufacturing.example",
+    "phone": "(702) 555-0104",
+    "annualPayroll": 3370000
+  },
+  {
+    "id": "BUS-1051",
+    "name": "Valley Grill",
+    "businessClass": "Restaurants",
+    "type": "Prospect",
+    "website": "https://www.valley-grill.example",
+    "phone": "3035550127",
+    "annualPayroll": 3515000
+  },
+  {
+    "id": "BUS-1052",
+    "name": "Junction Hardware",
+    "businessClass": "RETAIL",
+    "type": "Active Client",
+    "website": "https://www.junction-hardware.example",
+    "phone": "415-555-0164",
+    "annualPayroll": 375000
+  },
+  {
+    "id": "BUS-1053",
+    "name": "Lakeside Family Practice",
+    "businessClass": "Healthcare",
+    "type": "Active Client",
+    "website": "https://www.lakeside-family-practice.example",
+    "phone": "612.555.0140",
+    "annualPayroll": 1500000
+  },
+  {
+    "id": "BUS-1054",
+    "name": "Twin City Machining",
+    "businessClass": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.twin-city-machining.example",
+    "phone": "404-555-0159",
+    "annualPayroll": 855000
+  },
+  {
+    "id": "BUS-1055",
+    "name": "Five Points Family Practice",
+    "businessClass": "Healthcare",
+    "type": "Active Client",
+    "website": "https://www.five-points-family-practice.example",
+    "phone": "206-555-0110",
+    "annualPayroll": 4670000
+  },
+  {
+    "id": "BUS-1056",
+    "name": "Water Street Plastics",
+    "businessClass": "Manufacturing",
+    "type": "Program Business",
+    "website": null,
+    "phone": "919-555-0159",
+    "annualPayroll": null
+  },
+  {
+    "id": "BUS-1057",
+    "name": "Silver Creek Hauling",
+    "businessClass": "Trucking",
+    "type": "Prospect",
+    "website": "https://www.silver-creek-hauling.example",
+    "phone": "(303) 555-0146",
+    "annualPayroll": 3785000
+  },
+  {
+    "id": "BUS-1058",
+    "name": "Knollwood Dental",
+    "businessClass": "healthcare",
+    "type": "Active Client",
+    "website": "https://www.knollwood-dental.example",
+    "phone": "415-555-0162",
+    "annualPayroll": 2375000
+  },
+  {
+    "id": "BUS-1059",
+    "name": "Quarry Lane Contracting",
+    "businessClass": "Contractors",
+    "type": "Program Business",
+    "website": "https://www.quarry-lane-contracting.example ",
+    "phone": "206-555-0121",
+    "annualPayroll": 3320000
+  },
+  {
+    "id": "BUS-1060",
+    "name": "Old Town Physical Therapy",
+    "businessClass": "Healthcare",
+    "type": "Active Client",
+    "website": "https://www.old-town-physical-therapy.example",
+    "phone": "+1 312 555 0195",
+    "annualPayroll": 4390000
+  },
+  {
+    "id": "BUS-1061",
+    "name": "BIG SKY BUILDERS",
+    "businessClass": "Contractors",
+    "type": "Active Client",
+    "website": "https://www.big-sky-builders.example",
+    "phone": "512-555-0153",
+    "annualPayroll": 5380000
+  },
+  {
+    "id": "BUS-1062",
+    "name": "hometown hardware ",
+    "businessClass": "Retail",
+    "type": "Active Client",
+    "website": null,
+    "phone": "702-555-0129",
+    "annualPayroll": null
+  },
+  {
+    "id": "BUS-1063",
+    "name": " Kingfield Pharmacy",
+    "businessClass": "Retail",
+    "type": "Program Business",
+    "website": "https://www.kingfield-pharmacy.example",
+    "phone": "303-555-0116",
+    "annualPayroll": 2500000
+  },
+  {
+    "id": "BUS-1064",
+    "name": "lamplight fabrication",
+    "businessClass": "Manufacturing",
+    "type": "Active Client",
+    "website": null,
+    "phone": "404-555-0109",
+    "annualPayroll": 135000
+  }
+]

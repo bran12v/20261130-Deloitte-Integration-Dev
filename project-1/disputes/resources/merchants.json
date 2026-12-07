@@ -1,0 +1,574 @@
+[
+  {
+    "id": "MER-1001",
+    "name": "Gingham Skincare",
+    "merchantCategory": "Health & Beauty",
+    "type": "Standard",
+    "website": "https://www.gingham-skincare.example",
+    "phone": "1-303-555-0160",
+    "monthlyVolume": "$1,374,000"
+  },
+  {
+    "id": "MER-1002",
+    "name": "Moss Tours",
+    "merchantCategory": "Travel",
+    "type": "Standard",
+    "website": "https://www.moss-tours.example",
+    "phone": "415-555-0156 x693",
+    "monthlyVolume": 557000
+  },
+  {
+    "id": "MER-1003",
+    "name": "Kettle Threads",
+    "merchantCategory": "Apparel",
+    "type": "STANDARD",
+    "website": "https://www.kettle-threads.example",
+    "phone": "702-555-0109",
+    "monthlyVolume": 3108000
+  },
+  {
+    "id": "MER-1004",
+    "name": "Quarter Moon Living",
+    "merchantCategory": "Home Goods",
+    "type": "Onboarding",
+    "website": "https://www.quarter-moon-living.example",
+    "phone": "702-555-0105",
+    "monthlyVolume": 3059000
+  },
+  {
+    "id": "MER-1005",
+    "name": "Tumbleweed Home",
+    "merchantCategory": "Home Goods",
+    "type": "Standard",
+    "website": "https://www.tumbleweed-home.example",
+    "phone": "1-206-555-0180",
+    "monthlyVolume": 3849000
+  },
+  {
+    "id": "MER-1006",
+    "name": "Harbor Light Beauty",
+    "merchantCategory": "Health & Beauty",
+    "type": "Standard",
+    "website": "https://www.harbor-light-beauty.example",
+    "phone": "617-555-0196",
+    "monthlyVolume": 370000
+  },
+  {
+    "id": "MER-1007",
+    "name": "Goldfinch Decor",
+    "merchantCategory": "Home Goods",
+    "type": "High Risk",
+    "website": "https://www.goldfinch-decor.example",
+    "phone": "512-555-0199",
+    "monthlyVolume": 1248000
+  },
+  {
+    "id": "MER-1008",
+    "name": "Red Kite Gadgets",
+    "merchantCategory": "Electronics",
+    "type": "High Risk",
+    "website": "https://www.red-kite-gadgets.example",
+    "phone": "612-555-0124",
+    "monthlyVolume": 1484000
+  },
+  {
+    "id": "MER-1009",
+    "name": "Jasmine Bistro",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.jasmine-bistro.example",
+    "phone": "919-555-0151",
+    "monthlyVolume": 3320000
+  },
+  {
+    "id": "MER-1010",
+    "name": "Fig & Thistle Boutique",
+    "merchantCategory": "Apparel",
+    "type": "Standard",
+    "website": null,
+    "phone": "(702) 555-0125",
+    "monthlyVolume": 742000
+  },
+  {
+    "id": "MER-1011",
+    "name": "Copperleaf Apothecary",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": "https://www.copperleaf-apothecary.example",
+    "phone": "702-555-0135",
+    "monthlyVolume": 2073000
+  },
+  {
+    "id": "MER-1012",
+    "name": "Zephyr Lane Home",
+    "merchantCategory": "Home Goods",
+    "type": "Onboarding",
+    "phone": "919-555-0101",
+    "monthlyVolume": null
+  },
+  {
+    "id": "MER-1013",
+    "name": "Nutmeg Housewares",
+    "merchantCategory": "Home Goods",
+    "type": "Onboarding",
+    "website": "https://www.nutmeg-housewares.example",
+    "phone": "(404) 555-0101",
+    "monthlyVolume": 433000
+  },
+  {
+    "id": "MER-1014",
+    "name": "Oak & Anchor Housewares",
+    "merchantCategory": "Home Goods",
+    "type": "Standard",
+    "website": "https://www.oak-anchor-housewares.example",
+    "phone": "415-555-0150",
+    "monthlyVolume": 2448000
+  },
+  {
+    "id": "MER-1015",
+    "name": "Driftless Tickets  ",
+    "merchantCategory": "Ticketing",
+    "type": "Standard",
+    "website": "https://www.driftless-tickets.example",
+    "phone": "404.555.0181",
+    "monthlyVolume": 2977000
+  },
+  {
+    "id": "MER-1016",
+    "name": "Rosemary Lane Apothecary",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": "https://www.rosemary-lane-apothecary.example",
+    "phone": "+1 617 555 0103",
+    "monthlyVolume": 47000
+  },
+  {
+    "id": "MER-1017",
+    "name": "Zest Excursions",
+    "merchantCategory": "Travel",
+    "type": "Onboarding",
+    "website": "https://www.zest-excursions.example",
+    "phone": "206-555-0171",
+    "monthlyVolume": 529000
+  },
+  {
+    "id": "MER-1018",
+    "name": "Marigold Audio",
+    "merchantCategory": "Electronics",
+    "type": "Standard",
+    "website": "https://www.marigold-audio.example",
+    "phone": "(617) 555-0128",
+    "monthlyVolume": 1109000
+  },
+  {
+    "id": "MER-1019",
+    "name": "Apricot Apparel",
+    "merchantCategory": "Apparel",
+    "type": "Onboarding",
+    "website": "https://www.apricot-apparel.example",
+    "phone": "555-0102",
+    "monthlyVolume": 1315000
+  },
+  {
+    "id": "MER-1020",
+    "name": "Birchbark Club",
+    "merchantCategory": "Subscriptions",
+    "type": " Standard",
+    "website": "https://www.birchbark-club.example",
+    "phone": "(612) 555-0143",
+    "monthlyVolume": 121000
+  },
+  {
+    "id": "MER-1021",
+    "name": "Honeycomb Electronics",
+    "merchantCategory": "Electronics",
+    "type": "Onboarding",
+    "website": "https://www.honeycomb-electronics.example",
+    "phone": "1-702-555-0126",
+    "monthlyVolume": 3018000
+  },
+  {
+    "id": "MER-1022",
+    "name": "Cobblestone Skincare",
+    "merchantCategory": "Gambling",
+    "type": "Standard",
+    "website": "https://www.cobblestone-skincare.example",
+    "phone": "617-555-0115",
+    "monthlyVolume": 1097000
+  },
+  {
+    "id": "MER-1023",
+    "name": "Acorn Boutique",
+    "merchantCategory": "Apparel",
+    "type": "High Risk",
+    "website": "https://www.acorn-boutique.example",
+    "phone": "(617) 555-0160",
+    "monthlyVolume": 3039000
+  },
+  {
+    "id": "MER-1024",
+    "name": "Thimble Audio",
+    "merchantCategory": "Electronics",
+    "type": "Standard",
+    "website": "https://www.thimble-audio.example",
+    "phone": "+1 312 555 0104",
+    "monthlyVolume": 3301000
+  },
+  {
+    "id": "MER-1025",
+    "name": "Jubilee Club",
+    "merchantCategory": "Subscriptions",
+    "type": "Standard",
+    "website": "https://www.jubilee-club.example",
+    "phone": "(206) 555-0132",
+    "monthlyVolume": 1322000
+  },
+  {
+    "id": "MER-1026",
+    "name": "Upstate Live",
+    "merchantCategory": "Ticketing",
+    "type": "Onboarding",
+    "website": "https://www.upstate-live.example",
+    "phone": "404-555-0140",
+    "monthlyVolume": 1815000
+  },
+  {
+    "id": "MER-1027",
+    "name": "Dandelion Noodle Bar",
+    "merchantCategory": "Restaurants",
+    "type": "Standard",
+    "website": "https://www.dandelion-noodle-bar.example ",
+    "phone": "617-555-0126",
+    "monthlyVolume": 67000
+  },
+  {
+    "id": "MER-1028",
+    "name": "Olive Branch Subscriptions",
+    "merchantCategory": "Subscriptions",
+    "type": "Standard",
+    "website": "https://www.olive-branch-subscriptions.example",
+    "phone": "1-612-555-0130",
+    "monthlyVolume": 2791000
+  },
+  {
+    "id": "MER-1029",
+    "name": "Mosaic Bistro",
+    "merchantCategory": "Restaurants",
+    "type": "Standard",
+    "website": "https://www.mosaic-bistro.example",
+    "phone": "+1 206 555 0173",
+    "monthlyVolume": 2847000
+  },
+  {
+    "id": "MER-1030",
+    "name": "Hearth Gadgets",
+    "merchantCategory": "Electronics",
+    "type": "Onboarding",
+    "website": "https://www.hearth-gadgets.example",
+    "phone": "1-415-555-0132",
+    "monthlyVolume": 1297000
+  },
+  {
+    "id": "MER-1031",
+    "name": "Velvet Moth Taqueria",
+    "merchantCategory": "Restaurants",
+    "type": "High Risk",
+    "website": "https://www.velvet-moth-taqueria.example",
+    "phone": "617-555-0152",
+    "monthlyVolume": 3017000
+  },
+  {
+    "id": "MER-1032",
+    "name": "Tin Roof Box",
+    "merchantCategory": "Subscriptions",
+    "type": "Standard",
+    "website": "https://www.tin-roof-box.example",
+    "phone": "612-555-0158",
+    "monthlyVolume": 1492000
+  },
+  {
+    "id": "MER-1033",
+    "name": "Sage Clothing Co.",
+    "merchantCategory": "Apparel",
+    "type": "Standard",
+    "website": "https://www.sage-clothing-co.example",
+    "phone": "702-555-0158",
+    "monthlyVolume": 1743000
+  },
+  {
+    "id": "MER-1034",
+    "name": "Elmwood Apothecary",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": "https://www.elmwood-apothecary.example",
+    "phone": "1-312-555-0139",
+    "monthlyVolume": "2905000"
+  },
+  {
+    "id": "MER-1035",
+    "name": "Saltbox Live",
+    "merchantCategory": "Ticketing",
+    "type": "High Risk",
+    "website": "https://www.saltbox-live.example",
+    "phone": "303.555.0104",
+    "monthlyVolume": 2167000
+  },
+  {
+    "id": "MER-1036",
+    "name": "Urban Fern Clothing Co.",
+    "merchantCategory": "apparel",
+    "type": "Onboarding",
+    "website": "https://www.urban-fern-clothing-co.example",
+    "phone": "206-555-0115"
+  },
+  {
+    "id": "MER-1037",
+    "name": "Yarrow Tech Shop",
+    "merchantCategory": "Electronics",
+    "type": "Standard",
+    "website": "https://www.yarrow-tech-shop.example",
+    "phone": "206-555-0117",
+    "monthlyVolume": 2654000
+  },
+  {
+    "id": "MER-1038",
+    "name": "Plum Street Noodle Bar",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.plum-street-noodle-bar.example",
+    "phone": "1-702-555-0128",
+    "monthlyVolume": 3565000
+  },
+  {
+    "id": "MER-1039",
+    "name": "Quince Taqueria",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.quince-taqueria.example",
+    "phone": "415-555-0116",
+    "monthlyVolume": 1238000
+  },
+  {
+    "id": "MER-1040",
+    "name": "Lantern Lane Getaways",
+    "merchantCategory": "Travel",
+    "type": "Standard",
+    "website": "https://www.lantern-lane-getaways.example",
+    "phone": "+1 312 555 0106",
+    "monthlyVolume": 707000
+  },
+  {
+    "id": "MER-1041",
+    "name": "Foxtail Live  ",
+    "merchantCategory": "Ticketing",
+    "type": "Onboarding",
+    "website": "https://www.foxtail-live.example",
+    "phone": "702-555-0179",
+    "monthlyVolume": 1530000
+  },
+  {
+    "id": "MER-1042",
+    "name": "  Indigo Housewares",
+    "merchantCategory": "Home Goods",
+    "type": "Onboarding",
+    "website": "https://www.indigo-housewares.example",
+    "phone": "512-555-0158",
+    "monthlyVolume": null
+  },
+  {
+    "id": "MER-1043",
+    "name": "Blue Heron Threads",
+    "merchantCategory": "Apparel",
+    "type": "Standard",
+    "website": "https://www.blue-heron-threads.example",
+    "phone": "404-555-0137",
+    "monthlyVolume": 1508000
+  },
+  {
+    "id": "MER-1044",
+    "name": "Lark Kitchen",
+    "merchantCategory": null,
+    "type": "Standard",
+    "website": "https://www.lark-kitchen.example",
+    "phone": "415-555-0196",
+    "monthlyVolume": 2871000
+  },
+  {
+    "id": "MER-1045",
+    "name": "Willow Noodle Bar",
+    "merchantCategory": "Restaurants ",
+    "type": "Standard",
+    "website": "https://www.willow-noodle-bar.example",
+    "phone": "206.555.0191",
+    "monthlyVolume": 2231000
+  },
+  {
+    "id": "MER-1046",
+    "name": "Ember Bistro",
+    "merchantCategory": "Restaurants",
+    "type": "Standard",
+    "website": "https://www.ember-bistro.example",
+    "phone": "312-555-0172",
+    "monthlyVolume": 2815000
+  },
+  {
+    "id": "MER-1047",
+    "name": "Juniper Home",
+    "merchantCategory": "home goods",
+    "type": "standard",
+    "website": "https://www.juniper-home.example",
+    "phone": "617-555-0110",
+    "monthlyVolume": 3728000
+  },
+  {
+    "id": "MER-1048",
+    "name": "Lilac Kitchen",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.lilac-kitchen.example",
+    "phone": "617-555-0121",
+    "monthlyVolume": 1041000
+  },
+  {
+    "id": "MER-1049",
+    "name": "Verbena Wellness",
+    "merchantCategory": "Health & Beauty",
+    "website": "https://www.verbena-wellness.example",
+    "phone": "312-555-0142",
+    "monthlyVolume": 2255000
+  },
+  {
+    "id": "MER-1050",
+    "name": "Wildroot Living",
+    "merchantCategory": "Home Goods",
+    "type": "Standard",
+    "website": "https://www.wildroot-living.example",
+    "phone": "312-555-0142",
+    "monthlyVolume": 271000
+  },
+  {
+    "id": "MER-1051",
+    "name": "Cardamom Tours",
+    "merchantCategory": "Travel",
+    "type": "Onboarding",
+    "website": "https://www.cardamom-tours.example",
+    "phone": "312-555-0197",
+    "monthlyVolume": 1948000
+  },
+  {
+    "id": "MER-1052",
+    "name": "Yellow Door Threads",
+    "merchantCategory": "Apparel",
+    "type": "Standard",
+    "website": "https://www.yellow-door-threads.example",
+    "phone": "617.555.0194",
+    "monthlyVolume": 1551000
+  },
+  {
+    "id": "MER-1053",
+    "name": "Sunbeam Living",
+    "merchantCategory": "Home Goods",
+    "type": "Onboarding",
+    "website": "https://www.sunbeam-living.example",
+    "phone": "1-919-555-0111",
+    "monthlyVolume": "$1,607,000"
+  },
+  {
+    "id": "MER-1054",
+    "name": "Fable Noodle Bar",
+    "merchantCategory": "Restaurants",
+    "type": "High Risk",
+    "website": "https://www.fable-noodle-bar.example",
+    "phone": "512-555-0189",
+    "monthlyVolume": 1204000
+  },
+  {
+    "id": "MER-1055",
+    "name": "Kindling Skincare",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": "https://www.kindling-skincare.example",
+    "phone": "(612) 555-0105",
+    "monthlyVolume": 3353000
+  },
+  {
+    "id": "MER-1056",
+    "name": "Pepperpot Club",
+    "merchantCategory": "Subscriptions",
+    "type": "Standard",
+    "website": "https://www.pepperpot-club.example",
+    "phone": "512-555-0196",
+    "monthlyVolume": 1299000
+  },
+  {
+    "id": "MER-1057",
+    "name": "Wren & Ivy Tours",
+    "type": "Onboarding",
+    "website": "https://www.wren-ivy-tours.example",
+    "phone": "1-612-555-0177",
+    "monthlyVolume": 2247000
+  },
+  {
+    "id": "MER-1058",
+    "name": "Paper Crane Living",
+    "merchantCategory": "HOME GOODS",
+    "type": "High Risk",
+    "website": "https://www.paper-crane-living.example",
+    "phone": "617-555-0104",
+    "monthlyVolume": "$3,688,000"
+  },
+  {
+    "id": "MER-1059",
+    "name": "Ironclad Events",
+    "merchantCategory": "Ticketing",
+    "type": "Standard",
+    "website": "https://www.ironclad-events.example",
+    "phone": "404-555-0107",
+    "monthlyVolume": 3658000
+  },
+  {
+    "id": "MER-1060",
+    "name": "Barley Tickets",
+    "merchantCategory": "Ticketing",
+    "type": "High Risk",
+    "website": "https://www.barley-tickets.example",
+    "phone": "415-555-0110",
+    "monthlyVolume": 2900000
+  },
+  {
+    "id": "MER-1061",
+    "name": "QUINCE TAQUERIA",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.quince-taqueria.example",
+    "phone": "404-555-0183",
+    "monthlyVolume": 1238000
+  },
+  {
+    "id": "MER-1062",
+    "name": "rosemary lane apothecary ",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": null,
+    "phone": "404-555-0148",
+    "monthlyVolume": null
+  },
+  {
+    "id": "MER-1063",
+    "name": " Jasmine Bistro",
+    "merchantCategory": "Restaurants",
+    "type": "Onboarding",
+    "website": "https://www.jasmine-bistro.example",
+    "phone": "404-555-0186",
+    "monthlyVolume": 3320000
+  },
+  {
+    "id": "MER-1064",
+    "name": "copperleaf apothecary",
+    "merchantCategory": "Health & Beauty",
+    "type": "Onboarding",
+    "website": null,
+    "phone": "404-555-0137",
+    "monthlyVolume": 2073000
+  }
+]

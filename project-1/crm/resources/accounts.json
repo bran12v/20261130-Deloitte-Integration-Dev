@@ -1,0 +1,574 @@
+[
+  {
+    "id": "ACC-1001",
+    "name": "Quarrystone Freight",
+    "industry": "logistics",
+    "type": "PARTNER",
+    "website": "https://www.quarrystone-freight.example",
+    "phone": "415-555-0108",
+    "annualRevenue": 139750000
+  },
+  {
+    "id": "ACC-1002",
+    "name": "Rookwood Utilities",
+    "industry": "Energy",
+    "type": "Customer",
+    "website": "https://www.rookwood-utilities.example",
+    "phone": "404-555-0133",
+    "annualRevenue": 37000000
+  },
+  {
+    "id": "ACC-1003",
+    "name": "Foxhollow Retail Group",
+    "industry": "Retail",
+    "type": "Customer",
+    "website": "https://www.foxhollow-retail-group.example",
+    "phone": "612-555-0182",
+    "annualRevenue": 363500000
+  },
+  {
+    "id": "ACC-1004",
+    "name": "Corvane Systems",
+    "industry": "Technology",
+    "type": "Partner",
+    "website": "https://www.corvane-systems.example",
+    "phone": "512-555-0113",
+    "annualRevenue": 410250000
+  },
+  {
+    "id": "ACC-1005",
+    "name": "Saltmarsh Manufacturing  ",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.saltmarsh-manufacturing.example",
+    "phone": "512-555-0184",
+    "annualRevenue": 386750000
+  },
+  {
+    "id": "ACC-1006",
+    "name": "Kilnworth Technologies",
+    "industry": "Technology",
+    "type": "Customer",
+    "website": "https://www.kilnworth-technologies.example",
+    "phone": "303-555-0191",
+    "annualRevenue": 65000000
+  },
+  {
+    "id": "ACC-1007",
+    "name": "Kingsmere Academy",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.kingsmere-academy.example",
+    "phone": "(404) 555-0115",
+    "annualRevenue": null
+  },
+  {
+    "id": "ACC-1008",
+    "name": "Frostwick Energy",
+    "industry": "Energy",
+    "type": "Customer",
+    "website": "https://www.frostwick-energy.example",
+    "phone": "555-0139",
+    "annualRevenue": 586250000
+  },
+  {
+    "id": "ACC-1009",
+    "name": "Fallowmere Logistics",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.fallowmere-logistics.example",
+    "phone": "612-555-0107",
+    "annualRevenue": 234250000
+  },
+  {
+    "id": "ACC-1010",
+    "name": "Wrenfield Fabrication",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.wrenfield-fabrication.example",
+    "phone": "512.555.0109",
+    "annualRevenue": 227500000
+  },
+  {
+    "id": "ACC-1011",
+    "name": "Graywick Health",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.graywick-health.example",
+    "phone": "612.555.0173",
+    "annualRevenue": 884750000
+  },
+  {
+    "id": "ACC-1012",
+    "name": "  Briarcliff Outfitters",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.briarcliff-outfitters.example",
+    "phone": "312-555-0189",
+    "annualRevenue": "$456,500,000"
+  },
+  {
+    "id": "ACC-1013",
+    "name": "Larkspur Retail Group",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": null,
+    "phone": "7025550192",
+    "annualRevenue": 878000000
+  },
+  {
+    "id": "ACC-1014",
+    "name": "Harborline Power",
+    "industry": "Energy",
+    "type": "Customer",
+    "website": "https://www.harborline-power.example",
+    "phone": "415-555-0117",
+    "annualRevenue": 723500000
+  },
+  {
+    "id": "ACC-1015",
+    "name": "Moorcroft Bank",
+    "industry": "Financial Services",
+    "type": "Customer",
+    "website": "https://www.moorcroft-bank.example",
+    "phone": "312-555-0198 x258",
+    "annualRevenue": 881500000
+  },
+  {
+    "id": "ACC-1016",
+    "name": "Caldera Renewables",
+    "industry": "Energy",
+    "type": "Prospect",
+    "website": "https://www.caldera-renewables.example",
+    "phone": "303-555-0103",
+    "annualRevenue": 269750000
+  },
+  {
+    "id": "ACC-1017",
+    "name": "Umberline Labs",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.umberline-labs.example",
+    "phone": "(612) 555-0109",
+    "annualRevenue": 748250000
+  },
+  {
+    "id": "ACC-1018",
+    "name": "Quillstone Systems",
+    "industry": "Technology",
+    "type": "Customer",
+    "phone": "612-555-0115",
+    "annualRevenue": 479750000
+  },
+  {
+    "id": "ACC-1019",
+    "name": "Pellmar Outfitters",
+    "industry": "Retail",
+    "type": "Customer",
+    "website": "https://www.pellmar-outfitters.example",
+    "phone": "404-555-0162",
+    "annualRevenue": 787500000
+  },
+  {
+    "id": "ACC-1020",
+    "name": "Cobalt Run Energy",
+    "industry": "ENERGY",
+    "type": "Customer",
+    "website": "https://www.cobalt-run-energy.example",
+    "phone": "4045550104",
+    "annualRevenue": 798000000
+  },
+  {
+    "id": "ACC-1021",
+    "name": "Stillwater Financial",
+    "industry": "Financial Services",
+    "type": "Customer",
+    "website": "https://www.stillwater-financial.example",
+    "phone": "404-555-0182",
+    "annualRevenue": 566750000
+  },
+  {
+    "id": "ACC-1022",
+    "name": "Galeston Distribution",
+    "industry": "Logistics",
+    "type": "Customer",
+    "website": "https://www.galeston-distribution.example",
+    "phone": "206.555.0108",
+    "annualRevenue": 105500000
+  },
+  {
+    "id": "ACC-1023",
+    "name": "Tessaly Power",
+    "industry": "Energy ",
+    "type": "Customer",
+    "website": "https://www.tessaly-power.example",
+    "phone": "(617) 555-0191",
+    "annualRevenue": 363250000
+  },
+  {
+    "id": "ACC-1024",
+    "name": "Halvorsen University",
+    "industry": "Education",
+    "type": " Prospect",
+    "website": "https://www.halvorsen-university.example",
+    "phone": "404-555-0126",
+    "annualRevenue": 648000000
+  },
+  {
+    "id": "ACC-1025",
+    "name": "Northwold Logistics",
+    "industry": "Logistics",
+    "type": "Customer",
+    "website": "https://www.northwold-logistics.example",
+    "phone": "919-555-0186",
+    "annualRevenue": 244750000
+  },
+  {
+    "id": "ACC-1026",
+    "name": "Tamberly Clinics",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": "https://www.tamberly-clinics.example",
+    "phone": "(702) 555-0144",
+    "annualRevenue": 807500000
+  },
+  {
+    "id": "ACC-1027",
+    "name": "Orrin Industries",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.orrin-industries.example",
+    "phone": "4045550194",
+    "annualRevenue": 837250000
+  },
+  {
+    "id": "ACC-1028",
+    "name": "Pinehollow Utilities",
+    "industry": "Energy",
+    "type": "Partner",
+    "website": "https://www.pinehollow-utilities.example",
+    "phone": "404-555-0116",
+    "annualRevenue": 460250000
+  },
+  {
+    "id": "ACC-1029",
+    "name": "Marrowgate Home Goods",
+    "industry": "Retail",
+    "type": "Customer",
+    "website": "https://www.marrowgate-home-goods.example",
+    "phone": "617-555-0123",
+    "annualRevenue": 116750000
+  },
+  {
+    "id": "ACC-1030",
+    "name": "Bluefern Clinics",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": "https://www.bluefern-clinics.example",
+    "phone": "919-555-0196",
+    "annualRevenue": null
+  },
+  {
+    "id": "ACC-1031",
+    "name": "Upland Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.upland-manufacturing.example",
+    "phone": "617-555-0174"
+  },
+  {
+    "id": "ACC-1032",
+    "name": "Verity Software",
+    "industry": "Technology",
+    "type": "Partner",
+    "website": "https://www.verity-software.example",
+    "phone": "(312) 555-0161",
+    "annualRevenue": 635000000
+  },
+  {
+    "id": "ACC-1033",
+    "name": "Highmoor College",
+    "industry": "Education",
+    "type": "Prospect",
+    "website": "https://www.highmoor-college.example",
+    "phone": "919-555-0137",
+    "annualRevenue": 632250000
+  },
+  {
+    "id": "ACC-1034",
+    "name": "Juniper Row Manufacturing",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.juniper-row-manufacturing.example",
+    "phone": "303-555-0133",
+    "annualRevenue": 806000000
+  },
+  {
+    "id": "ACC-1035",
+    "name": "Westerly Manufacturing",
+    "industry": "Manufacturing",
+    "website": "https://www.westerly-manufacturing.example",
+    "phone": "(512) 555-0135",
+    "annualRevenue": 517750000
+  },
+  {
+    "id": "ACC-1036",
+    "name": "Newhollow Clinics",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": "https://www.newhollow-clinics.example",
+    "phone": "(404) 555-0105",
+    "annualRevenue": 481000000
+  },
+  {
+    "id": "ACC-1037",
+    "name": "Elmstead Clinics",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": "https://www.elmstead-clinics.example",
+    "phone": "617.555.0156",
+    "annualRevenue": 752250000
+  },
+  {
+    "id": "ACC-1038",
+    "name": "Glenmora Capital",
+    "industry": "financial services",
+    "type": "Prospect",
+    "website": "https://www.glenmora-capital.example",
+    "phone": "617-555-0109",
+    "annualRevenue": 621500000
+  },
+  {
+    "id": "ACC-1039",
+    "name": "Duskfield Home Goods",
+    "industry": "Retail",
+    "type": "Customer",
+    "website": "https://www.duskfield-home-goods.example",
+    "phone": "303-555-0109",
+    "annualRevenue": 581500000
+  },
+  {
+    "id": "ACC-1040",
+    "name": "Vantmoor Markets",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.vantmoor-markets.example",
+    "phone": "206-555-0123",
+    "annualRevenue": 765500000
+  },
+  {
+    "id": "ACC-1041",
+    "name": "Brackwater Software",
+    "industry": "Technology",
+    "type": "Prospect",
+    "website": "https://www.brackwater-software.example",
+    "phone": "617-555-0197",
+    "annualRevenue": 833000000
+  },
+  {
+    "id": "ACC-1042",
+    "name": "Oakhurst Labs",
+    "industry": "Hospitality",
+    "type": "Customer",
+    "website": "https://www.oakhurst-labs.example",
+    "phone": "(312) 555-0184",
+    "annualRevenue": 44500000
+  },
+  {
+    "id": "ACC-1043",
+    "name": "Driftwood Bank",
+    "industry": "Financial Services",
+    "type": "Partner",
+    "website": "https://www.driftwood-bank.example",
+    "phone": "1-617-555-0126",
+    "annualRevenue": 860750000
+  },
+  {
+    "id": "ACC-1044",
+    "name": "Ravenmoor Health Partners",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.ravenmoor-health-partners.example",
+    "phone": "(617) 555-0133",
+    "annualRevenue": 213250000
+  },
+  {
+    "id": "ACC-1045",
+    "name": "Thornbury Fabrication",
+    "industry": "Manufacturing",
+    "type": "Customer",
+    "website": "https://www.thornbury-fabrication.example",
+    "phone": "617-555-0174",
+    "annualRevenue": 599000000
+  },
+  {
+    "id": "ACC-1046",
+    "name": "Hollins Fabrication",
+    "industry": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.hollins-fabrication.example",
+    "phone": "303.555.0186",
+    "annualRevenue": 885250000
+  },
+  {
+    "id": "ACC-1047",
+    "name": "Mistral Capital",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": "https://www.mistral-capital.example",
+    "phone": "4155550150",
+    "annualRevenue": 106500000
+  },
+  {
+    "id": "ACC-1048",
+    "name": "Ashcombe Outfitters",
+    "industry": "Retail",
+    "type": "Customer",
+    "website": "https://www.ashcombe-outfitters.example",
+    "phone": "1-617-555-0198",
+    "annualRevenue": 120250000
+  },
+  {
+    "id": "ACC-1049",
+    "name": "Ambervale Academy",
+    "industry": "Education",
+    "type": "Partner",
+    "website": "https://www.ambervale-academy.example",
+    "phone": "(404) 555-0192",
+    "annualRevenue": "$720,500,000"
+  },
+  {
+    "id": "ACC-1050",
+    "name": "Jadeport Technologies",
+    "industry": "Technology",
+    "type": "partner",
+    "website": "https://www.jadeport-technologies.example",
+    "phone": "919-555-0126",
+    "annualRevenue": "181250000"
+  },
+  {
+    "id": "ACC-1051",
+    "name": "Lanterne Industries",
+    "industry": "Manufacturing",
+    "type": "Prospect",
+    "website": "https://www.lanterne-industries.example",
+    "phone": "702-555-0113",
+    "annualRevenue": 535000000
+  },
+  {
+    "id": "ACC-1052",
+    "name": "Islay Health Partners",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": "https://www.islay-health-partners.example",
+    "phone": "(312) 555-0131",
+    "annualRevenue": 322250000
+  },
+  {
+    "id": "ACC-1053",
+    "name": "Zephyrine Capital",
+    "industry": "Financial Services",
+    "type": "Prospect",
+    "website": "https://www.zephyrine-capital.example",
+    "phone": "312-555-0132",
+    "annualRevenue": 85500000
+  },
+  {
+    "id": "ACC-1054",
+    "name": "Emberly Outfitters",
+    "industry": "Retail",
+    "type": "Partner",
+    "website": "https://www.emberly-outfitters.example",
+    "phone": "702-555-0147",
+    "annualRevenue": 879500000
+  },
+  {
+    "id": "ACC-1055",
+    "name": "Ironvale Markets",
+    "industry": "Retail",
+    "type": "Prospect",
+    "website": "https://www.ironvale-markets.example",
+    "phone": "(303) 555-0155",
+    "annualRevenue": 155000000
+  },
+  {
+    "id": "ACC-1056",
+    "name": "Lowfield Labs",
+    "type": "Prospect",
+    "website": "https://www.lowfield-labs.example",
+    "phone": "(415) 555-0108",
+    "annualRevenue": 636500000
+  },
+  {
+    "id": "ACC-1057",
+    "name": "Yarrowfield Industries",
+    "industry": null,
+    "type": "Customer",
+    "website": "https://www.yarrowfield-industries.example ",
+    "phone": "1-617-555-0167",
+    "annualRevenue": "$729,000,000"
+  },
+  {
+    "id": "ACC-1058",
+    "name": "Deepwell Renewables",
+    "industry": "Energy",
+    "type": "Customer",
+    "website": "https://www.deepwell-renewables.example",
+    "phone": "9195550140",
+    "annualRevenue": 692000000
+  },
+  {
+    "id": "ACC-1059",
+    "name": "Ivybridge Health Partners  ",
+    "industry": "Healthcare",
+    "type": "Prospect",
+    "website": "https://www.ivybridge-health-partners.example",
+    "phone": "+1 512 555 0140",
+    "annualRevenue": 244500000
+  },
+  {
+    "id": "ACC-1060",
+    "name": "Birchmont Shipping",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": "https://www.birchmont-shipping.example",
+    "phone": "512-555-0123",
+    "annualRevenue": 806500000
+  },
+  {
+    "id": "ACC-1061",
+    "name": "CALDERA RENEWABLES",
+    "industry": "Energy",
+    "type": "Prospect",
+    "website": "https://www.caldera-renewables.example",
+    "phone": "512-555-0166",
+    "annualRevenue": 269750000
+  },
+  {
+    "id": "ACC-1062",
+    "name": "fallowmere logistics ",
+    "industry": "Logistics",
+    "type": "Prospect",
+    "website": null,
+    "phone": "312-555-0161",
+    "annualRevenue": null
+  },
+  {
+    "id": "ACC-1063",
+    "name": " Harborline Power",
+    "industry": "Energy",
+    "type": "Customer",
+    "website": "https://www.harborline-power.example",
+    "phone": "512-555-0115",
+    "annualRevenue": 723500000
+  },
+  {
+    "id": "ACC-1064",
+    "name": "islay health partners",
+    "industry": "Healthcare",
+    "type": "Customer",
+    "website": null,
+    "phone": "404-555-0143",
+    "annualRevenue": 322250000
+  }
+]
