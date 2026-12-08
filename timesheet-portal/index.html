@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- head tag indicates the location of all metadata related information associated with the page -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Engagements - Meridian Timesheets</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <!-- body tag indicates the location of all the information displayed to the user -->
+    <body>
+        <header class="site-header">
+            <p class="brand">Meridian Timesheets</p>
+            <nav aria-label="primary">
+                <!-- ul - unordered list, ol - ordered list -->
+                <ul>
+                    <li><a href="index.html" aria-current="page">Dashboard</a></li>
+                    <li><a href="log-time.html">Log time</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <h1 class="page-title">Engagement Dashboard</h1>
+
+            <section class="summary" aria-labelledby="summary-heading">
+                <!-- dashes (-) on head p tag are placeholders for our js data later. -->
+                <h2 id="summary-heading" class="visually-hidden">Summary</h2>
+                <article class="card">
+                    <h3>Active Engagements</h3>
+                    <p class="card-value" id="summary-active">-</p>
+                </article>
+                <article class="card">
+                    <h3>Hours logged</h3>
+                    <p class="card-value" id="summary-hours">-</p>
+                </article>
+                <article class="card">
+                    <h3>Billable amount</h3>
+                    <p class="card-value" id="summary-amount">-</p>
+                </article>
+            </section>
+
+            <!-- filter bar -->
+            <form class="filters" role="search" aria-label="Filter engagements">
+                <div class="field">
+                    <label for="status-filter">Status</label>
+                    <select name="status" id="status-filter">
+                        <option value="">All statuses</option>
+                        <option value="active">Active</option>
+                        <option value="on-hold">On hold</option>
+                        <option value="closed">Closed</option>
+                        <option value="proposed">Proposed</option>
+                    </select>
+                </div>
+                <button type="submit">Apply Filter</button>
+            </form>
+
+            <!-- table -->
+            <section aria-labelledby="engagements-heading">
+                <h2 id="engagements-heading">Engagements</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>
+                            Engagements, hours, and billing to date
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Client</th>
+                                <th scope="col">Engagement</th>
+                                <th scope="col">Practice</th>
+                                <th scope="col">Status</th>
+                                <th scope="col" class="num">Budget (h)</th>
+                                <th scope="col" class="num">Hours logged</th>
+                                <th scope="col" class="num">Billable amount</th>
+                            </tr>
+                        </thead>
+                        <tbody id="engagement-rows">
+                            <!-- Placeholder only: tomorrow we will use JS to replace this with real info -->
+                            <tr class="placeholder-row">
+                                <td colspan="8">Loading engagements...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Meridian Consulting internal tool. Data from timesheet-service.</p>
+        </footer>
+    </body>
+</html>
