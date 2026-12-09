@@ -6,9 +6,12 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Engagements - Meridian Timesheets</title>
         <link rel="stylesheet" href="css/style.css">
+        <script type="module" src="js/dashboard.js"></script>
     </head>
     <!-- body tag indicates the location of all the information displayed to the user -->
     <body>
+        <a class="skip-link" href="#main">Skip to main content</a>
+
         <header class="site-header">
             <p class="brand">Meridian Timesheets</p>
             <nav aria-label="primary">
@@ -58,6 +61,8 @@
             <!-- table -->
             <section aria-labelledby="engagements-heading">
                 <h2 id="engagements-heading">Engagements</h2>
+                <!-- Dynamic Update -->
+                <p id="dashboard-status" role="status" aria-live="polite"></p>
                 <div class="table-wrap">
                     <table>
                         <caption>
