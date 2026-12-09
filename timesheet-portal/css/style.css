@@ -202,3 +202,31 @@ tbody tr:nth-child(even) {
     font-size: 2rem;
   }
 }
+
+td[data-status] {
+    font-weight: 600;
+}
+
+td[data-status="active"] {
+    color: var(--color-success)
+}
+
+td[data-status="on-hold"] {
+  color: var(--color-warning);
+}
+
+td[data-status="proposed"] {
+  color: var(--color-info);
+}
+
+thead button {
+  padding: 0;
+  background: none;
+  color: inherit;
+  font-weight: 700;
+}
+
+thead button:hover {
+  background: none;
+  text-decoration: underline;
+}

@@ -88,14 +88,61 @@ function messageRow(text) {
     return row;
 }
 
+const tableHead = document.querySelector('#engagement-head');
+
+let sort = { key: null, direction: 'ascending' };
+
+const NUMERIC_KEYS = new Set(['budgetHours', 'hours', 'billableAmount']);
+
+function compareBy(key) {
+  return (a, b) => {
+    // Number('3230') is 3230; missing values become 0 so the row still has a place.
+    if (NUMERIC_KEYS.has(key)) return (Number(a[key]) || 0) - (Number(b[key]) || 0);
+    const left = String(a[key] ?? '').trim();
+    const right = String(b[key] ?? '').trim();
+    return left.localeCompare(right);
+  };
+}
+
+function visibleItems() {
+  const wanted = statusFilter.value;
+  const filtered = wanted === '' ? allItems : allItems.filter((e) => normalizeStatus(e.status) === wanted);
+  if (sort.key === null) return filtered;
+  // REMEMBER: sort() reorders the array in place; toSorted() returns a copy and leaves allItems alone.
+  const sorted = filtered.toSorted(compareBy(sort.key));
+  return sort.direction === 'ascending' ? sorted : sorted.reverse();
+}
+
 // a function that populates the table
 function renderEngagements() {
-    const items = allItems;
-    if (items === 0) {
+    const items = visibleItems();
+    if (items.length === 0) {
         rows.replaceChildren(messageRow('No engagements match this filter.'))
     } else {
         rows.replaceChildren(...items.map(engagementRow));
     }
     statusMessage.textContent = `Showing ${items.length} of ${allItems.length} engagements.`
 }
+
+const filterForm = document.querySelector('form.filters');
+const statusFilter = document.querySelector('#status-filter');
+
 renderEngagements();
+
+filterForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    renderEngagements(); // rerender
+});
+
+tableHead.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-sort]');
+    if (button === null) return;
+
+    const key = button.dataset.sort;
+    const flip = sort.key === key && sort.direction === 'ascending';
+    sort = { key, direction: flip ? 'descending' : 'ascending' }
+
+    for (const th of tableHead.querySelectorAll('th')) th.removeAttribute('aria-sort');
+    button.closest('th').setAttribute('aria-sort', sort.direction);
+    renderEngagements();
+});
