@@ -1,7 +1,8 @@
-import snapshot from '../data/engagements.json' with { type: 'json'}
+// import snapshot from '../data/engagements.json' with { type: 'json'}
+import { getJson } from './api.js';
 import { normalizeStatus, STATUS_LABELS } from './status.js';
 
-console.log(`Loaded ${snapshot.engagements.count} engagements and ${snapshot.billingReport.rows.length} billing rows`)
+// console.log(`Loaded ${snapshot.engagements.count} engagements and ${snapshot.billingReport.rows.length} billing rows`)
 
 const rows = document.querySelector('#engagement-rows');
 const activeValue = document.querySelector('#summary-active');
@@ -41,8 +42,7 @@ function renderSummary(items) {
     amountValue.textContent = formatNumber(amount, moneyFormat);
 }
 
-allItems = joinBilling(snapshot.engagements, snapshot.billingReport);
-renderSummary(allItems);
+// allItems = joinBilling(snapshot.engagements, snapshot.billingReport);
 
 // cells
 function cell(text) {
@@ -127,7 +127,14 @@ function renderEngagements() {
 const filterForm = document.querySelector('form.filters');
 const statusFilter = document.querySelector('#status-filter');
 
-renderEngagements();
+async function loadDashboard() {
+    const [engagements, report] = await Promise.all([getJson('/engagements'), getJson('/reports/billing')]);
+    allItems = joinBilling(engagements, report);
+    renderSummary(allItems);
+    renderEngagements();
+}
+loadDashboard();
+// renderEngagements();
 
 filterForm.addEventListener('submit', (event) => {
     event.preventDefault();

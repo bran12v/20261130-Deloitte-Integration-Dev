@@ -3,6 +3,8 @@ import { requestLogger } from './middleware/request-logger.js';
 import { notFound } from './middleware/not-found.js';
 import { engagementsRouter } from './routes/engagements.js';
 import { timeEntriesRouter } from './routes/time-entries.js';
+import { cors } from './middleware/cors.js';
+import { errorHandler } from './middleware/error-handler.js';
 
 // app creation factory function
 export function createApp({ store, engagements, billingReport }) {
@@ -15,6 +17,7 @@ export function createApp({ store, engagements, billingReport }) {
      */
     app.use(express.json());
     app.use(requestLogger);
+    app.use(cors);
 
     // route - a path on the application that is serving data
     // req - information coming INTO the server. This is what the client sent to us.
@@ -35,8 +38,10 @@ export function createApp({ store, engagements, billingReport }) {
     app.get('/reports/billing', (req, res) => {
         res.json(billingReport);
     });
-
+    
+    // app.use(errorHandler);
     app.use(notFound);
+    app.use(errorHandler);
 
     return app;
 }

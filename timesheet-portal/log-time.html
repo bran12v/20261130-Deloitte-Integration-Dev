@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Log time — Meridian Timesheets</title>
+    <!-- REMEMBER: href is relative to this HTML file; a typo is a 404 and no styles at all. -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- REMEMBER: without type="module", the browser rejects every import in the file. -->
+     <script type="module" src="js/log-time.js"></script>
+  </head>
+  <body>
+    <!-- First focusable element: lets keyboard users jump past the header. -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <p class="brand">Meridian Timesheets</p>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="log-time.html" aria-current="page">Log time</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1 class="page-title">Log time</h1>
+      <p>Time can only be logged against an active engagement.</p>
+
+      <!-- REMEMBER: a control with no name attribute is left out of the submitted data. -->
+      <form id="time-entry-form" class="entry-form" novalidate>
+        <fieldset>
+          <legend>Who and where</legend>
+          <div class="field">
+            <label for="consultantId">Consultant ID</label>
+            <input
+              id="consultantId"
+              name="consultantId"
+              type="text"
+              required
+              pattern="C-[0-9]{4}"
+              autocomplete="off"
+              aria-describedby="consultantId-hint"
+            />
+            <p class="hint" id="consultantId-hint">Example: C-1042</p>
+            <p class="field-error" id="consultantId-error"></p>
+          </div>
+          <div class="field">
+            <label for="engagementId">Engagement ID</label>
+            <input
+              id="engagementId"
+              name="engagementId"
+              type="text"
+              required
+              pattern="ENG-[0-9]{4}"
+              autocomplete="off"
+              aria-describedby="engagementId-hint"
+            />
+            <p class="hint" id="engagementId-hint">Example: ENG-2207</p>
+            <p class="field-error" id="engagementId-error"></p>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Time worked</legend>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+            <p class="field-error" id="date-error"></p>
+          </div>
+          <div class="field">
+            <label for="hours">Hours</label>
+            <input
+              id="hours"
+              name="hours"
+              type="number"
+              required
+              min="0.25"
+              max="24"
+              step="0.25"
+              aria-describedby="hours-hint"
+            />
+            <p class="hint" id="hours-hint">Quarter hours, 0.25 to 24.</p>
+            <p class="field-error" id="hours-error"></p>
+          </div>
+          <div class="field field-check">
+            <input id="billable" name="billable" type="checkbox" />
+            <label for="billable">Billable to the client</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea
+            id="description"
+            name="description"
+            rows="4"
+            maxlength="500"
+            aria-describedby="description-hint"
+          ></textarea>
+          <p class="hint" id="description-hint">Up to 500 characters.</p>
+          <p class="field-error" id="description-error"></p>
+        </div>
+
+        <button type="submit">Log time</button>
+        <!-- Empty in the HTML; log-time.js writes results and errors here. -->
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <section aria-labelledby="session-heading">
+        <h2 id="session-heading">Logged this session</h2>
+        <p id="session-total">No entries logged yet.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Time entries logged on this page since it was opened
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Entry</th>
+                <th scope="col">Date</th>
+                <th scope="col">Consultant</th>
+                <th scope="col">Engagement</th>
+                <th scope="col" class="num">Hours</th>
+                <th scope="col">Billable</th>
+                <th scope="col">Description</th>
+              </tr>
+            </thead>
+            <tbody id="session-rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Meridian Consulting internal tool. Data from timesheet-service.</p>
+    </footer>
+  </body>
+</html>

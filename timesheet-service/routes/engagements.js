@@ -1,5 +1,6 @@
 import { Router } from 'express'
 import { normalizeId, normalizeStatus } from '../lib/normalize.js';
+import { NotFoundError } from '../lib/errors.js';
 
 // assuming /engagements as the start of the routes for this router
 export function engagementsRouter ({ engagements, store }) {
@@ -26,7 +27,8 @@ export function engagementsRouter ({ engagements, store }) {
         const id = normalizeId(req.params.id)
         const engagement = engagements.find((e) => e.id === id) // this will return the information for the engagement with the ID from req
         if (engagement === undefined) {
-            res.status(404).json({ error: "not_found", message: `Engagement ${id} not found` })
+            // res.status(404).json({ error: "not_found", message: `Engagement ${id} not found` })
+            throw new NotFoundError('engagements', req.params.id);
         }
         res.json(engagement);
     });
