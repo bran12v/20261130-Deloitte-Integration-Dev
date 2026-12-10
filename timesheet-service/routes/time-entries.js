@@ -59,7 +59,7 @@ export function timeEntriesRouter({ store, engagements }) {
             res.json({ count: items.length, total, limit, offset, items })
         } catch (err) {
             if (err instanceof ValidationError) {
-                return res.statusCode(400).json({ error: 'validation_failed', field: err.field, message: err.message })
+                return res.status(400).json({ error: 'validation_failed', field: err.field, message: err.message })
             }
             throw err; // if it is not a validation error, its a bug, so don't hide.
         }

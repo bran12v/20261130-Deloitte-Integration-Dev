@@ -51,7 +51,7 @@ function readForm() {
         engagementId: data.get('engagementId').trim().toUpperCase(),
         date: data.get('date'),
         hours: Number(data.get('hours')),
-        billable: data.has(billable), // an unchecked checkbox is totally blank, no value
+        billable: data.has('billable'), // an unchecked checkbox is totally blank, no value
         description: data.get('description'),
     }
 }
