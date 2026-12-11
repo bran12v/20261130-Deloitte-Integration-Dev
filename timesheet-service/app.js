@@ -7,7 +7,7 @@ import { cors } from './middleware/cors.js';
 import { errorHandler } from './middleware/error-handler.js';
 
 // app creation factory function
-export function createApp({ store, engagements, billingReport }) {
+export function createApp({ store, engagements, getBillingReport }) {
   // express() build the application object. Routes and middleware are attached to it.
   const app = express();
 
@@ -34,8 +34,8 @@ export function createApp({ store, engagements, billingReport }) {
   app.use('/engagements', engagementsRouter({ engagements, store }));
   app.use('/time-entries', timeEntriesRouter({ store, engagements }));
 
-  app.get('/reports/billing', (req, res) => {
-    res.json(billingReport);
+  app.get('/reports/billing', async (req, res) => {
+    res.json(await getBillingReport());
   });
 
   // app.use(errorHandler);

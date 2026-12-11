@@ -1,24 +1,23 @@
-// package imports
 import { createApp } from './app.js';
-import { loadAll } from './lib/data-store.js';
-import { buildEngagementReport, validateEntries } from './lib/report.js';
-import { TimeEntryStore } from './lib/time-entry-store.js';
+import { checkConnection } from './lib/db.js';
+import { loadEngagements } from './lib/pg-engagements.js';
+import { getBillingReport } from './lib/pg-billing-report.js';
+import { PgTimeEntryStore } from './lib/pg-time-entry-store.js';
 
-// load in all our data all at once before the server is started. (once at startup.)
-const data = await loadAll();
-const { accepted } = validateEntries(data);
-const { acceptedCount, rejected, rows } = buildEngagementReport(data);
-const store = new TimeEntryStore(accepted);
+// REMEMBER: check the connection before listen, so a bad DATABASE_URL stops the start.
+await checkConnection();
 
-const app = createApp({
-  store,
-  engagements: data.engagements,
-  billingReport: { acceptedCount, rejectedCount: rejected.length, rows },
-});
+// Engagements change rarely, so load them once, exactly as Week 01 loaded the JSON.
+const engagements = await loadEngagements();
+const store = new PgTimeEntryStore();
 
-// make the app available on a port
+const app = createApp({ store, engagements, getBillingReport });
+
+// Environment variables are always strings, so convert with Number().
 const port = Number(process.env.PORT ?? 3000);
 app.listen(port, (error) => {
   if (error) throw error;
-  console.log(`timesheet-service listening on http://localhost:${port} (${accepted.length} time entries)`);
+  console.log(
+    `timesheet-service listening on http://localhost:${port} (${engagements.length} engagements from Postgres)`,
+  );
 });
