@@ -1,0 +1,33 @@
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  background: var(--color-header-bg);
+  color: white;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 700;
+}
+
+.site-header ul {
+  display: flex;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header a {
+  color: inherit;
+}
+
+/* routerLinkActive adds this class to the link for the current page. */
+.site-header a.active {
+  font-weight: 700;
+  text-decoration-thickness: 3px;
+}
