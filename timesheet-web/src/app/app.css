@@ -1,0 +1,10 @@
+.site-header {
+  padding: var(--space-3);
+  background: var(--color-header-bg);
+  color: white;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 700;
+}

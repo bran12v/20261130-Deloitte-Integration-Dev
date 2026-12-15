@@ -1,0 +1,19 @@
+.badge {
+    font-weight: 600;
+}
+
+.badge[data-status="active"] {
+    color: var(--color-success)
+}
+
+.badge[data-status="on-hold"] {
+  color: var(--color-warning);
+}
+
+.badge[data-status="proposed"] {
+  color: var(--color-info);
+}
+
+.badge[data-status="unknown"] {
+  color: var(--color-danger);
+}

@@ -1,0 +1,16 @@
+<section class="summary" aria-labelledby="summary-heading">
+    <!-- dashes (-) on head p tag are placeholders for our js data later. -->
+    <h2 id="summary-heading" class="visually-hidden">Summary</h2>
+    <article class="card">
+        <h3>Active Engagements</h3>
+        <p class="card-value" id="summary-active">{{ activeCount() }}</p>
+    </article>
+    <article class="card">
+        <h3>Hours logged</h3>
+        <p class="card-value" id="summary-hours">{{ totalHours() | number }}</p>
+    </article>
+    <article class="card">
+        <h3>Billable amount</h3>
+        <p class="card-value" id="summary-amount">{{ totalAmount() | currency: 'USD'}}</p>
+    </article>
+</section>

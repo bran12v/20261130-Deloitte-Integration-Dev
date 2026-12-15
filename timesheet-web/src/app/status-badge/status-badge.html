@@ -1,0 +1,19 @@
+<span class="badge" [attr.data-status]="normalized()">
+    @switch (normalized()) {
+        @case ('active') {
+            Active 
+        }
+        @case ('on-hold') {
+            On hold
+        }
+        @case ('closed') {
+            Closed
+        }
+        @case ('proposed') {
+            Proposed
+        }
+        @default {
+            Unknown
+        }
+    }
+</span>
