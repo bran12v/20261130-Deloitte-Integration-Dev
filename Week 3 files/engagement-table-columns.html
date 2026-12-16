@@ -1,0 +1,35 @@
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Engagement</th>
+      <td mat-cell *matCellDef="let row">{{ row.name }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="practice">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Practice</th>
+      <td mat-cell *matCellDef="let row">{{ row.practice }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="status">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Status</th>
+      <td mat-cell *matCellDef="let row"><app-status-badge [status]="row.status" /></td>
+    </ng-container>
+
+    <ng-container matColumnDef="budgetHours">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Budget (h)
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ (row.budgetHours | number) ?? '—' }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="hours">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Hours logged
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ row.hours | number }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="billableAmount">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Billable amount
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ row.billableAmount | currency: 'USD' }}</td>
+    </ng-container>

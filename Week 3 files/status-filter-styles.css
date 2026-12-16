@@ -1,0 +1,8 @@
+/* The label, the select, and the Clear button share one line, and wrap on a narrow screen. */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block: var(--space-4) var(--space-2);
+}

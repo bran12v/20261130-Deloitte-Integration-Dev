@@ -1,0 +1,25 @@
+/* Material styles the table itself; only our own additions live here. */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.num {
+  text-align: right;
+}
+
+/* Material adds a mat-column-<name> class to every cell; IDs and numbers never wrap. */
+.mat-column-id,
+.num {
+  white-space: nowrap;
+}
+
+/* Material sets a color on each cell, so this rule names the cells. */
+.no-hours .mat-mdc-cell {
+  color: var(--color-muted);
+}
+
+.no-rows {
+  padding: var(--space-3);
+}

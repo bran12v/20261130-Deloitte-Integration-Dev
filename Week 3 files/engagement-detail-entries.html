@@ -1,0 +1,29 @@
+  <h2>Time entries: {{ detail.entries.length }} entries, {{ totalHours() | number }} h</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Date</th>
+          <th scope="col">Consultant</th>
+          <th scope="col" class="num">Hours</th>
+          <th scope="col">Billable</th>
+          <th scope="col">Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (entry of detail.entries; track entry.id) {
+          <tr>
+            <td>{{ entry.date | date: 'mediumDate' }}</td>
+            <td>{{ entry.consultantId }}</td>
+            <td class="num">{{ entry.hours | number: '1.2-2' }}</td>
+            <td>{{ entry.billable ? 'Yes' : 'No' }}</td>
+            <td>{{ entry.description }}</td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="5">No time logged against this engagement yet.</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>

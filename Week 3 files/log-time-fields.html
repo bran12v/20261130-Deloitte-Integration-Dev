@@ -1,4 +1,17 @@
   <div class="field">
+    <label for="engagementId">Engagement ID</label>
+    <input
+      id="engagementId"
+      formControlName="engagementId"
+      autocomplete="off"
+      [attr.aria-invalid]="errorFor('engagementId') !== null"
+      aria-describedby="engagementId-hint engagementId-error"
+    />
+    <p class="hint" id="engagementId-hint">Example: ENG-2207</p>
+    <p class="field-error" id="engagementId-error">{{ errorFor('engagementId') }}</p>
+  </div>
+
+  <div class="field">
     <label for="date">Date</label>
     <input
       id="date"
@@ -23,3 +36,32 @@
     <p class="hint" id="hours-hint">Quarter hours, 0.25 to 24.</p>
     <p class="field-error" id="hours-error">{{ errorFor('hours') }}</p>
   </div>
+
+  <div class="field field-check">
+    <input id="billable" type="checkbox" formControlName="billable" />
+    <label for="billable">Billable to the client</label>
+  </div>
+
+  <div class="field">
+    <label for="description">Description</label>
+    <textarea
+      id="description"
+      rows="3"
+      formControlName="description"
+      [attr.aria-invalid]="errorFor('description') !== null"
+      aria-describedby="description-error"
+    ></textarea>
+    <p class="field-error" id="description-error">{{ errorFor('description') }}</p>
+  </div>
+
+  <button type="submit" [disabled]="saving()">{{ saving() ? 'Saving…' : 'Log time' }}</button>
+</form>
+
+@if (saved(); as entry) {
+  <p class="form-status" data-state="success" role="status">
+    Saved {{ entry.id }}: {{ entry.hours }} h on {{ entry.engagementId }} for {{ entry.date }}.
+  </p>
+}
+@if (formError(); as message) {
+  <p class="form-status" data-state="error" role="alert">{{ message }}</p>
+}
