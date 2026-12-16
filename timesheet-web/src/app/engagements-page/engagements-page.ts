@@ -1,9 +1,11 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { SummaryCards } from '../summary-cards/summary-cards';
 import snapshot from '../../data/engagements-snapshot.json';
 import { joinBilling, normalizeStatus } from '../models';
 import { EngagementTable } from '../engagement-table/engagement-table';
 import { StatusFilter } from '../status-filter/status-filter';
+import { EngagementService } from '../engagement.service';
+import { toSignal } from '@angular/core/rxjs-interop';
 
 @Component({
   imports: [SummaryCards, EngagementTable, StatusFilter],
@@ -12,11 +14,13 @@ import { StatusFilter } from '../status-filter/status-filter';
   templateUrl: './engagements-page.html',
 })
 export class EngagementsPage {
-    // Wednesday or Thursday we will swap this for an HTTP call to our backend
-  protected readonly engagements = signal(
-    joinBilling(snapshot.engagements.items, snapshot.billingReport), // EngagementRow[]
-  );
   
+  private readonly engagementService = inject(EngagementService);
+
+  protected readonly engagements = toSignal(this.engagementService.getDashboardRows(), {
+    initialValue: [],
+  })
+
   protected readonly statusFilter = signal('');
 
   protected readonly filtered = computed(() =>{
