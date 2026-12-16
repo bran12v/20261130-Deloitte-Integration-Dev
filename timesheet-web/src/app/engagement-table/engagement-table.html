@@ -1,0 +1,38 @@
+<div class="table-wrap">
+    <table>
+        <caption>
+            Engagements, hours, and billing to date
+        </caption>
+        <thead>
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Client</th>
+                <th scope="col">Engagement</th>
+                <th scope="col">Practice</th>
+                <th scope="col">Status</th>
+                <th scope="col" class="num">Budget (h)</th>
+                <th scope="col" class="num">Hours logged</th>
+                <th scope="col" class="num">Billable amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- We need all the engagement rows -->
+            @for (row of engagements(); track row.id) {
+                <tr>
+                    <td>{{ row.id }}</td>
+                    <td>{{ row.client }}</td>
+                    <td>{{ row.name }}</td>
+                    <td>{{ row.practice }}</td>
+                    <td><app-status-badge [status]="row.status"/></td>
+                    <td class="num">{{ (row.budgetHours | number) ?? '-'}}</td>
+                    <td class="num">{{ row.hours | number }}</td>
+                    <td class="num">{{ row.billableAmount | currency: 'USD'}}</td>
+                </tr>
+            } @empty {
+                <tr>
+                    <td colSpan="8">{{ emptyMessage() }}</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

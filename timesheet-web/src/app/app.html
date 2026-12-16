@@ -3,10 +3,7 @@
 </header>
 
 <main>
-  <h1 class="page-title">Engagements Dashboard</h1>
-  <!-- rendering the child component in the parent html. Property Binding -->
-  <app-summary-cards [engagements]="engagements()"/> 
-  <p role="status">Showing {{ engagements().length }} engagements.</p>
+  <app-engagements-page/>
 </main>
 
 <router-outlet />

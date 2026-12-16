@@ -1,0 +1,6 @@
+  <h1 class="page-title">Engagements Dashboard</h1>
+  <!-- rendering the child component in the parent html. Property Binding -->
+  <app-summary-cards [engagements]="engagements()"/> 
+  <app-status-filter [status]="statusFilter()" (statusChange)="statusFilter.set($event)"/>
+  <p role="status">Showing {{ filtered().length }} of {{ engagements().length }} engagements.</p>
+  <app-engagement-table [engagements]="filtered()"/>

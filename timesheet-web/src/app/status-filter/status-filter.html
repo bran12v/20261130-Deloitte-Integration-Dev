@@ -1,0 +1,19 @@
+<div class="filters">
+    <label for="status-filter">Status</label>
+    <!-- #statusSelect is a template reference variable: it names this element so we can call it later. -->
+    <select 
+        id="status-filter"
+        #statusSelect
+        [value]="status()"
+        (change)="statusChange.emit(statusSelect.value)"
+    >
+        <option value="">All statuses</option>
+        <option value="active">Active</option>
+        <option value="on-hold">On hold</option>
+        <option value="closed">Closed</option>
+        <option value="proposed">Proposed</option>
+    </select>
+    <button type="button" [disabled]="status() === ''" (click)="statusChange.emit('')">
+        Clear filter
+    </button>
+</div>
