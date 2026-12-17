@@ -1,0 +1,23 @@
+<header class="site-header">
+  <p class="brand">Meridian Timesheets</p>
+  <nav aria-label="Primary">
+    <ul>
+      <!-- routerLinkActive adds the class while the URL matches this link. -->
+      <li>
+        <a routerLink="/engagements" routerLinkActive="active" ariaCurrentWhenActive="page">
+          Engagements
+        </a>
+      </li>
+      <li>
+        <a routerLink="/log-time" routerLinkActive="active" ariaCurrentWhenActive="page">
+          Log time
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- The page for the current URL renders here. -->
+  <router-outlet />
+</main>
