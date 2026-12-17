@@ -33,6 +33,14 @@ export interface TimeEntry {
   description: string;
 }
 
+// DTO - data transfer object. Our backend provides the ID when posting. Not the front end.
+export type NewTimeEntry = Omit<TimeEntry, 'id'>;
+
+export interface EngagementDetailData {
+    engagement: Engagement;
+    entries: TimeEntry[];
+}
+
 // Every list endpoint wraps its rows the same way; T is the row type.
 // Generic you can create a ListResponse for many types.
 export interface ListResponse<T> {

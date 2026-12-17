@@ -2,9 +2,10 @@ import { CurrencyPipe, DecimalPipe } from '@angular/common';
 import { Component, input } from '@angular/core';
 import { StatusBadge } from '../status-badge/status-badge';
 import { EngagementRow } from '../models';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [DecimalPipe, CurrencyPipe, StatusBadge],
+  imports: [DecimalPipe, CurrencyPipe, StatusBadge, RouterLink],
   selector: 'app-engagement-table',
   styleUrl: './engagement-table.css',
   templateUrl: './engagement-table.html',

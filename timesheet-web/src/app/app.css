@@ -1,7 +1,25 @@
+/* header: flexbox */
 .site-header {
-  padding: var(--space-3);
-  background: var(--color-header-bg);
-  color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    background: var(--color-header-bg);
+    color: white
+}
+
+.site-header ul {
+    gap: var(--space-3);
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header a {
+    color: inherit;
 }
 
 .brand {

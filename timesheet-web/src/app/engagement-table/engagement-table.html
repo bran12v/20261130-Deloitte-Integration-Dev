@@ -19,7 +19,8 @@
             <!-- We need all the engagement rows -->
             @for (row of engagements(); track row.id) {
                 <tr>
-                    <td>{{ row.id }}</td>
+                    <!-- /engagements/id -->
+                    <td><a [routerLink]="['/engagements', row.id]">{{ row.id }}</a></td>
                     <td>{{ row.client }}</td>
                     <td>{{ row.name }}</td>
                     <td>{{ row.practice }}</td>
