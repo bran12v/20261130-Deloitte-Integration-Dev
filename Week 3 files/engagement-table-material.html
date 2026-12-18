@@ -1,5 +1,7 @@
 <div class="table-wrap">
+  <!-- [dataSource]: where the rows come from. -->
   <table mat-table [dataSource]="engagements()">
+    <!-- One column: its name, its heading (th), and its cell (td). "let row" is the current row. -->
     <!-- REMEMBER: every name in the columns array needs a matColumnDef with that name. -->
     <ng-container matColumnDef="id">
       <th mat-header-cell *matHeaderCellDef mat-sort-header>ID</th>
@@ -49,7 +51,9 @@
       <td mat-cell *matCellDef="let row" class="num">{{ row.billableAmount | currency: 'USD' }}</td>
     </ng-container>
 
+    <!-- The heading row and the data rows. Both take the list of column names from the class. -->
     <tr mat-header-row *matHeaderRowDef="columns"></tr>
+    <!-- [class.no-hours]: a row with zero hours gets a class that makes it gray. -->
     <tr mat-row *matRowDef="let row; columns: columns" [class.no-hours]="row.hours === 0"></tr>
 
     <!-- Shown when there are no rows, as @empty was. -->

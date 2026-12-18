@@ -1,11 +1,14 @@
 import { provideHttpClient } from '@angular/common/http';
+// HttpTestingController: the fake API. provideHttpClientTesting: puts it behind HttpClient.
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
+// Our test data: two engagements and one billing report.
 import { engagements, report } from './engagement.fixtures';
 import { EngagementService } from './engagement.service';
 import { EngagementRow, NewTimeEntry } from './models';
 
 describe('EngagementService', () => {
+  // Both are filled in before every spec, by beforeEach below.
   let service: EngagementService;
   let http: HttpTestingController;
 
@@ -15,6 +18,7 @@ describe('EngagementService', () => {
       // REMEMBER: provideHttpClientTesting() goes after provideHttpClient(), or requests hit the network.
       providers: [provideHttpClient(), provideHttpClientTesting()],
     });
+    // Ask the tiny app for the service, and for the fake API behind it.
     service = TestBed.inject(EngagementService);
     http = TestBed.inject(HttpTestingController);
   });
@@ -34,21 +38,25 @@ describe('EngagementService', () => {
     // 4. Check what the service made of the two answers.
     expect(rows.length).toBe(2);
     expect(rows[0].hours).toBe(97.5);
-    expect(rows[1].hours).toBe(0); // no billing row for this one, so zero
+    // The second engagement has no billing row, so it gets zero hours.
+    expect(rows[1].hours).toBe(0);
   });
 
   it('fails when the billing report fails', () => {
+    // 1. Call the method and subscribe. This time we listen for a failure.
     let failed = false;
     service.getDashboardRows().subscribe({ error: () => (failed = true) });
 
+    // 2 and 3. The first answer is good. For the second, we are the API and we say 500.
     http.expectOne('/engagements').flush(engagements);
-    // We are the API, and this time we say 500.
     http.expectOne('/reports/billing').flush(null, { status: 500, statusText: 'Server Error' });
 
+    // 4. One bad answer is enough: the service reports a failure.
     expect(failed).toBe(true);
   });
 
   it('sends a new time entry as a POST', () => {
+    // What the form hands to the service.
     const entry: NewTimeEntry = {
       consultantId: 'C-1027',
       engagementId: 'ENG-2207',
@@ -57,11 +65,18 @@ describe('EngagementService', () => {
       billable: true,
       description: 'Data quality rules workshop',
     };
+
+    // 1. Call the method and subscribe. The request is now waiting.
     service.logTime(entry).subscribe();
 
+    // 2. Find the waiting request by its address.
     const request = http.expectOne('/time-entries');
+
+    // 3. Answer it, as the API would: the same entry, with an id.
+    request.flush({ id: 'TE-50321', ...entry });
+
+    // 4. Check what the service sent: the method, and the body.
     expect(request.request.method).toBe('POST');
     expect(request.request.body).toEqual(entry);
-    request.flush({ id: 'TE-50321', ...entry });
   });
 });
