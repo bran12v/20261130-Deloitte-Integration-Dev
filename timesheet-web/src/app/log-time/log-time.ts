@@ -1,6 +1,5 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
-import { maxLength } from '@angular/forms/signals';
 import { TimeEntry } from '../models';
 import { EngagementService } from '../engagement.service';
 import { errorMessage } from '../api-error';
@@ -12,7 +11,7 @@ const MESSAGES: Record<string, string> = {
   pattern: 'Use the format shown in the example.',
   min: 'Hours must be at least 0.25.',
   max: 'Hours cannot be more than 24 in one day.',
-  maxLength: 'Keep the description to 500 characters or fewer.'
+  maxlength: 'Keep the description to 500 characters or fewer.'
 }
 
 @Component({
