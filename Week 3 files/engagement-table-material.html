@@ -1,0 +1,64 @@
+<div class="table-wrap">
+  <!-- [dataSource]: where the rows come from. -->
+  <table mat-table [dataSource]="engagements()">
+    <!-- One column: its name, its heading (th), and its cell (td). "let row" is the current row. -->
+    <!-- REMEMBER: every name in the columns array needs a matColumnDef with that name. -->
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>ID</th>
+      <td mat-cell *matCellDef="let row">
+        <a [routerLink]="['/engagements', row.id]">{{ row.id }}</a>
+      </td>
+    </ng-container>
+
+    <ng-container matColumnDef="client">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Client</th>
+      <td mat-cell *matCellDef="let row">{{ row.client }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Engagement</th>
+      <td mat-cell *matCellDef="let row">{{ row.name }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="practice">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Practice</th>
+      <td mat-cell *matCellDef="let row">{{ row.practice }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="status">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header>Status</th>
+      <td mat-cell *matCellDef="let row"><app-status-badge [status]="row.status" /></td>
+    </ng-container>
+
+    <ng-container matColumnDef="budgetHours">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Budget (h)
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ (row.budgetHours | number) ?? '—' }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="hours">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Hours logged
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ row.hours | number }}</td>
+    </ng-container>
+
+    <ng-container matColumnDef="billableAmount">
+      <th mat-header-cell *matHeaderCellDef mat-sort-header arrowPosition="before" class="num">
+        Billable amount
+      </th>
+      <td mat-cell *matCellDef="let row" class="num">{{ row.billableAmount | currency: 'USD' }}</td>
+    </ng-container>
+
+    <!-- The heading row and the data rows. Both take the list of column names from the class. -->
+    <tr mat-header-row *matHeaderRowDef="columns"></tr>
+    <!-- [class.no-hours]: a row with zero hours gets a class that makes it gray. -->
+    <tr mat-row *matRowDef="let row; columns: columns" [class.no-hours]="row.hours === 0"></tr>
+
+    <!-- Shown when there are no rows, as @empty was. -->
+    <tr *matNoDataRow>
+      <td class="no-rows" [attr.colspan]="columns.length">{{ emptyMessage() }}</td>
+    </tr>
+  </table>
+</div>
