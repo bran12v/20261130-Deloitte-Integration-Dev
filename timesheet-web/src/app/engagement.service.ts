@@ -11,14 +11,14 @@ export class EngagementService {
     // list all
     getDashboardRows(): Observable<EngagementRow[]> {
         return forkJoin({
-            engagements: this.http.get<ListResponse<Engagement>>(`${this.baseUrl}/engagements`),
-            report: this.http.get<BillingReport>(`${this.baseUrl}/reports/billing`),
+            engagements: this.http.get<ListResponse<Engagement>>(`/engagements`),
+            report: this.http.get<BillingReport>(`/reports/billing`),
         }).pipe(map(({ engagements, report }) => joinBilling(engagements.items, report)));
     }
 
     // getById
     getEngagementDetail(id: string): Observable<EngagementDetailData> {
-        const url = `${this.baseUrl}/engagements/${encodeURIComponent(id)}`;
+        const url = `/engagements/${encodeURIComponent(id)}`;
         return forkJoin({
             engagement: this.http.get<Engagement>(url),
             entries: this.http
@@ -29,6 +29,6 @@ export class EngagementService {
 
     // post time entry
     logTime(entry: NewTimeEntry): Observable<TimeEntry> {
-        return this.http.post<TimeEntry>(`${this.baseUrl}/time-entries`, entry);
+        return this.http.post<TimeEntry>(`time-entries`, entry);
     }
 }

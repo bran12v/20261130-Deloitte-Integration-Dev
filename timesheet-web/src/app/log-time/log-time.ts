@@ -2,7 +2,8 @@ import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { TimeEntry } from '../models';
 import { EngagementService } from '../engagement.service';
-import { errorMessage } from '../api-error';
+import { errorMessage } from '../api.error';
+import { MatButton } from '@angular/material/button';
 
 type FieldName = 'consultantId' | 'engagementId' | 'date' | 'hours' | 'billable' | 'description';
 
@@ -15,7 +16,7 @@ const MESSAGES: Record<string, string> = {
 }
 
 @Component({
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, MatButton],
   selector: 'app-log-time',
   styleUrl: './log-time.css',
   templateUrl: './log-time.html',

@@ -1,7 +1,8 @@
 import { Component, input, output } from '@angular/core';
+import { MatButton } from '@angular/material/button';
 
 @Component({
-  imports: [],
+  imports: [MatButton],
   selector: 'app-status-filter',
   styleUrl: './status-filter.css',
   templateUrl: './status-filter.html',

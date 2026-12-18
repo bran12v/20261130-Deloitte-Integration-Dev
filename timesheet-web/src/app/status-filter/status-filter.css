@@ -1,0 +1,15 @@
+button {
+  --mat-button-outlined-container-height: 24px; /* default is 40px */
+  --mat-button-outlined-horizontal-padding: 16px; /* default is 24px */
+  --mat-button-outlined-label-text-size: 0.85rem;
+  margin-left: var(--space-2); /* gap between the dropdown and the button */
+}
+
+/* The label, the select, and the Clear button share one line, and wrap on a narrow screen. */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block: var(--space-4) var(--space-2);
+}

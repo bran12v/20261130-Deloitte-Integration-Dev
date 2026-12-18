@@ -13,7 +13,7 @@
         <option value="closed">Closed</option>
         <option value="proposed">Proposed</option>
     </select>
-    <button type="button" [disabled]="status() === ''" (click)="statusChange.emit('')">
+    <button mat-stroked-button type="button" [disabled]="status() === ''" (click)="statusChange.emit('')">
         Clear filter
     </button>
 </div>

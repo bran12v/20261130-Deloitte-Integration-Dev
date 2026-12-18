@@ -9,8 +9,8 @@
   --color-surface: #ffffff;
   --color-surface-alt: #eef2f6;
   --color-border: #d3dae2;
-  --color-accent: #1d4ed8;
-  --color-accent-hover: #1e40af;
+  --color-accent: var(--mat-sys-primary);
+  --color-accent-hover: var(--mat-sys-tertiary);
   --color-header-bg: #102a43;
   --color-focus: #d97706;
   --color-success: #047857;
@@ -63,7 +63,7 @@ main {
   font-size: 1.5rem;
 }
 
-button {
+/* button {
   padding: var(--space-2) var(--space-4);
   background: var(--color-accent);
   color: white;
@@ -80,7 +80,7 @@ button:disabled,
 button:disabled:hover {
   background: var(--color-muted);
   cursor: not-allowed;
-}
+}  */
 
 :focus-visible {
   outline: 3px solid var(--color-focus);

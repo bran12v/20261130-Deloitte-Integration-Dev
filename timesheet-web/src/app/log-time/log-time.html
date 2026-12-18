@@ -70,7 +70,7 @@
         <p class="field-error" id="description-error">{{ errorFor('description') }}</p>
     </div>
 
-    <button type="submit" [disabled]="saving()">{{ saving() ? 'Saving…' : 'Log time' }}</button>
+    <button mat-flat-button type="submit" [disabled]="saving()">{{ saving() ? 'Saving…' : 'Log time' }}</button>
 </form>
 
 @if (saved(); as entry) {
