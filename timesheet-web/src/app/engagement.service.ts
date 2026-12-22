@@ -29,6 +29,6 @@ export class EngagementService {
 
     // post time entry
     logTime(entry: NewTimeEntry): Observable<TimeEntry> {
-        return this.http.post<TimeEntry>(`time-entries`, entry);
+        return this.http.post<TimeEntry>(`/time-entries`, entry);
     }
 }
