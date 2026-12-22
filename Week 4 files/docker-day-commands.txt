@@ -1,0 +1,21 @@
+Docker morning: the three long commands.
+Each command is ONE line. Copy the whole line and paste it into the terminal.
+They work the same in PowerShell, Git Bash, and the macOS and Linux terminals.
+
+
+Part 2. Start Postgres
+(used again in Part 5)
+
+docker run -d --name timesheet-db --network timesheet-net -e POSTGRES_USER=mean -e POSTGRES_PASSWORD=mean -e POSTGRES_DB=timesheets -p 5433:5432 -v timesheet-pgdata:/var/lib/postgresql postgres:18-alpine
+
+
+Part 3b. Run the migrations
+(run it from the timesheet-service folder, after the image is built)
+
+docker run --rm --network timesheet-net -e DATABASE_URL=postgres://mean:mean@timesheet-db:5432/timesheets timesheet-service node db/migrate.js
+
+
+Part 3c. Start the API
+(used again in 4d and in Part 5)
+
+docker run -d --name timesheet-service --network timesheet-net -p 3001:3000 -e DATABASE_URL=postgres://mean:mean@timesheet-db:5432/timesheets timesheet-service
