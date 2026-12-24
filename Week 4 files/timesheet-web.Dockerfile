@@ -11,7 +11,7 @@ RUN npx ng build
 
 # ---- Stage 2: serve those files with nginx ----
 # 4. This nginx image runs as an ordinary user, so it listens on 8080, not 80.
-FROM nginxinc/nginx-unprivileged:1.30.6-alpine3.24
+FROM nginxinc/nginx-unprivileged:1.30-alpine
 # 5. Our rules for the site replace the default ones.
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 # 6. Only the built files cross over. Node, node_modules, and the source stay behind.
